@@ -1,0 +1,38 @@
+[
+  {
+    "name": "synthetic-verticals",
+    "status": "PASS",
+    "details": {
+      "synthetic": true,
+      "shop": "products and size variants",
+      "professional": "services"
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758330642/red-social/z1nm04fzthvozmgvson9.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1756786695/red-social/vvaorrchfn1igvikwtqe.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758330642/red-social/z1nm04fzthvozmgvson9.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1756786695/red-social/vvaorrchfn1igvikwtqe.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1756786695/red-social/f4lqmjdjhheofuylyiiv.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  }
+]

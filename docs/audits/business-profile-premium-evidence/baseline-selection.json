@@ -1,0 +1,37 @@
+{
+  "source": "published commit in isolated runtime, same public inventory",
+  "initial": "http://127.0.0.1:3470/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&group=bebidas",
+  "final": "http://127.0.0.1:3470/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+  "groupRetained": false,
+  "log": {
+    "errors": [],
+    "console": [
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      }
+    ],
+    "blocked": [],
+    "httpFailures": []
+  }
+}

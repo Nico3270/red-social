@@ -1,0 +1,157 @@
+[
+  {
+    "name": "groups-and-inventory",
+    "status": "PASS",
+    "details": [
+      {
+        "group": "Platos Fuertes",
+        "visibleProducts": 19,
+        "highlighted": [
+          "/producto/carne-de-res-a-la-parrilla-2sxl",
+          "/producto/cerdo-ahumado-az6g",
+          "/producto/bandeja-paisa-8j6g"
+        ]
+      },
+      {
+        "group": "Bebidas",
+        "visibleProducts": 19,
+        "highlighted": [
+          "/producto/granizado-de-limon-yq5b",
+          "/producto/jugo-de-maracuya-vhh3",
+          "/producto/cuajada-con-melao-eql0"
+        ]
+      },
+      {
+        "group": "Postres",
+        "visibleProducts": 19,
+        "highlighted": [
+          "/producto/cuajada-con-melao-eql0",
+          "/producto/cheesecake-de-arandanos-bq1o",
+          "/producto/arequipe-con-queso-itd2",
+          "/producto/trucha-al-ajillo-odds",
+          "/producto/salchipapas-premium-zyuv"
+        ]
+      },
+      {
+        "group": "Entradas",
+        "visibleProducts": 19,
+        "highlighted": [
+          "/producto/coctel-de-camarones-1eg2",
+          "/producto/pulpo-a-la-parrilla-qwxs",
+          "/producto/empanadas-boyacenses-9qzg",
+          "/producto/cuajada-con-melao-eql0"
+        ]
+      }
+    ],
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "name": "url-and-history",
+    "status": "PASS",
+    "details": {
+      "retainedURL": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&group=bebidas&section=comida-rapida",
+      "selectedType": "Comida Rápida"
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  }
+]

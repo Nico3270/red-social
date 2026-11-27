@@ -14,6 +14,7 @@ import ServiciosSection from "./ServiciosSection";
 import ResenasSection from "./ResenasSection";
 import CatalogGroupsPreviewSection from "./CatalogGroupsPreviewSection";
 import { BusinessGuideSection } from "./BusinessGuideSection";
+import premium from "./businessProfilePremium.module.css";
 import type { BusinessGuideResolvedPreset } from "@/perfil/guide/business-guide.types";
 import type { ProfileCatalogPreloadData } from "@/actions/catalogGroups/preloadProfileCatalog";
 
@@ -24,7 +25,9 @@ interface LandingPageProps {
   resenas: EnhancedPublicacion[];
   servicios: ServicioData[];
   resumenPerfil: ResumenPerfil;
-  onSelectTab: (tab: "Publicaciones" | "Productos" | "Negocio" | "Reseñas") => void;
+  onSelectTab: (
+    tab: "Publicaciones" | "Productos" | "Negocio" | "Reseñas",
+  ) => void;
   onExploreProducts: (selection: BusinessGuideResolvedPreset) => void;
   onSelectGroupFromNav?: (groupId: string) => void;
   catalogPreloadData?: ProfileCatalogPreloadData;
@@ -45,31 +48,37 @@ const LandingPage: React.FC<LandingPageProps> = ({
   const [isCommercialGuideOpen, setIsCommercialGuideOpen] = useState(false);
   // Filtrar publicaciones para excluir reseñas (TESTIMONIO con producto)
   const publicacionesFiltradas = useMemo(() => {
-    return publicaciones.filter(pub => !(pub.tipo === 'TESTIMONIO' && pub.producto));
+    return publicaciones.filter(
+      (pub) => !(pub.tipo === "TESTIMONIO" && pub.producto),
+    );
   }, [publicaciones]);
   const featuredPublication = useMemo(
     () =>
-      publicacionesFiltradas.find(
-        (publication) =>
-          Boolean(
-            publication.titulo?.trim() ||
-              publication.descripcion?.trim() ||
-              publication.multimedia?.length
-          )
+      publicacionesFiltradas.find((publication) =>
+        Boolean(
+          publication.titulo?.trim() ||
+            publication.descripcion?.trim() ||
+            publication.multimedia?.length,
+        ),
       ) ?? null,
-    [publicacionesFiltradas]
+    [publicacionesFiltradas],
   );
   const isCatalogFirstBusiness = useMemo(() => {
     const productCount = resumenPerfil.productos ?? productos.length ?? 0;
     const publicationCount = resumenPerfil.publicaciones ?? 0;
     const serviceCount = resumenPerfil.servicios ?? 0;
     const reviewCount = resumenPerfil.reseñas ?? 0;
-    const maxNonProductCount = Math.max(publicationCount, serviceCount, reviewCount);
+    const maxNonProductCount = Math.max(
+      publicationCount,
+      serviceCount,
+      reviewCount,
+    );
 
     return Boolean(
       catalogPreloadData?.hasCatalogGroups ||
         catalogPreloadData?.isRestaurantMenuMode ||
-        (productCount >= 12 && productCount >= Math.max(1, maxNonProductCount) * 2)
+        (productCount >= 12 &&
+          productCount >= Math.max(1, maxNonProductCount) * 2),
     );
   }, [
     catalogPreloadData?.hasCatalogGroups,
@@ -85,7 +94,10 @@ const LandingPage: React.FC<LandingPageProps> = ({
   const sections = useMemo(() => {
     // Definir prioridades base para secciones
     const sectionPriorities: Record<string, number> = {
-      servicios: (resumenPerfil.servicios ?? 0) > (resumenPerfil.productos ?? 0) ? 40 : 20,
+      servicios:
+        (resumenPerfil.servicios ?? 0) > (resumenPerfil.productos ?? 0)
+          ? 40
+          : 20,
       resenas: 15,
       publicaciones: 5,
     };
@@ -99,17 +111,29 @@ const LandingPage: React.FC<LandingPageProps> = ({
             onSelectTab={() => onSelectTab("Publicaciones")}
           />
         ),
-        orden: (resumenPerfil.publicaciones ?? 0) + sectionPriorities.publicaciones,
+        orden:
+          (resumenPerfil.publicaciones ?? 0) + sectionPriorities.publicaciones,
         isActive: (resumenPerfil.publicaciones ?? 0) > 0,
       },
       {
         id: "servicios",
-        component: (
-          <ServiciosSection
-            servicios={servicios}
-            onSelectTab={() => onSelectTab("Negocio")}
-          />
-        ),
+        component:
+          servicios.length > 0 ? (
+            <ServiciosSection
+              servicios={servicios}
+              onSelectTab={() => onSelectTab("Negocio")}
+            />
+          ) : (
+            <section className={premium.serviceEntry}>
+              <div>
+                <h2>Servicios del negocio</h2>
+                <p>Consulta las opciones disponibles.</p>
+              </div>
+              <button type="button" onClick={() => onSelectTab("Negocio")}>
+                Ver servicios
+              </button>
+            </section>
+          ),
         orden: (resumenPerfil.servicios ?? 0) + sectionPriorities.servicios,
         isActive: (resumenPerfil.servicios ?? 0) > 0,
       },
@@ -131,7 +155,14 @@ const LandingPage: React.FC<LandingPageProps> = ({
       .sort((a, b) => b.orden - a.orden);
 
     return isCatalogFirstBusiness ? activeSections.slice(0, 2) : activeSections;
-  }, [isCatalogFirstBusiness, publicacionesFiltradas, resenas, resumenPerfil, servicios, onSelectTab]);
+  }, [
+    isCatalogFirstBusiness,
+    publicacionesFiltradas,
+    resenas,
+    resumenPerfil,
+    servicios,
+    onSelectTab,
+  ]);
 
   return (
     <motion.div
@@ -157,28 +188,38 @@ const LandingPage: React.FC<LandingPageProps> = ({
       />
 
       {/* Mostrar preview de grupos si el negocio usa CatalogGroups */}
-      {isCommercialGuideOpen && catalogPreloadData?.hasCatalogGroups && catalogPreloadData?.rootGroups && (
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="w-full"
-        >
-          <CatalogGroupsPreviewSection
-            groups={catalogPreloadData.rootGroups}
-            negocioSlug={informacionNegocio.slugNegocio}
-            title={catalogPreloadData.isRestaurantMenuMode ? "Explora el menu por categorias" : undefined}
-            subtitle={
-              catalogPreloadData.isRestaurantMenuMode
-                ? "Platos, bebidas y otras rutas utiles para entrar directo a lo que buscas."
-                : undefined
-            }
-            viewAllLabel={catalogPreloadData.isRestaurantMenuMode ? "Ver menu" : undefined}
-            onNavigateToGroup={(groupId: string) => onSelectGroupFromNav?.(groupId)}
-            onViewAll={() => onSelectTab("Productos")}
-          />
-        </motion.div>
-      )}
+      {isCommercialGuideOpen &&
+        catalogPreloadData?.hasCatalogGroups &&
+        catalogPreloadData?.rootGroups && (
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="w-full"
+          >
+            <CatalogGroupsPreviewSection
+              groups={catalogPreloadData.rootGroups}
+              negocioSlug={informacionNegocio.slugNegocio}
+              title={
+                catalogPreloadData.isRestaurantMenuMode
+                  ? "Explora el menu por categorias"
+                  : undefined
+              }
+              subtitle={
+                catalogPreloadData.isRestaurantMenuMode
+                  ? "Platos, bebidas y otras rutas utiles para entrar directo a lo que buscas."
+                  : undefined
+              }
+              viewAllLabel={
+                catalogPreloadData.isRestaurantMenuMode ? "Ver menu" : undefined
+              }
+              onNavigateToGroup={(groupId: string) =>
+                onSelectGroupFromNav?.(groupId)
+              }
+              onViewAll={() => onSelectTab("Productos")}
+            />
+          </motion.div>
+        )}
 
       {/* Inicio ahora evita duplicar el catálogo; deja solo contenido complementario. */}
       {sections.map((section, index) => (
@@ -186,7 +227,11 @@ const LandingPage: React.FC<LandingPageProps> = ({
           key={section.id}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: (catalogPreloadData?.hasCatalogGroups ? 0.15 : 0) + index * 0.2 }}
+          transition={{
+            duration: 0.5,
+            delay:
+              (catalogPreloadData?.hasCatalogGroups ? 0.15 : 0) + index * 0.2,
+          }}
           className="w-full" // Máximo ancho, responsividad heredada
         >
           {section.component}

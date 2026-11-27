@@ -1,0 +1,869 @@
+{
+  "groups": {
+    "3ac4dba0-904f-4ce7-adf4-128b550f5bd6": [
+      {
+        "id": "d33e6a58-1443-412a-90c0-bf7d68ba24cf",
+        "nombre": "Carne de Res a la Parrilla",
+        "precio": 40000,
+        "descripcion": "Disfruta de una experiencia culinaria auténtica con nuestra carne de res a la parrilla, cuidadosamente seleccionada para ofrecer una textura tierna y un sabor ahumado característico que deleitará tus sentidos. Este plato tradicional boyacense se complementa perfectamente con una arepa fresca, hecha al estilo local, que proporciona un toque de suavidad y sabor inigualable. El acompañamiento de chimichurri, elaborado con ingredientes frescos como ajo, perejil y aceite, realza cada bocado con su mezcla aromática y vibrante. Ya sea que prefieras lomo o churrasco, nuestro corte de res es sazonado con sal gruesa para resaltar su sabor natural, brindándote una experiencia gastronómica completa y satisfactoria.",
+        "descripcionCorta": "Carne de res tierna, sabor ahumado, arepa fresca, chimichurri vibrante, clásico boyacense.",
+        "slug": "carne-de-res-a-la-parrilla-2sxl",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "carne de res a la parrilla",
+          "sabor ahumado",
+          "arepa boyacense",
+          "chimichurri",
+          "lomo",
+          "churrasco",
+          "comida tradicional",
+          "cocina boyacense",
+          "plato típico",
+          "asado",
+          "gastronomía colombiana."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587275/red-social/hexomqdpnqpipwrxuoln.png"
+        ],
+        "componentes": [
+          "Corte de res (lomo o churrasco),",
+          "sal gruesa,",
+          "arepa boyacense,",
+          "chimichurri (ajo, perejil, aceite)."
+        ],
+        "sections": [
+          "s21",
+          "s79",
+          "s12"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": true
+      },
+      {
+        "id": "f870d6c5-7813-46b3-9809-655bb1db605c",
+        "nombre": "Cerdo Ahumado",
+        "precio": 38000,
+        "descripcion": "El cerdo ahumado es una experiencia culinaria que combina tradición y sabor en cada bocado. Preparado con carne de cerdo cuidadosamente seleccionada y ahumada lentamente con madera local, este plato ofrece un sabor intenso y una textura tierna que deleitará tu paladar. Acompañado de yuca frita, que aporta un contraste crujiente, y una ensalada fresca de repollo y zanahoria, este plato captura la esencia de la cocina regional de Boyacá. El arroz complementa perfectamente la experiencia gastronómica, haciendo de este plato una opción completa y equilibrada para disfrutar de la auténtica cocina tradicional.",
+        "descripcionCorta": "Cerdo ahumado con yuca crujiente, arroz y ensalada fresca; tradición de Boyacá en cada bocado.",
+        "slug": "cerdo-ahumado-az6g",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cerdo ahumado",
+          "cocina Boyacá",
+          "yuca frita",
+          "ensalada de repollo",
+          "zanahoria",
+          "plato tradicional",
+          "comida regional",
+          "sabor intenso",
+          "carne de cerdo ahumada",
+          "gastronomía colombiana",
+          "comida auténtica."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587474/red-social/qnwxxrycdfeiqkhzv1eq.png"
+        ],
+        "componentes": [
+          "Carne de cerdo, ahumado con madera local",
+          "Yuca frita",
+          "Arroz",
+          "Ensalada de repollo y zanahoria."
+        ],
+        "sections": [
+          "s21",
+          "s79",
+          "s12"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "77d14ce8-363e-4816-9484-ed7c6456f98b",
+        "nombre": "Bandeja Paisa",
+        "precio": 17000,
+        "descripcion": "La Bandeja Paisa es un plato emblemático de la cocina colombiana, conocido por su rica combinación de sabores y su generosa porción. Este platillo tradicional incluye frijoles bien cocidos, un acompañamiento esencial, junto con arroz blanco que aporta una base suave y reconfortante. El chorizo, sabroso y especiado, se complementa con un huevo frito que añade una textura cremosa. El chicharrón crujiente ofrece un contraste de textura y sabor, mientras que el aguacate proporciona una frescura cremosa. Las tajadas de maduro, dulces y tiernas, equilibran los sabores salados del plato. Finalmente, una arepa completa esta experiencia culinaria, ofreciendo un toque de maíz que es característico de la región. La Bandeja Paisa es una representación auténtica de la cultura gastronómica de Colombia, perfecta para quienes buscan disfrutar de una comida completa y satisfactoria.",
+        "descripcionCorta": "Disfruta de la tradicional Bandeja Paisa: frijoles, arroz, chorizo, huevo, chicharrón, aguacate, tajadas de maduro, arepa.",
+        "slug": "bandeja-paisa-8j6g",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "Bandeja Paisa",
+          "plato colombiano",
+          "frijoles",
+          "arroz",
+          "chorizo",
+          "huevo",
+          "chicharrón",
+          "aguacate",
+          "tajadas de maduro",
+          "arepa",
+          "comida tradicional",
+          "cocina colombiana."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913405/magicSurprise_images/tvt0jugpjy8nynfzcc47.jpg"
+        ],
+        "componentes": [
+          "Frijoles",
+          "Arroz",
+          "Chorizo",
+          "Huevo",
+          "Chicharrón",
+          "Aguacate",
+          "Tajadas de maduro",
+          "Arroz",
+          "Arepa"
+        ],
+        "sections": [
+          "s11",
+          "s21",
+          "s79"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      }
+    ],
+    "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4": [
+      {
+        "id": "b063a2db-c6aa-4153-8214-34b393a93600",
+        "nombre": "Granizado de Limón",
+        "precio": 7000,
+        "descripcion": "El granizado de limón es una deliciosa y refrescante bebida que combina lo mejor de los ingredientes naturales para ofrecer una experiencia única y revitalizante. Elaborado con jugo de limón fresco, este granizado captura la esencia cítrica y vibrante del limón, ofreciendo un sabor auténtico que es a la vez dulce y ligeramente ácido. El hielo raspado proporciona una textura suave y refrescante, perfecta para los días calurosos, especialmente en climas como el de Boyacá. La dulzura del azúcar o panela equilibra el sabor, haciendo de este granizado un acompañamiento ideal para cualquier comida típica o un placer refrescante por sí solo.",
+        "descripcionCorta": "Granizado de limón con jugo fresco, hielo raspado, azúcar o panela; refrescante y perfecto para climas cálidos.",
+        "slug": "granizado-de-limon-yq5b",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "granizado de limón",
+          "bebida refrescante",
+          "limón natural",
+          "hielo raspado",
+          "azúcar",
+          "panela",
+          "bebida cítrica",
+          "refrescante boyacense",
+          "postre de limón",
+          "bebida tradicional",
+          "granizado casero",
+          "bebida de verano."
+        ],
+        "categoriaId": "11",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590802/red-social/agnszdds45dxcwahxmas.png"
+        ],
+        "componentes": [
+          "Limón fresco",
+          "hielo raspado",
+          "azúcar o panela"
+        ],
+        "sections": [
+          "s67",
+          "s66"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "7c167009-2995-4fa5-8bb7-5004d1eadea5",
+        "nombre": "Jugo de Maracuyá",
+        "precio": 7000,
+        "descripcion": "El jugo de maracuyá es una bebida refrescante que captura la esencia de los sabores tropicales de Boyacá. Elaborado con maracuyá fresca, este jugo ofrece un equilibrio perfecto entre notas ácidas y dulces, proporcionando una experiencia gustativa única. La combinación de agua y un toque de azúcar o panela realza su sabor natural, mientras que el hielo lo convierte en la opción ideal para acompañar tus comidas y refrescarte en cualquier momento del día.",
+        "descripcionCorta": "Jugo de maracuyá fresco de Boyacá, con azúcar, panela y hielo, perfecto para refrescarse.",
+        "slug": "jugo-de-maracuya-vhh3",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "jugo de maracuyá",
+          "bebida tropical",
+          "maracuyá fresca",
+          "refresco natural",
+          "Boyacá",
+          "jugo natural",
+          "bebida refrescante",
+          "sabores tropicales",
+          "azúcar",
+          "panela",
+          "bebida ácida y dulce."
+        ],
+        "categoriaId": "11",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590948/red-social/dt2njre2aq7uuqxatkp6.png"
+        ],
+        "componentes": [
+          "Maracuyá fresca",
+          "agua",
+          "azúcar o panela, hielo."
+        ],
+        "sections": [
+          "s67",
+          "s62"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "07ef6c82-0475-4f74-8248-6ff1d4941d68",
+        "nombre": "Cuajada con Melao",
+        "precio": 8000,
+        "descripcion": "La Cuajada con Melao es una delicia artesanal que captura la esencia de la tradición culinaria boyacense. Este postre exquisito está elaborado con cuajada fresca, que se caracteriza por su textura suave y cremosa, y se acompaña de melao, una miel de panela que aporta un dulzor natural y auténtico. La combinación de estos ingredientes crea una experiencia gustativa única, donde la frescura de la cuajada se equilibra perfectamente con el toque dulce del melao. Ideal para disfrutar en cualquier ocasión, este postre no solo deleita el paladar, sino que también ofrece un vistazo a la rica herencia cultural de Boyacá.",
+        "descripcionCorta": "Postre boyacense con cuajada fresca y melao, combinando tradición y dulzor natural en cada bocado.",
+        "slug": "cuajada-con-melao-eql0",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cuajada con melao",
+          "postre boyacense",
+          "cuajada artesanal",
+          "miel de panela",
+          "dulzor natural",
+          "tradición boyacense",
+          "postre artesanal",
+          "cuajada fresca",
+          "melao dulce."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/phwoel4i49z25oi6a9jv.png"
+        ],
+        "componentes": [
+          "Cuajada fresca",
+          "melao (miel de panela).",
+          "Cuajada artesanal con melao dulce, un postre boyacense clásico que combina frescura y dulzor natural.",
+          "Cuajada fresca, melao (miel de panela)."
+        ],
+        "sections": [
+          "s10"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      }
+    ],
+    "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3": [
+      {
+        "id": "07ef6c82-0475-4f74-8248-6ff1d4941d68",
+        "nombre": "Cuajada con Melao",
+        "precio": 8000,
+        "descripcion": "La Cuajada con Melao es una delicia artesanal que captura la esencia de la tradición culinaria boyacense. Este postre exquisito está elaborado con cuajada fresca, que se caracteriza por su textura suave y cremosa, y se acompaña de melao, una miel de panela que aporta un dulzor natural y auténtico. La combinación de estos ingredientes crea una experiencia gustativa única, donde la frescura de la cuajada se equilibra perfectamente con el toque dulce del melao. Ideal para disfrutar en cualquier ocasión, este postre no solo deleita el paladar, sino que también ofrece un vistazo a la rica herencia cultural de Boyacá.",
+        "descripcionCorta": "Postre boyacense con cuajada fresca y melao, combinando tradición y dulzor natural en cada bocado.",
+        "slug": "cuajada-con-melao-eql0",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cuajada con melao",
+          "postre boyacense",
+          "cuajada artesanal",
+          "miel de panela",
+          "dulzor natural",
+          "tradición boyacense",
+          "postre artesanal",
+          "cuajada fresca",
+          "melao dulce."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/phwoel4i49z25oi6a9jv.png"
+        ],
+        "componentes": [
+          "Cuajada fresca",
+          "melao (miel de panela).",
+          "Cuajada artesanal con melao dulce, un postre boyacense clásico que combina frescura y dulzor natural.",
+          "Cuajada fresca, melao (miel de panela)."
+        ],
+        "sections": [
+          "s10"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "5ee0be8d-ed2c-4f90-9afc-628c8c796e28",
+        "nombre": "Cheesecake de Arándanos",
+        "precio": 23000,
+        "descripcion": "Disfruta de un exquisito cheesecake de arándanos, elaborado con una base cremosa de queso y una capa de mermelada de arándanos y frutillas frescas. Perfecto para los amantes de los postres dulces y afrutados.",
+        "descripcionCorta": "Delicioso cheesecake con mermelada de arándanos y frutillas frescas.",
+        "slug": "cheesecake-de-arandanos-bq1o",
+        "prioridad": 0,
+        "status": "disponible",
+        "etiquetaEspecial": "novedad",
+        "tags": [
+          "cheesecake",
+          "arándanos",
+          "frutillas",
+          "postre",
+          "dulce",
+          "cremoso",
+          "fresco"
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777590262/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/catalog-2fa7a233d67a-v1.png"
+        ],
+        "componentes": [
+          "Queso crema",
+          "mermelada de arándanos",
+          "frutillas frescas",
+          "base de galleta"
+        ],
+        "sections": [
+          "s79",
+          "s10"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "a14409b0-3f1a-4a23-aa34-4f5102e9820a",
+        "nombre": "Arequipe con Queso",
+        "precio": 12000,
+        "descripcion": "Descubre la perfecta combinación de sabores con nuestro Arequipe con Queso, un postre tradicional que captura la esencia de Boyacá. Este deleite se compone de un arequipe cremoso, elaborado cuidadosamente en la región para garantizar su textura suave y su sabor auténtico. Acompañado de queso fresco boyacense, cada bocado ofrece un equilibrio entre dulzura y frescura que resulta irresistible. Ideal para quienes buscan experimentar la rica herencia culinaria de Colombia en cada porción.",
+        "descripcionCorta": "Arequipe cremoso y queso fresco boyacense, un postre tradicional de Boyacá.",
+        "slug": "arequipe-con-queso-itd2",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "arequipe con queso",
+          "postre boyacense",
+          "dulce de leche",
+          "queso fresco",
+          "tradición colombiana",
+          "sabores de Boyacá",
+          "postre colombiano",
+          "arequipe artesanal",
+          "queso boyacense",
+          "delicias de Boyacá."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590597/red-social/ayljoylzn5yfxild2q6m.png"
+        ],
+        "componentes": [
+          "Arequipe (dulce de leche),",
+          "queso fresco boyacense"
+        ],
+        "sections": [
+          "s10"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "f849739f-593d-4c13-86e3-d2072b929cd4",
+        "nombre": "Trucha al Ajillo",
+        "precio": 35000,
+        "descripcion": "La Trucha al Ajillo es una opción culinaria que combina los sabores frescos y auténticos de la región boyacense. Este platillo presenta una trucha cuidadosamente seleccionada, dorada a la perfección en una mezcla de ajo picado y aceite de oliva, realzada con un toque de limón para resaltar su frescura natural. Se acompaña de patacones crujientes que aportan una textura contrastante y un arroz suave que complementa el conjunto. La ensalada de tomate, cebolla y cilantro añade una nota refrescante y equilibrada, perfecta para un almuerzo ligero y típico. Esta combinación no solo deleita el paladar, sino que también ofrece una experiencia gastronómica que honra las tradiciones locales.",
+        "descripcionCorta": "Trucha al ajillo con ajo, limón, patacones, arroz y ensalada fresca.",
+        "slug": "trucha-al-ajillo-odds",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "Trucha al ajillo",
+          "trucha fresca",
+          "ajo",
+          "limón",
+          "patacones",
+          "ensalada boyacense",
+          "almuerzo típico",
+          "cocina regional",
+          "gastronomía boyacense",
+          "plato tradicional."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png"
+        ],
+        "componentes": [
+          "Trucha fresca",
+          "ajo picado",
+          "aceite de oliva",
+          "limón",
+          "patacones",
+          "arroz",
+          "ensalada de tomate, cebolla y cilantro"
+        ],
+        "sections": [
+          "s13"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "63cdfdd0-a5cf-4da7-932b-1bbb874615f6",
+        "nombre": "Salchipapas premium",
+        "precio": 25000,
+        "descripcion": "Disfruta de una experiencia culinaria única con nuestras Salchipapas premium. Este plato tradicional colombiano ha sido cuidadosamente elaborado con ingredientes de la más alta calidad para garantizar un sabor exquisito que deleitará tus sentidos. Ofrecemos dos tamaños para adaptarse a tus necesidades: grande y mediano. Cada porción incluye una deliciosa combinación de salchichas jugosas, papas crujientes, tocineta ahumada, maíz dulce, y una mezcla sabrosa de pollo y carne desmenuzados. Además, hemos añadido chorizo y una generosa capa de queso derretido para completar esta obra maestra gastronómica. Perfecto para compartir con amigos y familiares o para disfrutar en solitario, nuestras Salchipapas premium son la opción ideal para cualquier ocasión.",
+        "descripcionCorta": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso.",
+        "slug": "salchipapas-premium-zyuv",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "Salchipapas premium",
+          "salchipapa colombiana",
+          "comida tradicional",
+          "ingredientes de calidad",
+          "salchichas",
+          "papas",
+          "tocineta",
+          "chorizo",
+          "queso",
+          "maíz dulce",
+          "pollo",
+          "carne desmenuzada",
+          "plato colombiano",
+          "comida rápida",
+          "snack gourmet."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg",
+          "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/rymikw71cb7v1komguv7.jpg"
+        ],
+        "componentes": [
+          "Salchichas",
+          "Papas",
+          "Tocineta",
+          "Maíz dulce",
+          "Pollo y carné desmenuzados",
+          "Chorizo",
+          "Queso"
+        ],
+        "sections": [
+          "s8"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": true,
+        "variantes": [
+          {
+            "id": "cc1b495a-faac-45b8-93d4-79f7142826f9",
+            "nombre": "Pequeña",
+            "sku": "Mediana",
+            "precio": 25000,
+            "stock": null,
+            "stockIlimitado": true,
+            "isActive": true,
+            "imagenUrl": null,
+            "orden": 0,
+            "options": []
+          },
+          {
+            "id": "17527060-de01-4a0b-a8d8-6ba1e9cd7e98",
+            "nombre": "Mediana",
+            "sku": null,
+            "precio": 35000,
+            "stock": null,
+            "stockIlimitado": true,
+            "isActive": true,
+            "imagenUrl": null,
+            "orden": 1,
+            "options": []
+          },
+          {
+            "id": "293ca8a9-90d9-4774-8faa-3a4ee7684073",
+            "nombre": "Grande",
+            "sku": null,
+            "precio": 45000,
+            "stock": null,
+            "stockIlimitado": true,
+            "isActive": true,
+            "imagenUrl": null,
+            "orden": 2,
+            "options": []
+          }
+        ],
+        "isFeatured": false
+      }
+    ],
+    "eac4933c-ceae-4059-97da-34884799ac38": [
+      {
+        "id": "43cbdf39-2c15-41b7-a733-5945d04c4615",
+        "nombre": "Coctel de Camarones",
+        "precio": 23000,
+        "descripcion": "El Coctel de Camarones es una entrada ideal para aquellos que buscan un plato ligero y refrescante. Este coctel combina camarones cocidos de alta calidad con una salsa rosa cremosa, elaborada meticulosamente a partir de una mezcla de mayonesa, ketchup y un toque de jugo de limón, que aporta un equilibrio perfecto entre lo dulce y lo ácido. La cebolla picada añade un crujiente sutil, mientras que el cilantro fresco resalta los sabores con su aroma característico. Esta delicia se sirve fría, garantizando una experiencia gastronómica refrescante que fusiona el sabor boyacense con influencias costeras, convirtiéndola en una opción perfecta para abrir el apetito.",
+        "descripcionCorta": "Coctel de camarones frescos con salsa rosa, cebolla y cilantro, fusionado con sabores boyacenses.",
+        "slug": "coctel-de-camarones-1eg2",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cóctel de camarones",
+          "salsa rosa",
+          "camarones frescos",
+          "entrada ligera",
+          "cocina boyacense",
+          "fusión costera",
+          "cebolla picada",
+          "cilantro fresco",
+          "jugo de limón",
+          "aperitivo frío",
+          "gastronomía colombiana."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png"
+        ],
+        "componentes": [
+          "Camarones cocidos",
+          "salsa rosa (mayonesa, ketchup, jugo de limón)",
+          "cebolla picada",
+          "cilantro fresco"
+        ],
+        "sections": [
+          "s125",
+          "s13"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": true
+      },
+      {
+        "id": "31b18ab8-264d-48e0-a4a0-0385ed990eeb",
+        "nombre": "Pulpo a la Parrilla",
+        "precio": 58000,
+        "descripcion": "Disfruta de nuestro Pulpo a la Parrilla, un homenaje a la cocina mexicana, cocido lentamente y aderezado con un vibrante chimichurri tex-mex. Perfecto para los amantes de los sabores intensos y auténticos.",
+        "descripcionCorta": "Pulpo a la parrilla con chimichurri tex-mex, homenaje a la cocina mexicana.",
+        "slug": "pulpo-a-la-parrilla-qwxs",
+        "prioridad": 0,
+        "status": "disponible",
+        "etiquetaEspecial": "novedad",
+        "tags": [
+          "pulpo a la parrilla",
+          "chimichurri tex-mex",
+          "cocina mexicana",
+          "plato fuerte",
+          "comida internacional",
+          "sabores intensos"
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777589553/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/catalog-5083fc77938a-v1.png"
+        ],
+        "componentes": [
+          "Pulpo fresco",
+          "chimichurri tex-mex",
+          "especias",
+          "aceite de oliva"
+        ],
+        "sections": [
+          "s79"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "precio": 12000,
+        "descripcion": "Descubre el auténtico sabor de Boyacá con nuestras Empanadas Boyacenses. Elaboradas con una masa de maíz cuidadosamente preparada, estas empanadas ofrecen una textura crujiente por fuera y un relleno jugoso por dentro. Cada empanada está rellena de una deliciosa mezcla de carne molida, papa y cebolla, cocinada a fuego lento para resaltar sus sabores. Acompañadas de un ají picante casero, estas empanadas proporcionan una explosión de sabor en cada bocado, ideal para aquellos que buscan una experiencia culinaria auténtica y picante.",
+        "descripcionCorta": "Empanadas de maíz rellenas de carne y papa, con ají picante casero.",
+        "slug": "empanadas-boyacenses-9qzg",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "empanadas boyacenses",
+          "empanadas de maíz",
+          "carne molida",
+          "papa",
+          "cebolla",
+          "ají picante",
+          "comida tradicional",
+          "cocina colombiana",
+          "snacks",
+          "aperitivos"
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/zityhqyidq561kfqm96g.png"
+        ],
+        "componentes": [
+          "3 Empanadas Boyacenses",
+          "Masa de maíz",
+          "Relleno de carne molida con papa y cebolla",
+          "Ají picante casero."
+        ],
+        "sections": [
+          "s125"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "07ef6c82-0475-4f74-8248-6ff1d4941d68",
+        "nombre": "Cuajada con Melao",
+        "precio": 8000,
+        "descripcion": "La Cuajada con Melao es una delicia artesanal que captura la esencia de la tradición culinaria boyacense. Este postre exquisito está elaborado con cuajada fresca, que se caracteriza por su textura suave y cremosa, y se acompaña de melao, una miel de panela que aporta un dulzor natural y auténtico. La combinación de estos ingredientes crea una experiencia gustativa única, donde la frescura de la cuajada se equilibra perfectamente con el toque dulce del melao. Ideal para disfrutar en cualquier ocasión, este postre no solo deleita el paladar, sino que también ofrece un vistazo a la rica herencia cultural de Boyacá.",
+        "descripcionCorta": "Postre boyacense con cuajada fresca y melao, combinando tradición y dulzor natural en cada bocado.",
+        "slug": "cuajada-con-melao-eql0",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cuajada con melao",
+          "postre boyacense",
+          "cuajada artesanal",
+          "miel de panela",
+          "dulzor natural",
+          "tradición boyacense",
+          "postre artesanal",
+          "cuajada fresca",
+          "melao dulce."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/phwoel4i49z25oi6a9jv.png"
+        ],
+        "componentes": [
+          "Cuajada fresca",
+          "melao (miel de panela).",
+          "Cuajada artesanal con melao dulce, un postre boyacense clásico que combina frescura y dulzor natural.",
+          "Cuajada fresca, melao (miel de panela)."
+        ],
+        "sections": [
+          "s10"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      }
+    ]
+  },
+  "reads": [
+    {
+      "group": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+      "name": "getGroupProductsPublic"
+    },
+    {
+      "group": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+      "name": "getGroupProductsPublic"
+    },
+    {
+      "group": "eac4933c-ceae-4059-97da-34884799ac38",
+      "name": "getGroupProductsPublic"
+    }
+  ],
+  "action": "609a3ca9c3d1cbc3f77f45db931e0d12da2e1970ca",
+  "status": "PASS",
+  "log": {
+    "reads": [],
+    "blocked": [
+      {
+        "url": "https://www.googletagmanager.com/gtag/js",
+        "method": "GET",
+        "reason": "contact/analytics deliberately blocked"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js",
+        "method": "GET",
+        "reason": "contact/analytics deliberately blocked"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js",
+        "method": "GET",
+        "reason": "contact/analytics deliberately blocked"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js",
+        "method": "GET",
+        "reason": "contact/analytics deliberately blocked"
+      }
+    ],
+    "errors": [],
+    "console": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      }
+    ],
+    "httpFailures": [],
+    "requestFailures": [
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+        "error": "net::ERR_FAILED"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+        "error": "net::ERR_FAILED"
+      },
+      {
+        "url": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&group=bebidas",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+        "error": "net::ERR_FAILED"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+        "error": "net::ERR_FAILED"
+      }
+    ],
+    "responses": [
+      {
+        "path": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+        "status": 200
+      },
+      {
+        "path": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+        "status": 200
+      },
+      {
+        "path": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+        "status": 200
+      }
+    ]
+  }
+}

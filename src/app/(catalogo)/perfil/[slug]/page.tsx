@@ -68,7 +68,7 @@ export default async function NegocioPage({ params, searchParams }: Props) {
 
   if (!negocio) {
     return (
-      <div className="error-container text-center sm:mt-40">
+      <div className="error-container text-center min-[769px]:mt-40">
         Error al cargar el perfil del negocio.
       </div>
     );
@@ -84,14 +84,14 @@ export default async function NegocioPage({ params, searchParams }: Props) {
   // === Manejo de errores ===
   if (!result.ok) {
     return (
-      <div className="error-container text-center sm:mt-40">
+      <div className="error-container text-center min-[769px]:mt-40">
         Error al cargar productos: {result.message}
       </div>
     );
   }
   if (!conteos.ok) {
     return (
-      <div className="error-container text-center sm:mt-40">
+      <div className="error-container text-center min-[769px]:mt-40">
         Error al cargar conteos: {conteos.message}
       </div>
     );
@@ -111,7 +111,7 @@ export default async function NegocioPage({ params, searchParams }: Props) {
 
   // === Render principal ===
   return (
-    <div className="sm:mt-40 mb-20">
+    <div className="min-[769px]:mt-40 mb-20">
       <Suspense fallback={<div className="loading-skeleton">Cargando perfil...</div>}>
         <PerfilUsuarioHeader
           activeTabComponent="Inicio"

@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 e2e/business-profile-premium/generic.spec.cjs:3:1 › catalogo agrupado general: simulacion de presentacion, relaciones originales (32.8s)
+
+  1 passed (34.9s)

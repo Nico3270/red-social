@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "initial": [
+    "/producto/cuajada-con-melao-eql0",
+    "/producto/pollo-en-salsa-criolla-y8gq",
+    "/producto/pulpo-a-la-parrilla-qwxs",
+    "/producto/empanadas-boyacenses-9qzg",
+    "/producto/coctel-de-camarones-1eg2",
+    "/producto/mojarra-frita-qtt6",
+    "/producto/cheesecake-de-arandanos-bq1o",
+    "/producto/salchipapas-premium-zyuv",
+    "/producto/chuleta-de-pollo-apanada-i98c",
+    "/producto/bandeja-paisa-8j6g",
+    "/producto/bandeja-de-carnes-mixta-s5rj",
+    "/producto/jugo-de-maracuya-vhh3",
+    "/producto/arequipe-con-queso-itd2",
+    "/producto/granizado-de-limon-yq5b",
+    "/producto/pollo-asado-boyacense-afpl",
+    "/producto/salchipapa-colombiano",
+    "/producto/carne-de-res-a-la-parrilla-2sxl",
+    "/producto/trucha-al-ajillo-odds",
+    "/producto/cerdo-ahumado-az6g"
+  ],
+  "final": [
+    "/producto/cuajada-con-melao-eql0",
+    "/producto/pollo-en-salsa-criolla-y8gq",
+    "/producto/pulpo-a-la-parrilla-qwxs",
+    "/producto/empanadas-boyacenses-9qzg",
+    "/producto/coctel-de-camarones-1eg2",
+    "/producto/mojarra-frita-qtt6",
+    "/producto/cheesecake-de-arandanos-bq1o",
+    "/producto/salchipapas-premium-zyuv",
+    "/producto/chuleta-de-pollo-apanada-i98c",
+    "/producto/bandeja-paisa-8j6g",
+    "/producto/bandeja-de-carnes-mixta-s5rj",
+    "/producto/jugo-de-maracuya-vhh3",
+    "/producto/arequipe-con-queso-itd2",
+    "/producto/granizado-de-limon-yq5b",
+    "/producto/pollo-asado-boyacense-afpl",
+    "/producto/salchipapa-colombiano",
+    "/producto/carne-de-res-a-la-parrilla-2sxl",
+    "/producto/trucha-al-ajillo-odds",
+    "/producto/cerdo-ahumado-az6g"
+  ],
+  "unique": true,
+  "lastCard": {
+    "x": 8,
+    "y": 75.1875,
+    "width": 374,
+    "height": 331.84375
+  },
+  "bottomNavigation": {
+    "x": 0,
+    "y": 836,
+    "width": 390,
+    "height": 64
+  },
+  "remoteWrites": false,
+  "log": {
+    "errors": [],
+    "console": [
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586993/red-social/rs5hd4bu3ucblqinnsnp.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+      }
+    ],
+    "blocked": [],
+    "httpFailures": []
+  }
+}

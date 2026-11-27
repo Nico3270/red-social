@@ -1,0 +1,2422 @@
+{
+  "informacionNegocio": {
+    "nombreNegocio": "Pariila Internacional Tunja",
+    "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+    "descripcionNegocio": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo",
+    "telefonoNegocio": "+573182293083",
+    "ciudadNegocio": "Tunja",
+    "departamentoNegocio": "Boyacá",
+    "direccionNegocio": "CRA 14 # 7-36 Tunja",
+    "telefonoContacto": "+573182293083",
+    "imagenPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+    "imagenPortada": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png",
+    "sitioWeb": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "urlGoogleMaps": "https://www.google.com/maps?q=5.542843766403192,-73.35332528302003",
+    "facebook": "https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/",
+    "instagram": "myckeo-principal",
+    "twitter": "",
+    "tiktok": "https://www.tiktok.com/@camilalara031",
+    "youtube": "https://www.youtube.com/channel/UCOANtcwoFl_Hm02fMWVIgGg",
+    "latitudNegocio": 5.542843766403192,
+    "longitudNegocio": -73.35332528302003,
+    "categoriaIds": [
+      "2",
+      "11"
+    ],
+    "seccionesIds": [
+      "s8",
+      "s9",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s16",
+      "s19",
+      "s21",
+      "s79",
+      "s62",
+      "s63",
+      "s64",
+      "s65",
+      "s67",
+      "s68"
+    ],
+    "estadoNegocio": "activo",
+    "visibility": "PUBLISHED",
+    "configReservation": true,
+    "configEncuestas": true,
+    "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26"
+  },
+  "productos": [
+    {
+      "id": "07ef6c82-0475-4f74-8248-6ff1d4941d68",
+      "nombre": "Cuajada con Melao",
+      "precio": 8000,
+      "descripcion": "La Cuajada con Melao es una delicia artesanal que captura la esencia de la tradición culinaria boyacense. Este postre exquisito está elaborado con cuajada fresca, que se caracteriza por su textura suave y cremosa, y se acompaña de melao, una miel de panela que aporta un dulzor natural y auténtico. La combinación de estos ingredientes crea una experiencia gustativa única, donde la frescura de la cuajada se equilibra perfectamente con el toque dulce del melao. Ideal para disfrutar en cualquier ocasión, este postre no solo deleita el paladar, sino que también ofrece un vistazo a la rica herencia cultural de Boyacá.",
+      "descripcionCorta": "Postre boyacense con cuajada fresca y melao, combinando tradición y dulzor natural en cada bocado.",
+      "slug": "cuajada-con-melao-eql0",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "cuajada con melao",
+        "postre boyacense",
+        "cuajada artesanal",
+        "miel de panela",
+        "dulzor natural",
+        "tradición boyacense",
+        "postre artesanal",
+        "cuajada fresca",
+        "melao dulce."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587629/red-social/phwoel4i49z25oi6a9jv.png"
+      ],
+      "componentes": [
+        "Cuajada fresca",
+        "melao (miel de panela).",
+        "Cuajada artesanal con melao dulce, un postre boyacense clásico que combina frescura y dulzor natural.",
+        "Cuajada fresca, melao (miel de panela)."
+      ],
+      "sections": [
+        "s10"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "1be892ce-b916-4f09-b727-78613ecb1357",
+      "nombre": "Pollo en Salsa Criolla",
+      "precio": 16500,
+      "descripcion": "Disfruta de un plato que combina lo mejor de la cocina tradicional con ingredientes frescos y de calidad. Nuestra \"Pollo en Salsa Criolla\" presenta una jugosa pechuga de pollo, cocinada a la perfección y bañada en una salsa criolla casera, elaborada con tomate, cebolla y pimentón. Este plato se acompaña de arroz blanco esponjoso y plátano maduro frito, ofreciendo un equilibrio ideal de sabores dulces y salados. Perfecto para quienes buscan un sabor auténtico y reconfortante en cada bocado.",
+      "descripcionCorta": "Pollo en salsa criolla, arroz blanco y plátano maduro frito, sabores tradicionales y frescos.",
+      "slug": "pollo-en-salsa-criolla-y8gq",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "pollo en salsa criolla",
+        "pechuga de pollo",
+        "salsa criolla casera",
+        "arroz blanco",
+        "plátano maduro frito",
+        "cocina tradicional",
+        "comida casera",
+        "sabores auténticos",
+        "comida reconfortante",
+        "platos regionales."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587128/red-social/p8p7sqyiotx49nj8mnoj.png"
+      ],
+      "componentes": [
+        "Pechuga de pollo",
+        "salsa criolla (tomate, cebolla, pimentón),",
+        "arroz blanco,",
+        "plátano maduro frito."
+      ],
+      "sections": [
+        "s79",
+        "s21",
+        "s13"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "31b18ab8-264d-48e0-a4a0-0385ed990eeb",
+      "nombre": "Pulpo a la Parrilla",
+      "precio": 58000,
+      "descripcion": "Disfruta de nuestro Pulpo a la Parrilla, un homenaje a la cocina mexicana, cocido lentamente y aderezado con un vibrante chimichurri tex-mex. Perfecto para los amantes de los sabores intensos y auténticos.",
+      "descripcionCorta": "Pulpo a la parrilla con chimichurri tex-mex, homenaje a la cocina mexicana.",
+      "slug": "pulpo-a-la-parrilla-qwxs",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "novedad",
+      "tags": [
+        "pulpo a la parrilla",
+        "chimichurri tex-mex",
+        "cocina mexicana",
+        "plato fuerte",
+        "comida internacional",
+        "sabores intensos"
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777589553/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/catalog-5083fc77938a-v1.png"
+      ],
+      "componentes": [
+        "Pulpo fresco",
+        "chimichurri tex-mex",
+        "especias",
+        "aceite de oliva"
+      ],
+      "sections": [
+        "s79"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+      "nombre": "Empanadas Boyacenses",
+      "precio": 12000,
+      "descripcion": "Descubre el auténtico sabor de Boyacá con nuestras Empanadas Boyacenses. Elaboradas con una masa de maíz cuidadosamente preparada, estas empanadas ofrecen una textura crujiente por fuera y un relleno jugoso por dentro. Cada empanada está rellena de una deliciosa mezcla de carne molida, papa y cebolla, cocinada a fuego lento para resaltar sus sabores. Acompañadas de un ají picante casero, estas empanadas proporcionan una explosión de sabor en cada bocado, ideal para aquellos que buscan una experiencia culinaria auténtica y picante.",
+      "descripcionCorta": "Empanadas de maíz rellenas de carne y papa, con ají picante casero.",
+      "slug": "empanadas-boyacenses-9qzg",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "empanadas boyacenses",
+        "empanadas de maíz",
+        "carne molida",
+        "papa",
+        "cebolla",
+        "ají picante",
+        "comida tradicional",
+        "cocina colombiana",
+        "snacks",
+        "aperitivos"
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/zityhqyidq561kfqm96g.png"
+      ],
+      "componentes": [
+        "3 Empanadas Boyacenses",
+        "Masa de maíz",
+        "Relleno de carne molida con papa y cebolla",
+        "Ají picante casero."
+      ],
+      "sections": [
+        "s125"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "43cbdf39-2c15-41b7-a733-5945d04c4615",
+      "nombre": "Coctel de Camarones",
+      "precio": 23000,
+      "descripcion": "El Coctel de Camarones es una entrada ideal para aquellos que buscan un plato ligero y refrescante. Este coctel combina camarones cocidos de alta calidad con una salsa rosa cremosa, elaborada meticulosamente a partir de una mezcla de mayonesa, ketchup y un toque de jugo de limón, que aporta un equilibrio perfecto entre lo dulce y lo ácido. La cebolla picada añade un crujiente sutil, mientras que el cilantro fresco resalta los sabores con su aroma característico. Esta delicia se sirve fría, garantizando una experiencia gastronómica refrescante que fusiona el sabor boyacense con influencias costeras, convirtiéndola en una opción perfecta para abrir el apetito.",
+      "descripcionCorta": "Coctel de camarones frescos con salsa rosa, cebolla y cilantro, fusionado con sabores boyacenses.",
+      "slug": "coctel-de-camarones-1eg2",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "cóctel de camarones",
+        "salsa rosa",
+        "camarones frescos",
+        "entrada ligera",
+        "cocina boyacense",
+        "fusión costera",
+        "cebolla picada",
+        "cilantro fresco",
+        "jugo de limón",
+        "aperitivo frío",
+        "gastronomía colombiana."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png"
+      ],
+      "componentes": [
+        "Camarones cocidos",
+        "salsa rosa (mayonesa, ketchup, jugo de limón)",
+        "cebolla picada",
+        "cilantro fresco"
+      ],
+      "sections": [
+        "s125",
+        "s13"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "45acac87-83a0-45d8-937c-5993d7027f71",
+      "nombre": "Mojarra Frita",
+      "precio": 35000,
+      "descripcion": "La mojarra frita es un platillo clásico que combina tradición y sabor en cada bocado. Este platillo incluye una mojarra cuidadosamente seleccionada y frita hasta alcanzar una textura crujiente por fuera y jugosa por dentro. Se acompaña de papas a la francesa doradas, yuca frita de exterior crujiente y corazón suave, arroz blanco perfectamente cocido y una ensalada fresca con frutas, que aporta un toque refrescante y balanceado al conjunto. Ideal para quienes buscan disfrutar de una comida completa y sabrosa.",
+      "descripcionCorta": "Mojarra frita con papas, yuca, arroz y ensalada de frutas fresca.",
+      "slug": "mojarra-frita-qtt6",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "mojarra frita",
+        "papas a la francesa",
+        "yuca frita",
+        "arroz blanco",
+        "ensalada con frutas",
+        "comida tradicional",
+        "plato principal",
+        "comida completa",
+        "pescado frito."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751906408/magicSurprise_images/xojfgwo3284ug4xcdomu.jpg"
+      ],
+      "componentes": [
+        "Mojarra frita",
+        "Papas a la francesa",
+        "Yuca frita",
+        "Arroz blanco",
+        "Ensalada con frutas"
+      ],
+      "sections": [
+        "s79",
+        "s13"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "5ee0be8d-ed2c-4f90-9afc-628c8c796e28",
+      "nombre": "Cheesecake de Arándanos",
+      "precio": 23000,
+      "descripcion": "Disfruta de un exquisito cheesecake de arándanos, elaborado con una base cremosa de queso y una capa de mermelada de arándanos y frutillas frescas. Perfecto para los amantes de los postres dulces y afrutados.",
+      "descripcionCorta": "Delicioso cheesecake con mermelada de arándanos y frutillas frescas.",
+      "slug": "cheesecake-de-arandanos-bq1o",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "novedad",
+      "tags": [
+        "cheesecake",
+        "arándanos",
+        "frutillas",
+        "postre",
+        "dulce",
+        "cremoso",
+        "fresco"
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1777590262/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/catalog-2fa7a233d67a-v1.png"
+      ],
+      "componentes": [
+        "Queso crema",
+        "mermelada de arándanos",
+        "frutillas frescas",
+        "base de galleta"
+      ],
+      "sections": [
+        "s79",
+        "s10"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "63cdfdd0-a5cf-4da7-932b-1bbb874615f6",
+      "nombre": "Salchipapas premium",
+      "precio": 25000,
+      "descripcion": "Disfruta de una experiencia culinaria única con nuestras Salchipapas premium. Este plato tradicional colombiano ha sido cuidadosamente elaborado con ingredientes de la más alta calidad para garantizar un sabor exquisito que deleitará tus sentidos. Ofrecemos dos tamaños para adaptarse a tus necesidades: grande y mediano. Cada porción incluye una deliciosa combinación de salchichas jugosas, papas crujientes, tocineta ahumada, maíz dulce, y una mezcla sabrosa de pollo y carne desmenuzados. Además, hemos añadido chorizo y una generosa capa de queso derretido para completar esta obra maestra gastronómica. Perfecto para compartir con amigos y familiares o para disfrutar en solitario, nuestras Salchipapas premium son la opción ideal para cualquier ocasión.",
+      "descripcionCorta": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso.",
+      "slug": "salchipapas-premium-zyuv",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "Salchipapas premium",
+        "salchipapa colombiana",
+        "comida tradicional",
+        "ingredientes de calidad",
+        "salchichas",
+        "papas",
+        "tocineta",
+        "chorizo",
+        "queso",
+        "maíz dulce",
+        "pollo",
+        "carne desmenuzada",
+        "plato colombiano",
+        "comida rápida",
+        "snack gourmet."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg",
+        "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/rymikw71cb7v1komguv7.jpg"
+      ],
+      "componentes": [
+        "Salchichas",
+        "Papas",
+        "Tocineta",
+        "Maíz dulce",
+        "Pollo y carné desmenuzados",
+        "Chorizo",
+        "Queso"
+      ],
+      "sections": [
+        "s8"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": true,
+      "variantes": [
+        {
+          "id": "cc1b495a-faac-45b8-93d4-79f7142826f9",
+          "nombre": "Pequeña",
+          "sku": "Mediana",
+          "precio": 25000,
+          "stock": null,
+          "stockIlimitado": true,
+          "isActive": true,
+          "imagenUrl": null,
+          "orden": 0,
+          "options": []
+        },
+        {
+          "id": "17527060-de01-4a0b-a8d8-6ba1e9cd7e98",
+          "nombre": "Mediana",
+          "sku": null,
+          "precio": 35000,
+          "stock": null,
+          "stockIlimitado": true,
+          "isActive": true,
+          "imagenUrl": null,
+          "orden": 1,
+          "options": []
+        },
+        {
+          "id": "293ca8a9-90d9-4774-8faa-3a4ee7684073",
+          "nombre": "Grande",
+          "sku": null,
+          "precio": 45000,
+          "stock": null,
+          "stockIlimitado": true,
+          "isActive": true,
+          "imagenUrl": null,
+          "orden": 2,
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "6670a118-4714-43cd-9afb-4a0c6bd9f5d4",
+      "nombre": "Chuleta de pollo apanada",
+      "precio": 35000,
+      "descripcion": "Disfruta de una experiencia culinaria completa con nuestra bandeja de chuleta de pollo apanada. Este plato cuidadosamente preparado incluye una jugosa chuleta de pollo, empanizada a la perfección para ofrecer una textura crujiente y un sabor delicioso. Acompañada de un arroz blanco esponjoso, nuestra ensalada de la casa fresca y vibrante complementa perfectamente el plato. Para una explosión de sabor adicional, hemos incluido papas a la francesa doradas y yuca frita, que añaden un toque crujiente. Completa tu comida con una bebida de tu elección para refrescar tu paladar. Ideal para un almuerzo completo y satisfactorio.",
+      "descripcionCorta": "Chuleta de pollo crujiente con arroz, ensalada, papas, yuca frita y bebida.",
+      "slug": "chuleta-de-pollo-apanada-i98c",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "chuleta de pollo apanada",
+        "arroz blanco",
+        "ensalada fresca",
+        "papas a la francesa",
+        "yuca frita",
+        "comida completa",
+        "almuerzo",
+        "bandeja de pollo",
+        "comida deliciosa",
+        "bebida."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1757658199/red-social/avhysd559xxz6d3mtydr.jpg"
+      ],
+      "componentes": [
+        "Chuleta de pollo",
+        "Arroz blanco",
+        "Ensalada de la casa",
+        "Papás a la francesa",
+        "Yuca frita",
+        "Bebida adicional"
+      ],
+      "sections": [
+        "s11",
+        "s19",
+        "s21"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "77d14ce8-363e-4816-9484-ed7c6456f98b",
+      "nombre": "Bandeja Paisa",
+      "precio": 17000,
+      "descripcion": "La Bandeja Paisa es un plato emblemático de la cocina colombiana, conocido por su rica combinación de sabores y su generosa porción. Este platillo tradicional incluye frijoles bien cocidos, un acompañamiento esencial, junto con arroz blanco que aporta una base suave y reconfortante. El chorizo, sabroso y especiado, se complementa con un huevo frito que añade una textura cremosa. El chicharrón crujiente ofrece un contraste de textura y sabor, mientras que el aguacate proporciona una frescura cremosa. Las tajadas de maduro, dulces y tiernas, equilibran los sabores salados del plato. Finalmente, una arepa completa esta experiencia culinaria, ofreciendo un toque de maíz que es característico de la región. La Bandeja Paisa es una representación auténtica de la cultura gastronómica de Colombia, perfecta para quienes buscan disfrutar de una comida completa y satisfactoria.",
+      "descripcionCorta": "Disfruta de la tradicional Bandeja Paisa: frijoles, arroz, chorizo, huevo, chicharrón, aguacate, tajadas de maduro, arepa.",
+      "slug": "bandeja-paisa-8j6g",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "Bandeja Paisa",
+        "plato colombiano",
+        "frijoles",
+        "arroz",
+        "chorizo",
+        "huevo",
+        "chicharrón",
+        "aguacate",
+        "tajadas de maduro",
+        "arepa",
+        "comida tradicional",
+        "cocina colombiana."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913405/magicSurprise_images/tvt0jugpjy8nynfzcc47.jpg"
+      ],
+      "componentes": [
+        "Frijoles",
+        "Arroz",
+        "Chorizo",
+        "Huevo",
+        "Chicharrón",
+        "Aguacate",
+        "Tajadas de maduro",
+        "Arroz",
+        "Arepa"
+      ],
+      "sections": [
+        "s11",
+        "s21",
+        "s79"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "78a153ef-7fe0-4e27-a0c0-5b5fe5bf0a0c",
+      "nombre": "Bandeja de carnes mixta especial 1",
+      "precio": 38000,
+      "descripcion": "La Bandeja de Carnes Mixta es una opción culinaria versátil y completa, ideal para compartir en reuniones familiares o eventos especiales. Este surtido incluye una selección de carnes de alta calidad: carne de res y cerdo que destacan por su sabor y textura, además de alitas BBQ que aportan un toque ahumado y dulce. Para los amantes del mar, el pescado incluido ofrece una opción más ligera y saludable. Los acompañamientos tradicionales como las papas criollas y la yuca frita añaden un contraste crujiente, mientras que el maduro asado con queso y bocadillo ofrece un equilibrio perfecto entre dulce y salado. Esta bandeja está diseñada para satisfacer una amplia gama de gustos y preferencias gastronómicas.",
+      "descripcionCorta": "Bandeja variada con carne de res, cerdo, alitas BBQ, pescado, papas criollas, yuca frita y maduro asado.",
+      "slug": "bandeja-de-carnes-mixta-s5rj",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "Carne de res",
+        "carne de cerdo",
+        "alitas BBQ",
+        "pescado",
+        "papas criollas",
+        "yuca frita",
+        "maduro asado",
+        "bandeja mixta",
+        "comida compartida",
+        "reunión familiar",
+        "evento especial."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752647840/red-social/bfx1n40iedrfauppywp9.jpg"
+      ],
+      "componentes": [
+        "Carne de res",
+        "Carne de cerdo",
+        "Alitas BBQ",
+        "Pescado",
+        "Papas criollas",
+        "Yuca frita",
+        "Maduro asado con queso y bocadillo"
+      ],
+      "sections": [
+        "s12",
+        "s13",
+        "s79"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "7c167009-2995-4fa5-8bb7-5004d1eadea5",
+      "nombre": "Jugo de Maracuyá",
+      "precio": 7000,
+      "descripcion": "El jugo de maracuyá es una bebida refrescante que captura la esencia de los sabores tropicales de Boyacá. Elaborado con maracuyá fresca, este jugo ofrece un equilibrio perfecto entre notas ácidas y dulces, proporcionando una experiencia gustativa única. La combinación de agua y un toque de azúcar o panela realza su sabor natural, mientras que el hielo lo convierte en la opción ideal para acompañar tus comidas y refrescarte en cualquier momento del día.",
+      "descripcionCorta": "Jugo de maracuyá fresco de Boyacá, con azúcar, panela y hielo, perfecto para refrescarse.",
+      "slug": "jugo-de-maracuya-vhh3",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "jugo de maracuyá",
+        "bebida tropical",
+        "maracuyá fresca",
+        "refresco natural",
+        "Boyacá",
+        "jugo natural",
+        "bebida refrescante",
+        "sabores tropicales",
+        "azúcar",
+        "panela",
+        "bebida ácida y dulce."
+      ],
+      "categoriaId": "11",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590948/red-social/dt2njre2aq7uuqxatkp6.png"
+      ],
+      "componentes": [
+        "Maracuyá fresca",
+        "agua",
+        "azúcar o panela, hielo."
+      ],
+      "sections": [
+        "s67",
+        "s62"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "a14409b0-3f1a-4a23-aa34-4f5102e9820a",
+      "nombre": "Arequipe con Queso",
+      "precio": 12000,
+      "descripcion": "Descubre la perfecta combinación de sabores con nuestro Arequipe con Queso, un postre tradicional que captura la esencia de Boyacá. Este deleite se compone de un arequipe cremoso, elaborado cuidadosamente en la región para garantizar su textura suave y su sabor auténtico. Acompañado de queso fresco boyacense, cada bocado ofrece un equilibrio entre dulzura y frescura que resulta irresistible. Ideal para quienes buscan experimentar la rica herencia culinaria de Colombia en cada porción.",
+      "descripcionCorta": "Arequipe cremoso y queso fresco boyacense, un postre tradicional de Boyacá.",
+      "slug": "arequipe-con-queso-itd2",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "arequipe con queso",
+        "postre boyacense",
+        "dulce de leche",
+        "queso fresco",
+        "tradición colombiana",
+        "sabores de Boyacá",
+        "postre colombiano",
+        "arequipe artesanal",
+        "queso boyacense",
+        "delicias de Boyacá."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590597/red-social/ayljoylzn5yfxild2q6m.png"
+      ],
+      "componentes": [
+        "Arequipe (dulce de leche),",
+        "queso fresco boyacense"
+      ],
+      "sections": [
+        "s10"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "b063a2db-c6aa-4153-8214-34b393a93600",
+      "nombre": "Granizado de Limón",
+      "precio": 7000,
+      "descripcion": "El granizado de limón es una deliciosa y refrescante bebida que combina lo mejor de los ingredientes naturales para ofrecer una experiencia única y revitalizante. Elaborado con jugo de limón fresco, este granizado captura la esencia cítrica y vibrante del limón, ofreciendo un sabor auténtico que es a la vez dulce y ligeramente ácido. El hielo raspado proporciona una textura suave y refrescante, perfecta para los días calurosos, especialmente en climas como el de Boyacá. La dulzura del azúcar o panela equilibra el sabor, haciendo de este granizado un acompañamiento ideal para cualquier comida típica o un placer refrescante por sí solo.",
+      "descripcionCorta": "Granizado de limón con jugo fresco, hielo raspado, azúcar o panela; refrescante y perfecto para climas cálidos.",
+      "slug": "granizado-de-limon-yq5b",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "granizado de limón",
+        "bebida refrescante",
+        "limón natural",
+        "hielo raspado",
+        "azúcar",
+        "panela",
+        "bebida cítrica",
+        "refrescante boyacense",
+        "postre de limón",
+        "bebida tradicional",
+        "granizado casero",
+        "bebida de verano."
+      ],
+      "categoriaId": "11",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758590802/red-social/agnszdds45dxcwahxmas.png"
+      ],
+      "componentes": [
+        "Limón fresco",
+        "hielo raspado",
+        "azúcar o panela"
+      ],
+      "sections": [
+        "s67",
+        "s66"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "b424debe-3737-48b5-8a4f-0a85cf69b3d1",
+      "nombre": "Pollo Asado Boyacense",
+      "precio": 40000,
+      "descripcion": "El Pollo Asado Boyacense es una experiencia culinaria que combina tradición y sabor. Este plato destaca por su pollo entero, preparado con hierbas locales como el tomillo y el orégano, que le confieren un sabor ahumado y jugoso. Cada bocado es un viaje a la región de Boyacá, con sus sabores auténticos y reconfortantes. Acompañado de la clásica papa salada boyacense, que aporta una textura suave y un contrapunto perfecto al pollo, y una ensalada fresca de lechuga, tomate y cebolla, que añade un toque de frescura, este plato es ideal para quienes buscan una comida completa y equilibrada. Perfecto para disfrutarse en familia o con amigos, este plato es un reflejo de la rica herencia culinaria de Boyacá.",
+      "descripcionCorta": "Pollo asado con hierbas, papa salada boyacense y ensalada fresca.",
+      "slug": "pollo-asado-boyacense-afpl",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "pollo asado boyacense",
+        "hierbas locales",
+        "papa salada",
+        "ensalada fresca",
+        "comida tradicional boyacense",
+        "pollo con hierbas",
+        "gastronomía colombiana",
+        "plato típico Boyacá."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758586993/red-social/rs5hd4bu3ucblqinnsnp.png"
+      ],
+      "componentes": [
+        "Pollo entero",
+        "hierbas (tomillo, orégano)",
+        "papa salada",
+        "ensalada de lechuga, tomate y cebolla."
+      ],
+      "sections": [
+        "s13",
+        "s79"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "c1da45c9-7639-4821-b6ea-b530c202296b",
+      "nombre": "Salchipapa colombiano",
+      "precio": 23000,
+      "descripcion": "Disfruta de nuestra deliciosa Salchipapa colombiana, una combinación perfecta de papas a la francesa, granos de maíz, trozos de salchicha, chorizo, carne y pollo desmechado. Todo ello acompañado de queso derretido, guacamole y pico de gallo, creando una experiencia única de sabor. Ideal para compartir o disfrutar en cualquier momento del día.",
+      "descripcionCorta": "Salchipapa colombiana con variedad de ingredientes frescos.",
+      "slug": "salchipapa-colombiano",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "Salchipapa",
+        "comida colombiana",
+        "plato típico",
+        "comida rápida",
+        "Psriila Internacional",
+        "sabores auténticos",
+        "delicias",
+        "gourmet",
+        "antojitos"
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkwosk8qd/image/upload/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg"
+      ],
+      "componentes": [
+        "papas a la francesa",
+        "granos de maíz",
+        "trozos de salchicha",
+        "chorizo",
+        "carne",
+        "pollo desmechado",
+        "queso derretido",
+        "guacamole",
+        "pico de gallo"
+      ],
+      "sections": [
+        "s8"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "d33e6a58-1443-412a-90c0-bf7d68ba24cf",
+      "nombre": "Carne de Res a la Parrilla",
+      "precio": 40000,
+      "descripcion": "Disfruta de una experiencia culinaria auténtica con nuestra carne de res a la parrilla, cuidadosamente seleccionada para ofrecer una textura tierna y un sabor ahumado característico que deleitará tus sentidos. Este plato tradicional boyacense se complementa perfectamente con una arepa fresca, hecha al estilo local, que proporciona un toque de suavidad y sabor inigualable. El acompañamiento de chimichurri, elaborado con ingredientes frescos como ajo, perejil y aceite, realza cada bocado con su mezcla aromática y vibrante. Ya sea que prefieras lomo o churrasco, nuestro corte de res es sazonado con sal gruesa para resaltar su sabor natural, brindándote una experiencia gastronómica completa y satisfactoria.",
+      "descripcionCorta": "Carne de res tierna, sabor ahumado, arepa fresca, chimichurri vibrante, clásico boyacense.",
+      "slug": "carne-de-res-a-la-parrilla-2sxl",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "carne de res a la parrilla",
+        "sabor ahumado",
+        "arepa boyacense",
+        "chimichurri",
+        "lomo",
+        "churrasco",
+        "comida tradicional",
+        "cocina boyacense",
+        "plato típico",
+        "asado",
+        "gastronomía colombiana."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587275/red-social/hexomqdpnqpipwrxuoln.png"
+      ],
+      "componentes": [
+        "Corte de res (lomo o churrasco),",
+        "sal gruesa,",
+        "arepa boyacense,",
+        "chimichurri (ajo, perejil, aceite)."
+      ],
+      "sections": [
+        "s21",
+        "s79",
+        "s12"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "f849739f-593d-4c13-86e3-d2072b929cd4",
+      "nombre": "Trucha al Ajillo",
+      "precio": 35000,
+      "descripcion": "La Trucha al Ajillo es una opción culinaria que combina los sabores frescos y auténticos de la región boyacense. Este platillo presenta una trucha cuidadosamente seleccionada, dorada a la perfección en una mezcla de ajo picado y aceite de oliva, realzada con un toque de limón para resaltar su frescura natural. Se acompaña de patacones crujientes que aportan una textura contrastante y un arroz suave que complementa el conjunto. La ensalada de tomate, cebolla y cilantro añade una nota refrescante y equilibrada, perfecta para un almuerzo ligero y típico. Esta combinación no solo deleita el paladar, sino que también ofrece una experiencia gastronómica que honra las tradiciones locales.",
+      "descripcionCorta": "Trucha al ajillo con ajo, limón, patacones, arroz y ensalada fresca.",
+      "slug": "trucha-al-ajillo-odds",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "Trucha al ajillo",
+        "trucha fresca",
+        "ajo",
+        "limón",
+        "patacones",
+        "ensalada boyacense",
+        "almuerzo típico",
+        "cocina regional",
+        "gastronomía boyacense",
+        "plato tradicional."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png"
+      ],
+      "componentes": [
+        "Trucha fresca",
+        "ajo picado",
+        "aceite de oliva",
+        "limón",
+        "patacones",
+        "arroz",
+        "ensalada de tomate, cebolla y cilantro"
+      ],
+      "sections": [
+        "s13"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    },
+    {
+      "id": "f870d6c5-7813-46b3-9809-655bb1db605c",
+      "nombre": "Cerdo Ahumado",
+      "precio": 38000,
+      "descripcion": "El cerdo ahumado es una experiencia culinaria que combina tradición y sabor en cada bocado. Preparado con carne de cerdo cuidadosamente seleccionada y ahumada lentamente con madera local, este plato ofrece un sabor intenso y una textura tierna que deleitará tu paladar. Acompañado de yuca frita, que aporta un contraste crujiente, y una ensalada fresca de repollo y zanahoria, este plato captura la esencia de la cocina regional de Boyacá. El arroz complementa perfectamente la experiencia gastronómica, haciendo de este plato una opción completa y equilibrada para disfrutar de la auténtica cocina tradicional.",
+      "descripcionCorta": "Cerdo ahumado con yuca crujiente, arroz y ensalada fresca; tradición de Boyacá en cada bocado.",
+      "slug": "cerdo-ahumado-az6g",
+      "prioridad": 1,
+      "status": "disponible",
+      "etiquetaEspecial": "ninguna",
+      "tags": [
+        "cerdo ahumado",
+        "cocina Boyacá",
+        "yuca frita",
+        "ensalada de repollo",
+        "zanahoria",
+        "plato tradicional",
+        "comida regional",
+        "sabor intenso",
+        "carne de cerdo ahumada",
+        "gastronomía colombiana",
+        "comida auténtica."
+      ],
+      "categoriaId": "2",
+      "imagenes": [
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png",
+        "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587474/red-social/qnwxxrycdfeiqkhzv1eq.png"
+      ],
+      "componentes": [
+        "Carne de cerdo, ahumado con madera local",
+        "Yuca frita",
+        "Arroz",
+        "Ensalada de repollo y zanahoria."
+      ],
+      "sections": [
+        "s21",
+        "s79",
+        "s12"
+      ],
+      "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoContacto": "+573182293083",
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+      "stock": null,
+      "stockIlimitado": true,
+      "usaVariantes": false,
+      "variantes": []
+    }
+  ],
+  "publicaciones": [
+    {
+      "id": "cmhslo4up000243cl2hvcl8g7",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "✨ ¡Ven a visitarnos!\nHemos renovado nuestro espacio para que vivas una experiencia aún más especial.\nNuevas luces, un ambiente único… ¡te va a encantar!",
+      "multimedia": [
+        {
+          "id": "7f43b863-466b-47c6-98a1-6fa023bf90e3",
+          "url": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1762746123/vhz8iw0o4iy9doehmw3j.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        },
+        {
+          "id": "c9c6d908-bbc2-4683-8178-18554dfdf17f",
+          "url": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1762746123/ppdj17v9bigi6ghriryq.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 1
+        },
+        {
+          "id": "448ea5dd-2948-41ae-aa96-666b57a9102a",
+          "url": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1762746124/sezjnf3nvbqmtwdcfscq.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 2
+        },
+        {
+          "id": "e5c2c607-9a3c-4fb4-ab31-58e5ee72e9a9",
+          "url": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1762746124/csd6uk2gsajnrvbppf3b.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 3
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-11-10T03:46:00.628Z",
+      "numLikes": 3,
+      "numComentarios": 1,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmhsppm3v000g43clgsgmx7l7",
+          "contenido": "Me encanta la decoración ",
+          "createdAt": "2025-11-10T05:39:08.113Z",
+          "usuario": {
+            "id": "3b6e3174-45d6-44d7-83d0-905a67e4fef9",
+            "nombre": "Juan Esteban",
+            "apellido": "Rodríguez González",
+            "username": "juanrodriguez1625"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmga4f9zn000j43orzy81o6bm",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Me gustó mucho pero falto el ají",
+      "multimedia": [
+        {
+          "id": "3655efe9-6c99-40b9-84bb-df1a9f851832",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759452101/red-social/wlvhite4cw2wwjtd3nyn.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-03T00:43:40.499Z",
+      "numLikes": 1,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 1,
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg"
+      }
+    },
+    {
+      "id": "cmga1sipx000f43or691h0bt0",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "La mejor combinación",
+      "multimedia": [
+        {
+          "id": "41a26e3e-84f1-4335-b440-8f5f28b5dcaa",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447791/red-social/cejf9kdazsxlz4hhhcpn.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-02T23:29:59.493Z",
+      "numLikes": 1,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 4,
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg"
+      }
+    },
+    {
+      "id": "cmga1rred000b43orhjfl61hh",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "La acompañe con este delicioso coctel",
+      "multimedia": [
+        {
+          "id": "7f6d0fd1-6c99-437a-853e-3658e95a0f43",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447751/red-social/ultgielat7tariedd2ik.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-02T23:29:24.085Z",
+      "numLikes": 1,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 4,
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg"
+      }
+    },
+    {
+      "id": "cmga1r21w000743or4x824nsf",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Que buen servicio",
+      "multimedia": [],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-02T23:28:51.236Z",
+      "numLikes": 1,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 4,
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg"
+      }
+    },
+    {
+      "id": "cmga1qf3t000143or68yyssiz",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Me encantarón estas empanadas y fue muy buena la atención",
+      "multimedia": [
+        {
+          "id": "91d874bf-d880-4763-a710-63e277f9650a",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447677/red-social/xfb8zlanoqlishcrfyfx.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        },
+        {
+          "id": "09786fd3-d2bc-410b-b92a-fddf88d48f72",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447678/red-social/tyvm4zvrjjgrrth5igjz.png",
+          "tipo": "IMAGEN",
+          "orden": 1
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-02T23:28:21.498Z",
+      "numLikes": 2,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 4,
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg"
+      }
+    },
+    {
+      "id": "cmg8xpm16000143n02v9qeaty",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Me gusta mucho, excelente sabor",
+      "multimedia": [
+        {
+          "id": "b36dfcf2-f188-4151-bc85-f76fb6624245",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759380475/red-social/qmhhd84f7yvmvzyd8mrn.jpg",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-10-02T04:47:59.178Z",
+      "numLikes": 1,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false,
+      "calificacion": 3,
+      "producto": {
+        "id": "45acac87-83a0-45d8-937c-5993d7027f71",
+        "nombre": "Mojarra Frita",
+        "slug": "mojarra-frita-qtt6"
+      }
+    },
+    {
+      "id": "cmfgfk23z0001jv04ba9epgb6",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Dándola toda",
+      "multimedia": [
+        {
+          "id": "026c8c14-2130-4bff-9fab-7475157de4f8",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1757656917/red-social/kmuhifxz60ef685mmpym.mp4",
+          "tipo": "VIDEO",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-09-12T06:02:14.063Z",
+      "numLikes": 9,
+      "numComentarios": 9,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfnkrhs8000p43rd3n2ewlhi",
+          "contenido": "Hola",
+          "createdAt": "2025-09-17T06:02:22.194Z",
+          "usuario": {
+            "id": "3695bbd0-5e8b-43ac-ba7a-b1a80d1113b7",
+            "nombre": "Ana Rojas",
+            "apellido": "Perez",
+            "username": "anaperez"
+          }
+        },
+        {
+          "id": "cmfm9969x0004kv044q1gy91u",
+          "contenido": "Buen servici",
+          "createdAt": "2025-09-16T07:52:25.603Z",
+          "usuario": {
+            "id": "644db8cf-1878-405e-8376-95f6a97a2ed3",
+            "nombre": "Nicolas",
+            "apellido": "Rodriguez",
+            "username": "cristiannicolasrodriguez32701758009069466"
+          }
+        },
+        {
+          "id": "cmflllg2m0002la04ce4sbxxs",
+          "contenido": "Prueba de comentarios padding and margin bottom en pantallas moviles con textos largos, explorando el diseño",
+          "createdAt": "2025-09-15T20:50:07.387Z",
+          "usuario": {
+            "id": "229b78b9-1d13-4222-86d3-68e15d3d596e",
+            "nombre": "Nicolás",
+            "apellido": "Rodríguez",
+            "username": "naceunaleyenda20251757910723725"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmexdzw87000k43pw2hxwrrrh",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Familia Parrilla",
+      "multimedia": [
+        {
+          "id": "a08a76be-73e5-42ca-9f44-27b13527debf",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756505445/red-social/zq0tw7u76dsnhkmoftrb.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-29T22:10:56.259Z",
+      "numLikes": 3,
+      "numComentarios": 2,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfna4lk30001jp04h0vqtmk8",
+          "contenido": "Me gusta ",
+          "createdAt": "2025-09-17T01:04:37.921Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmfhjdyvs000543il9uyokdnr",
+          "contenido": "hola",
+          "createdAt": "2025-09-13T00:37:14.498Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmexdrml7000j43pwcfazfi30",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Equipo profesional",
+      "multimedia": [
+        {
+          "id": "5aee3fcd-5b89-4766-a321-72174cc555c1",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756505053/red-social/mta2cwkgupbanlffibdk.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-29T22:04:30.502Z",
+      "numLikes": 3,
+      "numComentarios": 4,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmg4ceuqp0003kz04vzd8tqgv",
+          "contenido": "Hola",
+          "createdAt": "2025-09-28T23:40:40.607Z",
+          "usuario": {
+            "id": "f4f4df77-962a-4c78-b9e1-7aaf666e6836",
+            "nombre": "Laura",
+            "apellido": "Rojas",
+            "username": "laurarojas"
+          }
+        },
+        {
+          "id": "cmfg99uev000343us8fb0gzwz",
+          "contenido": "Como va todo",
+          "createdAt": "2025-09-12T03:06:19.731Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        },
+        {
+          "id": "cmfg997fu000143usap0d3pcf",
+          "contenido": "Hola",
+          "createdAt": "2025-09-12T03:05:49.963Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmexctx5w000d43pwckv005tb",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Don Costilla",
+      "multimedia": [
+        {
+          "id": "cfc63be0-24ac-403c-866d-3db1fb242162",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756503487/red-social/a82mjejullp5lqac5apy.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-29T21:38:17.907Z",
+      "numLikes": 3,
+      "numComentarios": 1,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfllmxqc000ala04rux505pv",
+          "contenido": "Que buen elemento ",
+          "createdAt": "2025-09-15T20:51:16.930Z",
+          "usuario": {
+            "id": "229b78b9-1d13-4222-86d3-68e15d3d596e",
+            "nombre": "Nicolás",
+            "apellido": "Rodríguez",
+            "username": "naceunaleyenda20251757910723725"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmexcrtr9000743pwdc9g3b95",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Prueba de video # 4 y revalidateTag",
+      "multimedia": [
+        {
+          "id": "09d8197f-27e5-4040-abba-99d15710c28e",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1756503380/red-social/iblsmjzsxhxrmzwezcux.mp4",
+          "tipo": "VIDEO",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-29T21:36:40.178Z",
+      "numLikes": 3,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmexb6cnd000143pw5s3j4e77",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "ME gusta",
+      "multimedia": [
+        {
+          "id": "c3d91e87-10b0-4a02-a9c7-9dcac435e317",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1756500699/red-social/dujtjhexyptpaib9cto5.mp4",
+          "tipo": "VIDEO",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-29T20:51:58.728Z",
+      "numLikes": 6,
+      "numComentarios": 0,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmevxcddn0001436a89m4qpeu",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Mr Costilla",
+      "multimedia": [
+        {
+          "id": "1d7191e3-fc7f-41de-9933-8fe3063ad4d8",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756417001/red-social/nqwhtwcotj3e14ab6iqv.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-28T21:36:58.809Z",
+      "numLikes": 3,
+      "numComentarios": 2,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfmuil3n0003l204kt5bruge",
+          "contenido": "Hola Yenni",
+          "createdAt": "2025-09-16T17:47:36.657Z",
+          "usuario": {
+            "id": "229b78b9-1d13-4222-86d3-68e15d3d596e",
+            "nombre": "Nicolás",
+            "apellido": "Rodríguez",
+            "username": "naceunaleyenda20251757910723725"
+          }
+        },
+        {
+          "id": "cmfdee0y3000943zs3ev6jzpr",
+          "contenido": "Me gusta esta imagen",
+          "createdAt": "2025-09-10T03:06:14.374Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmeumt0uv000543elrdg1py7c",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Excelente elección",
+      "multimedia": [
+        {
+          "id": "ea13e4bd-6204-45ff-8f1e-7fff59ccc3a8",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756338842/red-social/cgp2pmdkwnphafxd2ie9.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-27T23:54:13.783Z",
+      "numLikes": 3,
+      "numComentarios": 1,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfdehhvn000b43zsuxm6ttou",
+          "contenido": "Grande don Costillas",
+          "createdAt": "2025-09-10T03:08:56.286Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmeumpcxx000143elvzbvboxy",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Espectacular",
+      "multimedia": [
+        {
+          "id": "ca12ade4-440c-4572-a4da-3906128501ae",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1756338668/red-social/scksnzitli6fnj4wxvhl.jpg",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-27T23:51:22.821Z",
+      "numLikes": 4,
+      "numComentarios": 8,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfnlj9no000v43rdw1cwf1qn",
+          "contenido": "Hola",
+          "createdAt": "2025-09-17T06:23:58.023Z",
+          "usuario": {
+            "id": "3695bbd0-5e8b-43ac-ba7a-b1a80d1113b7",
+            "nombre": "Ana Rojas",
+            "apellido": "Perez",
+            "username": "anaperez"
+          }
+        },
+        {
+          "id": "cmf6cq34m000f43bgm943xlej",
+          "contenido": "continuar",
+          "createdAt": "2025-09-05T04:45:14.613Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        },
+        {
+          "id": "cmf6cq0r7000d43bgu4kv9uky",
+          "contenido": "a ",
+          "createdAt": "2025-09-05T04:45:11.541Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmdsj2dpj001u43qaipiq8cxn",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "La bella Tunja",
+      "multimedia": [
+        {
+          "id": "b22d0f86-984c-4d7c-9b15-9ec2f7f3b57e",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1754034838/red-social/gtxftciqgyi8zbxxlju0.jpg",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-08-01T07:54:17.191Z",
+      "numLikes": 3,
+      "numComentarios": 18,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cme0ymf4w000j43dyh7ie3i3x",
+          "contenido": "Hoy cumple años Bogota",
+          "createdAt": "2025-08-07T05:31:55.689Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0nh7ez000p43ocwqnewc3c",
+          "contenido": "Eres fría pero agradable",
+          "createdAt": "2025-08-07T00:19:56.622Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0ngltx000l43ocwa3j5a08",
+          "contenido": "Feliz cumpleaños Tunja",
+          "createdAt": "2025-08-07T00:19:28.656Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmdqh89ya000043oasyllf15q",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "Me gustan estos regalos",
+      "multimedia": [
+        {
+          "id": "2bea85bb-179b-477b-8a29-bc4398674514",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1753910826/red-social/s4xeadi9rysycibpx5pw.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        },
+        {
+          "id": "0a46df10-0e83-4f1a-9d08-55ede791309a",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1753910826/red-social/t7cllcjpcusfhnv6lv3k.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 1
+        },
+        {
+          "id": "d8786b40-eb8e-4bce-b096-c46dcd862163",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1753910826/red-social/ddyzaaap6yf7lhjfj2j3.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 2
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-30T21:27:20.672Z",
+      "numLikes": 3,
+      "numComentarios": 3,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmdze00ua002t43rk57yqe1rm",
+          "contenido": "Probando comentarios en esta publicación",
+          "createdAt": "2025-08-06T03:06:52.216Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdywfz35001143rk1hzbb5de",
+          "contenido": "Prueba de Grok de hoy",
+          "createdAt": "2025-08-05T18:55:23.403Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdup74he000343hyjo7n0f7l",
+          "contenido": "hola",
+          "createdAt": "2025-08-02T20:21:28.477Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmd8abuph000443wfzt9txx2e",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "Vamos a probar un carrusel con imagenes y videos",
+      "multimedia": [
+        {
+          "id": "5d75e17a-bc6e-4b3f-a94d-547d996c5cb1",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1752810829/red-social/olqwhu1wztj6fqll5wna.mp4",
+          "tipo": "VIDEO",
+          "formato": "video/mp4",
+          "orden": 0
+        },
+        {
+          "id": "e82ec2dd-faab-4366-9cee-44a6ca4c3039",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1752810834/red-social/corti7jnp633vdrhoayy.mp4",
+          "tipo": "VIDEO",
+          "formato": "video/mp4",
+          "orden": 1
+        },
+        {
+          "id": "70bbdcf7-6aa3-4a76-8c66-891046d58b4f",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752810842/red-social/l39kki5zricuwsopnvg7.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 2
+        },
+        {
+          "id": "198f7d5f-517a-422e-aa4e-1f015e837c2a",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752810843/red-social/kdqvsrnrf3eyakftdoae.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 3
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-18T03:54:19.062Z",
+      "numLikes": 5,
+      "numComentarios": 10,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmdz96jjv001z43rksbo7iwrh",
+          "contenido": "No sube el contador",
+          "createdAt": "2025-08-06T00:51:58.364Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdz96dkc001x43rkojmefkat",
+          "contenido": "Otro comentario",
+          "createdAt": "2025-08-06T00:51:50.576Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdz967zk001v43rku1zg2lfw",
+          "contenido": "Probando el contador",
+          "createdAt": "2025-08-06T00:51:43.376Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    },
+    {
+      "id": "cmd807hpp000943ldr4qud5az",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "Nuestro nuevo restaurante",
+      "multimedia": [
+        {
+          "id": "d648cac9-a441-4e31-a964-f6b670d977f4",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752793842/red-social/qhutz3djkpuubdkgcg3t.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        },
+        {
+          "id": "4b876810-6776-46c8-a80f-f24fc7398cfa",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752793843/red-social/aqfo7d18kmhjmsmyvilk.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 1
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-17T23:10:59.438Z",
+      "numLikes": 3,
+      "numComentarios": 5,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmeuvubl20001l804rdfzr66w",
+          "contenido": "28 de agosto",
+          "createdAt": "2025-08-28T04:07:10.884Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdts0b7t000943mekpn7xfdu",
+          "contenido": "Hola",
+          "createdAt": "2025-08-02T04:52:23.290Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdqxllni000343oem51d16at",
+          "contenido": "Gracias por todo",
+          "createdAt": "2025-07-31T05:05:36.140Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ],
+      "isAuthenticated": false
+    }
+  ],
+  "resumenPerfil": {
+    "productos": 19,
+    "publicaciones": 28,
+    "servicios": 3,
+    "reseñas": 6
+  },
+  "catalogPreloadData": {
+    "navigationMode": "catalogGroups",
+    "hasCatalogGroups": true,
+    "catalogGroupsTree": [
+      {
+        "id": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+        "nombre": "Platos Fuertes",
+        "slug": "platos-fuertes",
+        "parentId": null,
+        "order": 0,
+        "isActive": true,
+        "description": "Platos premium del restaurante",
+        "children": [],
+        "productCount": 3
+      },
+      {
+        "id": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+        "nombre": "Bebidas",
+        "slug": "bebidas",
+        "parentId": null,
+        "order": 1,
+        "isActive": true,
+        "description": "Bebidas ofrecidas por el restaurante",
+        "children": [],
+        "productCount": 3
+      },
+      {
+        "id": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+        "nombre": "Postres",
+        "slug": "postres-cat3",
+        "parentId": null,
+        "order": 2,
+        "isActive": true,
+        "description": "Exquisitos postres",
+        "children": [],
+        "productCount": 5
+      },
+      {
+        "id": "eac4933c-ceae-4059-97da-34884799ac38",
+        "nombre": "Entradas",
+        "slug": "entradas-l4av",
+        "parentId": null,
+        "order": 3,
+        "isActive": true,
+        "description": "Deliciosas entradas",
+        "children": [],
+        "productCount": 4
+      }
+    ],
+    "initialGroupId": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+    "initialGroupProducts": [
+      {
+        "id": "d33e6a58-1443-412a-90c0-bf7d68ba24cf",
+        "nombre": "Carne de Res a la Parrilla",
+        "precio": 40000,
+        "descripcion": "Disfruta de una experiencia culinaria auténtica con nuestra carne de res a la parrilla, cuidadosamente seleccionada para ofrecer una textura tierna y un sabor ahumado característico que deleitará tus sentidos. Este plato tradicional boyacense se complementa perfectamente con una arepa fresca, hecha al estilo local, que proporciona un toque de suavidad y sabor inigualable. El acompañamiento de chimichurri, elaborado con ingredientes frescos como ajo, perejil y aceite, realza cada bocado con su mezcla aromática y vibrante. Ya sea que prefieras lomo o churrasco, nuestro corte de res es sazonado con sal gruesa para resaltar su sabor natural, brindándote una experiencia gastronómica completa y satisfactoria.",
+        "descripcionCorta": "Carne de res tierna, sabor ahumado, arepa fresca, chimichurri vibrante, clásico boyacense.",
+        "slug": "carne-de-res-a-la-parrilla-2sxl",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "carne de res a la parrilla",
+          "sabor ahumado",
+          "arepa boyacense",
+          "chimichurri",
+          "lomo",
+          "churrasco",
+          "comida tradicional",
+          "cocina boyacense",
+          "plato típico",
+          "asado",
+          "gastronomía colombiana."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587275/red-social/hexomqdpnqpipwrxuoln.png"
+        ],
+        "componentes": [
+          "Corte de res (lomo o churrasco),",
+          "sal gruesa,",
+          "arepa boyacense,",
+          "chimichurri (ajo, perejil, aceite)."
+        ],
+        "sections": [
+          "s21",
+          "s79",
+          "s12"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": true
+      },
+      {
+        "id": "f870d6c5-7813-46b3-9809-655bb1db605c",
+        "nombre": "Cerdo Ahumado",
+        "precio": 38000,
+        "descripcion": "El cerdo ahumado es una experiencia culinaria que combina tradición y sabor en cada bocado. Preparado con carne de cerdo cuidadosamente seleccionada y ahumada lentamente con madera local, este plato ofrece un sabor intenso y una textura tierna que deleitará tu paladar. Acompañado de yuca frita, que aporta un contraste crujiente, y una ensalada fresca de repollo y zanahoria, este plato captura la esencia de la cocina regional de Boyacá. El arroz complementa perfectamente la experiencia gastronómica, haciendo de este plato una opción completa y equilibrada para disfrutar de la auténtica cocina tradicional.",
+        "descripcionCorta": "Cerdo ahumado con yuca crujiente, arroz y ensalada fresca; tradición de Boyacá en cada bocado.",
+        "slug": "cerdo-ahumado-az6g",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "cerdo ahumado",
+          "cocina Boyacá",
+          "yuca frita",
+          "ensalada de repollo",
+          "zanahoria",
+          "plato tradicional",
+          "comida regional",
+          "sabor intenso",
+          "carne de cerdo ahumada",
+          "gastronomía colombiana",
+          "comida auténtica."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587474/red-social/qnwxxrycdfeiqkhzv1eq.png"
+        ],
+        "componentes": [
+          "Carne de cerdo, ahumado con madera local",
+          "Yuca frita",
+          "Arroz",
+          "Ensalada de repollo y zanahoria."
+        ],
+        "sections": [
+          "s21",
+          "s79",
+          "s12"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      },
+      {
+        "id": "77d14ce8-363e-4816-9484-ed7c6456f98b",
+        "nombre": "Bandeja Paisa",
+        "precio": 17000,
+        "descripcion": "La Bandeja Paisa es un plato emblemático de la cocina colombiana, conocido por su rica combinación de sabores y su generosa porción. Este platillo tradicional incluye frijoles bien cocidos, un acompañamiento esencial, junto con arroz blanco que aporta una base suave y reconfortante. El chorizo, sabroso y especiado, se complementa con un huevo frito que añade una textura cremosa. El chicharrón crujiente ofrece un contraste de textura y sabor, mientras que el aguacate proporciona una frescura cremosa. Las tajadas de maduro, dulces y tiernas, equilibran los sabores salados del plato. Finalmente, una arepa completa esta experiencia culinaria, ofreciendo un toque de maíz que es característico de la región. La Bandeja Paisa es una representación auténtica de la cultura gastronómica de Colombia, perfecta para quienes buscan disfrutar de una comida completa y satisfactoria.",
+        "descripcionCorta": "Disfruta de la tradicional Bandeja Paisa: frijoles, arroz, chorizo, huevo, chicharrón, aguacate, tajadas de maduro, arepa.",
+        "slug": "bandeja-paisa-8j6g",
+        "prioridad": 1,
+        "status": "disponible",
+        "etiquetaEspecial": "ninguna",
+        "tags": [
+          "Bandeja Paisa",
+          "plato colombiano",
+          "frijoles",
+          "arroz",
+          "chorizo",
+          "huevo",
+          "chicharrón",
+          "aguacate",
+          "tajadas de maduro",
+          "arepa",
+          "comida tradicional",
+          "cocina colombiana."
+        ],
+        "categoriaId": "2",
+        "imagenes": [
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg",
+          "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751913405/magicSurprise_images/tvt0jugpjy8nynfzcc47.jpg"
+        ],
+        "componentes": [
+          "Frijoles",
+          "Arroz",
+          "Chorizo",
+          "Huevo",
+          "Chicharrón",
+          "Aguacate",
+          "Tajadas de maduro",
+          "Arroz",
+          "Arepa"
+        ],
+        "sections": [
+          "s11",
+          "s21",
+          "s79"
+        ],
+        "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+        "nombreNegocio": "Pariila Internacional Tunja",
+        "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "telefonoContacto": "+573182293083",
+        "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png",
+        "stock": null,
+        "stockIlimitado": true,
+        "usaVariantes": false,
+        "variantes": [],
+        "isFeatured": false
+      }
+    ],
+    "rootGroups": [
+      {
+        "id": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+        "nombre": "Platos Fuertes",
+        "slug": "platos-fuertes",
+        "hasSubgroups": false,
+        "subgroupCount": 0,
+        "productCount": 3,
+        "featured": [
+          {
+            "productId": "d33e6a58-1443-412a-90c0-bf7d68ba24cf",
+            "nombre": "Carne de Res a la Parrilla",
+            "imagen": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png",
+            "precio": 40000
+          }
+        ],
+        "stats": {
+          "featuredCount": 1
+        }
+      },
+      {
+        "id": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+        "nombre": "Bebidas",
+        "slug": "bebidas",
+        "hasSubgroups": false,
+        "subgroupCount": 0,
+        "productCount": 3,
+        "featured": [],
+        "stats": {
+          "featuredCount": 0
+        }
+      },
+      {
+        "id": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+        "nombre": "Postres",
+        "slug": "postres-cat3",
+        "hasSubgroups": false,
+        "subgroupCount": 0,
+        "productCount": 5,
+        "featured": [],
+        "stats": {
+          "featuredCount": 0
+        }
+      },
+      {
+        "id": "eac4933c-ceae-4059-97da-34884799ac38",
+        "nombre": "Entradas",
+        "slug": "entradas-l4av",
+        "hasSubgroups": false,
+        "subgroupCount": 0,
+        "productCount": 4,
+        "featured": [],
+        "stats": {
+          "featuredCount": 0
+        }
+      }
+    ],
+    "groupsSignal": {
+      "enabled": true,
+      "rootGroupCount": 4,
+      "totalGroupCount": 4,
+      "groupNames": [
+        "Platos Fuertes",
+        "Bebidas",
+        "Postres",
+        "Entradas"
+      ],
+      "hasDeepHierarchy": false,
+      "groupStats": [
+        {
+          "id": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+          "nombre": "Postres",
+          "slug": "postres-cat3",
+          "productCount": 5,
+          "featuredCount": 0,
+          "sortPriority": 2
+        },
+        {
+          "id": "eac4933c-ceae-4059-97da-34884799ac38",
+          "nombre": "Entradas",
+          "slug": "entradas-l4av",
+          "productCount": 4,
+          "featuredCount": 0,
+          "sortPriority": 2
+        },
+        {
+          "id": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+          "nombre": "Platos Fuertes",
+          "slug": "platos-fuertes",
+          "productCount": 3,
+          "featuredCount": 1,
+          "sortPriority": 2
+        },
+        {
+          "id": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+          "nombre": "Bebidas",
+          "slug": "bebidas",
+          "productCount": 3,
+          "featuredCount": 0,
+          "sortPriority": 2
+        }
+      ],
+      "groupHierarchy": {
+        "complexGroups": [],
+        "maxDepth": 1
+      }
+    },
+    "isRestaurantMenuMode": true,
+    "restaurantSignals": {
+      "confidence": "high",
+      "categorySignals": 2,
+      "groupNameSignals": 3,
+      "restaurantType": "restaurant"
+    },
+    "context": {
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioSlug": "parrilla-internacional-tunja-tunja-r3jq",
+      "categoryNames": [
+        "comida",
+        "bebidas"
+      ]
+    }
+  },
+  "activeTabComponent": "Inicio",
+  "initialTab": "productos"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "freshRuntime": true,
+  "port": 3472,
+  "noRemoteDatabase": true,
+  "errors": []
+}

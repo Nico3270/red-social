@@ -1,6 +1,12 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
 import {
   reportOperationalError,
@@ -28,6 +34,8 @@ interface RestaurantCatalogViewProps {
   initialGroupProducts?: ProductRedSocial[];
   guideContext?: ProductGuideExploreContext | null;
   onGroupChange?: (groupId: string | null) => void;
+  initialSectionId?: string | null;
+  onSectionChange?: (sectionId: string | null) => void;
 }
 
 interface GroupSelectionState {
@@ -37,7 +45,7 @@ interface GroupSelectionState {
 
 function resolveSelectionFromGroupId(
   groupsTree: CatalogGroupTreeNode[],
-  targetGroupId?: string | null
+  targetGroupId?: string | null,
 ): GroupSelectionState {
   if (!groupsTree.length || !targetGroupId) {
     return {
@@ -69,28 +77,36 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
   initialGroupProducts,
   guideContext = null,
   onGroupChange,
+  initialSectionId,
+  onSectionChange,
 }) => {
   const initialSelection = useMemo(
     () => resolveSelectionFromGroupId(groupsTree, initialGroupId ?? null),
-    [groupsTree, initialGroupId]
+    [groupsTree, initialGroupId],
   );
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(
-    initialSelection.selectedGroupId
+    initialSelection.selectedGroupId,
   );
   const [selectedSubgroupId, setSelectedSubgroupId] = useState<string | null>(
-    initialSelection.selectedSubgroupId
+    initialSelection.selectedSubgroupId,
   );
-  const [groupsWithProducts, setGroupsWithProducts] = useState<Record<string, ProductRedSocial[]>>(
-    initialGroupId && initialGroupProducts ? { [initialGroupId]: initialGroupProducts } : {}
+  const [groupsWithProducts, setGroupsWithProducts] = useState<
+    Record<string, ProductRedSocial[]>
+  >(
+    initialGroupId && initialGroupProducts
+      ? { [initialGroupId]: initialGroupProducts }
+      : {},
   );
-  const [groupLoadErrors, setGroupLoadErrors] = useState<Record<string, string>>({});
+  const [groupLoadErrors, setGroupLoadErrors] = useState<
+    Record<string, string>
+  >({});
   const [loadingGroups, setLoadingGroups] = useState<Set<string>>(new Set());
   const previousGroupIdRef = useRef<string | null>(null);
   const reportedGroupIdRef = useRef<string | null | undefined>(undefined);
 
   const currentGroupId = useMemo(
     () => selectedSubgroupId ?? selectedGroupId,
-    [selectedSubgroupId, selectedGroupId]
+    [selectedSubgroupId, selectedGroupId],
   );
 
   useEffect(() => {
@@ -98,8 +114,12 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
     setSelectedSubgroupId(initialSelection.selectedSubgroupId);
   }, [initialSelection.selectedGroupId, initialSelection.selectedSubgroupId]);
 
-  const selectedRootGroup = selectedGroupId ? findGroupInTree(selectedGroupId, groupsTree) : null;
-  const selectedGroupNode = currentGroupId ? findGroupInTree(currentGroupId, groupsTree) : null;
+  const selectedRootGroup = selectedGroupId
+    ? findGroupInTree(selectedGroupId, groupsTree)
+    : null;
+  const selectedGroupNode = currentGroupId
+    ? findGroupInTree(currentGroupId, groupsTree)
+    : null;
 
   const handleGroupSelection = useCallback(
     (newGroupId: string, newSubgroupId: string | null = null) => {
@@ -124,7 +144,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
 
       previousGroupIdRef.current = finalGroupId;
     },
-    [groupsTree, negocioSlug]
+    [groupsTree, negocioSlug],
   );
 
   useEffect(() => {
@@ -158,7 +178,10 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
 
     void (async () => {
       try {
-        const result = await getGroupProductsPublic(currentGroupId, negocioSlug);
+        const result = await getGroupProductsPublic(
+          currentGroupId,
+          negocioSlug,
+        );
 
         if (result.ok && result.products) {
           const rows = result.products;
@@ -166,7 +189,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
           setGroupsWithProducts((prev) => ({
             ...prev,
             [currentGroupId]: rows.map((row) =>
-              mapPublicCatalogGroupProductToProductRedSocial(row, negocioSlug)
+              mapPublicCatalogGroupProductToProductRedSocial(row, negocioSlug),
             ),
           }));
 
@@ -183,7 +206,8 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
           return;
         }
 
-        const failureMessage = result.message || "No se pudo cargar la sección seleccionada.";
+        const failureMessage =
+          result.message || "No se pudo cargar la sección seleccionada.";
         setGroupLoadErrors((prev) => ({
           ...prev,
           [currentGroupId]: failureMessage,
@@ -192,7 +216,8 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
         reportOperationalWarning({
           area: "restaurant-public",
           event: "restaurant_group_products_unavailable",
-          message: "La carga de productos del menú restaurante devolvió un estado no exitoso.",
+          message:
+            "La carga de productos del menú restaurante devolvió un estado no exitoso.",
           context: {
             negocioSlug,
             groupId: currentGroupId,
@@ -228,10 +253,15 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
   }, [currentGroupId, groupsWithProducts, negocioSlug]);
 
   const currentProducts = useMemo(
-    () => dedupeProductsById(currentGroupId ? groupsWithProducts[currentGroupId] ?? [] : []),
-    [currentGroupId, groupsWithProducts]
+    () =>
+      dedupeProductsById(
+        currentGroupId ? (groupsWithProducts[currentGroupId] ?? []) : [],
+      ),
+    [currentGroupId, groupsWithProducts],
   );
-  const currentGroupError = currentGroupId ? groupLoadErrors[currentGroupId] : null;
+  const currentGroupError = currentGroupId
+    ? groupLoadErrors[currentGroupId]
+    : null;
   const isLoading = currentGroupId ? loadingGroups.has(currentGroupId) : false;
   const navGroups = useMemo(
     () =>
@@ -241,7 +271,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
         slug: group.slug,
         subgroupCount: group.children.length,
       })),
-    [groupsTree]
+    [groupsTree],
   );
   const subgroups = selectedRootGroup?.children ?? [];
 
@@ -264,9 +294,10 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
           const preferredGroupId = rootGroup
             ? rootGroup.productCount > 0
               ? rootGroup.id
-              : getPreferredGroupIdFromNode(rootGroup) ?? rootGroup.id
+              : (getPreferredGroupIdFromNode(rootGroup) ?? rootGroup.id)
             : groupId;
-          const nextSubgroupId = preferredGroupId !== groupId ? preferredGroupId : null;
+          const nextSubgroupId =
+            preferredGroupId !== groupId ? preferredGroupId : null;
           const nextGroupId = nextSubgroupId ?? groupId;
 
           if (selectedGroupId === groupId && currentGroupId === nextGroupId) {
@@ -298,7 +329,10 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
                         }
 
                         setSelectedSubgroupId(subgroup.id);
-                        handleGroupSelection(selectedGroupId ?? subgroup.id, subgroup.id);
+                        handleGroupSelection(
+                          selectedGroupId ?? subgroup.id,
+                          subgroup.id,
+                        );
                       }}
                       className={`inline-flex h-8 min-w-max shrink-0 items-center gap-1.5 rounded-full border px-3 text-[13px] font-medium transition-colors md:h-9 ${
                         isSelected
@@ -324,12 +358,16 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
       <div className="mx-auto w-full max-w-[1560px] px-0 py-1 sm:px-6 lg:px-4 2xl:px-6">
         {currentGroupError && (
           <div className="mb-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-            No pudimos cargar esta colección ahora. El catálogo completo sigue visible abajo.
+            No pudimos cargar esta colección ahora. El catálogo completo sigue
+            visible abajo.
           </div>
         )}
 
         <ProductGridWithSectionFilter
           initialProducts={catalogProducts}
+          compactFilters
+          initialSectionId={initialSectionId}
+          onSectionChange={onSectionChange}
           slug={negocioSlug}
           guideContext={guideContext}
           groupContext={

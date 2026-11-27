@@ -1,0 +1,2218 @@
+[
+  {
+    "width": 390,
+    "status": 200,
+    "metadata": [
+      {
+        "key": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "key": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "key": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "key": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "key": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "key": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "key": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "key": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "key": "og:image:height",
+        "value": "630"
+      },
+      {
+        "key": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "key": "og:type",
+        "value": "website"
+      }
+    ],
+    "measures": {
+      "overflow": false,
+      "h1": {
+        "x": 16,
+        "y": 248,
+        "width": 358,
+        "height": 96,
+        "top": 248,
+        "right": 374,
+        "bottom": 344,
+        "left": 16
+      },
+      "nav": [
+        {
+          "text": "Tunja",
+          "aria": "Cambiar ubicación: Tunja",
+          "y": 10,
+          "h": 44
+        },
+        {
+          "text": "Perfil",
+          "aria": "Perfil",
+          "y": 840,
+          "h": 56
+        },
+        {
+          "text": "Ayuda",
+          "aria": "Ayuda por WhatsApp",
+          "y": 840,
+          "h": 56
+        },
+        {
+          "text": "Info y contacto",
+          "aria": null,
+          "y": 444,
+          "h": 40
+        },
+        {
+          "text": "Solicitar reserva",
+          "aria": "Solicitar reserva",
+          "y": 500,
+          "h": 40
+        },
+        {
+          "text": "Seguir",
+          "aria": "Seguir",
+          "y": 548,
+          "h": 40
+        },
+        {
+          "text": "Evalúanos",
+          "aria": "Deja tu opinión",
+          "y": 548,
+          "h": 40
+        },
+        {
+          "text": "Inicio",
+          "aria": null,
+          "y": 641.5,
+          "h": 36
+        },
+        {
+          "text": "Publicaciones",
+          "aria": null,
+          "y": 641.5,
+          "h": 36
+        },
+        {
+          "text": "Productos",
+          "aria": null,
+          "y": 641.5,
+          "h": 36
+        },
+        {
+          "text": "Negocio",
+          "aria": null,
+          "y": 641.5,
+          "h": 36
+        },
+        {
+          "text": "Reseñas",
+          "aria": null,
+          "y": 641.5,
+          "h": 36
+        },
+        {
+          "text": "Platos Fuertes",
+          "aria": null,
+          "y": 742.5,
+          "h": 36
+        },
+        {
+          "text": "Bebidas",
+          "aria": null,
+          "y": 742.5,
+          "h": 36
+        },
+        {
+          "text": "Postres",
+          "aria": null,
+          "y": 742.5,
+          "h": 36
+        },
+        {
+          "text": "Entradas",
+          "aria": null,
+          "y": 742.5,
+          "h": 36
+        },
+        {
+          "text": "Todo",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Comida Rápida",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Jugos",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Postres",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Menús del Día",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Carnes",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Granizados",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Pescados",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Bebidas frías",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Pollo",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Almuerzos",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Especiales",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Entradas",
+          "aria": null,
+          "y": 798.5,
+          "h": 32
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cuajada con Melao al carrito",
+          "y": 1120.34375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pollo en Salsa Criolla al carrito",
+          "y": 1460.1875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pulpo a la Parrilla al carrito",
+          "y": 1800.03125,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Empanadas Boyacenses al carrito",
+          "y": 2139.875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Coctel de Camarones al carrito",
+          "y": 2479.71875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Mojarra Frita al carrito",
+          "y": 2819.5625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cheesecake de Arándanos al carrito",
+          "y": 3159.40625,
+          "h": 36
+        },
+        {
+          "text": "Elegir",
+          "aria": "Elegir opciones de Salchipapas premium",
+          "y": 3499.25,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Chuleta de pollo apanada al carrito",
+          "y": 3839.09375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Bandeja Paisa al carrito",
+          "y": 4178.9375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Bandeja de carnes mixta especial 1 al carrito",
+          "y": 4518.78125,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Jugo de Maracuyá al carrito",
+          "y": 4858.625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Arequipe con Queso al carrito",
+          "y": 5198.46875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Granizado de Limón al carrito",
+          "y": 5538.3125,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pollo Asado Boyacense al carrito",
+          "y": 5878.15625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Salchipapa colombiano al carrito",
+          "y": 6218,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Carne de Res a la Parrilla al carrito",
+          "y": 6557.84375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Trucha al Ajillo al carrito",
+          "y": 6897.6875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cerdo Ahumado al carrito",
+          "y": 7237.53125,
+          "h": 36
+        }
+      ],
+      "images": [
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80",
+          "complete": true,
+          "naturalWidth": 32,
+          "rect": {
+            "x": 12,
+            "y": 16,
+            "width": 32,
+            "height": 32,
+            "top": 16,
+            "right": 44,
+            "bottom": 48,
+            "left": 12
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 390,
+          "rect": {
+            "x": 0,
+            "y": 64,
+            "width": 390,
+            "height": 160,
+            "top": 64,
+            "right": 390,
+            "bottom": 224,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=256&q=80",
+          "complete": true,
+          "naturalWidth": 160,
+          "rect": {
+            "x": 16,
+            "y": 160,
+            "width": 80,
+            "height": 80,
+            "top": 160,
+            "right": 96,
+            "bottom": 240,
+            "left": 16
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fcomidas.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 105.59375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 119.59375,
+            "bottom": 821.5,
+            "left": 105.59375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2FjugosNaturales.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 248.484375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 262.484375,
+            "bottom": 821.5,
+            "left": 248.484375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fpostres.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 332.84375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 346.84375,
+            "bottom": 821.5,
+            "left": 332.84375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Falmuerzo-dia.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 428.265625,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 442.265625,
+            "bottom": 821.5,
+            "left": 428.265625
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fcarnes.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 565.359375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 579.359375,
+            "bottom": 821.5,
+            "left": 565.359375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fgranizados.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 659.0625,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 673.0625,
+            "bottom": 821.5,
+            "left": 659.0625
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fpescados.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 778.453125,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 792.453125,
+            "bottom": 821.5,
+            "left": 778.453125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2FbebidaFria.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 886.0625,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 900.0625,
+            "bottom": 821.5,
+            "left": 886.0625
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 1015.765625,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 1029.765625,
+            "bottom": 821.5,
+            "left": 1015.765625
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 1095.9375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 1109.9375,
+            "bottom": 821.5,
+            "left": 1095.9375
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 1210.984375,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 1224.984375,
+            "bottom": 821.5,
+            "left": 1210.984375
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 1326.078125,
+            "y": 807.5,
+            "width": 14,
+            "height": 14,
+            "top": 807.5,
+            "right": 1340.078125,
+            "bottom": 821.5,
+            "left": 1326.078125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 390,
+          "rect": {
+            "x": 23,
+            "y": 852.5,
+            "width": 344,
+            "height": 192,
+            "top": 852.5,
+            "right": 367,
+            "bottom": 1044.5,
+            "left": 23
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 390,
+          "rect": {
+            "x": 23,
+            "y": 1192.34375,
+            "width": 344,
+            "height": 192,
+            "top": 1192.34375,
+            "right": 367,
+            "bottom": 1384.34375,
+            "left": 23
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 390,
+          "rect": {
+            "x": 23,
+            "y": 1532.1875,
+            "width": 344,
+            "height": 192,
+            "top": 1532.1875,
+            "right": 367,
+            "bottom": 1724.1875,
+            "left": 23
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 390,
+          "rect": {
+            "x": 23,
+            "y": 1872.03125,
+            "width": 344,
+            "height": 192,
+            "top": 1872.03125,
+            "right": 367,
+            "bottom": 2064.03125,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 2211.875,
+            "width": 344,
+            "height": 192,
+            "top": 2211.875,
+            "right": 367,
+            "bottom": 2403.875,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 2551.71875,
+            "width": 344,
+            "height": 192,
+            "top": 2551.71875,
+            "right": 367,
+            "bottom": 2743.71875,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 2891.5625,
+            "width": 344,
+            "height": 192,
+            "top": 2891.5625,
+            "right": 367,
+            "bottom": 3083.5625,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 3231.40625,
+            "width": 344,
+            "height": 192,
+            "top": 3231.40625,
+            "right": 367,
+            "bottom": 3423.40625,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 3571.25,
+            "width": 344,
+            "height": 192,
+            "top": 3571.25,
+            "right": 367,
+            "bottom": 3763.25,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 3911.09375,
+            "width": 344,
+            "height": 192,
+            "top": 3911.09375,
+            "right": 367,
+            "bottom": 4103.09375,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 4250.9375,
+            "width": 344,
+            "height": 192,
+            "top": 4250.9375,
+            "right": 367,
+            "bottom": 4442.9375,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 4590.78125,
+            "width": 344,
+            "height": 192,
+            "top": 4590.78125,
+            "right": 367,
+            "bottom": 4782.78125,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 4930.625,
+            "width": 344,
+            "height": 192,
+            "top": 4930.625,
+            "right": 367,
+            "bottom": 5122.625,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 5270.46875,
+            "width": 344,
+            "height": 192,
+            "top": 5270.46875,
+            "right": 367,
+            "bottom": 5462.46875,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 5610.3125,
+            "width": 344,
+            "height": 192,
+            "top": 5610.3125,
+            "right": 367,
+            "bottom": 5802.3125,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 5950.15625,
+            "width": 344,
+            "height": 192,
+            "top": 5950.15625,
+            "right": 367,
+            "bottom": 6142.15625,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 6290,
+            "width": 344,
+            "height": 192,
+            "top": 6290,
+            "right": 367,
+            "bottom": 6482,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 6629.84375,
+            "width": 344,
+            "height": 192,
+            "top": 6629.84375,
+            "right": 367,
+            "bottom": 6821.84375,
+            "left": 23
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 23,
+            "y": 6969.6875,
+            "width": 344,
+            "height": 192,
+            "top": 6969.6875,
+            "right": 367,
+            "bottom": 7161.6875,
+            "left": 23
+          }
+        }
+      ]
+    },
+    "contact": "SOBRE EL NEGOCIO\n\nRestaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo\n\nUBICACIÓN\n\nTunja, Boyacá - CRA 14 # 7-36 Tunja\n\nENLACES ÚTILES\n\nCómo llegar\n\nCONTACTO Y REDES",
+    "links": [
+      {
+        "text": "Cómo llegar",
+        "aria": null,
+        "href": "https://www.google.com/maps?q=5.542843766403192,-73.35332528302003"
+      },
+      {
+        "text": "",
+        "aria": "Instagram",
+        "href": "https://myckeo-principal"
+      },
+      {
+        "text": "",
+        "aria": "Facebook",
+        "href": "https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/"
+      },
+      {
+        "text": "",
+        "aria": "TikTok",
+        "href": "https://www.tiktok.com/@camilalara031"
+      },
+      {
+        "text": "",
+        "aria": "YouTube",
+        "href": "https://www.youtube.com/channel/UCOANtcwoFl_Hm02fMWVIgGg"
+      },
+      {
+        "text": "",
+        "aria": "WhatsApp",
+        "href": "https://wa.me/573182293083"
+      },
+      {
+        "text": "",
+        "aria": "Google Maps",
+        "href": "https://www.google.com/maps?q=5.542843766403192,-73.35332528302003"
+      }
+    ],
+    "propsFound": true,
+    "log": {
+      "reads": [],
+      "blocked": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "method": "GET",
+          "reason": "contact/analytics deliberately blocked"
+        }
+      ],
+      "errors": [],
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: net::ERR_FAILED"
+        }
+      ],
+      "httpFailures": [],
+      "requestFailures": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&_rsc=rs6by",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://myckeo.com/producto/empanadas-boyacenses-9qzg?from=profile-products&_rsc=f6uln",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "responses": []
+    }
+  },
+  {
+    "width": 1440,
+    "status": 200,
+    "metadata": [
+      {
+        "key": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "key": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "key": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "key": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "key": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "key": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "key": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "key": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "key": "og:image:height",
+        "value": "630"
+      },
+      {
+        "key": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "key": "og:type",
+        "value": "website"
+      }
+    ],
+    "measures": {
+      "overflow": false,
+      "h1": {
+        "x": 48,
+        "y": 628,
+        "width": 507.046875,
+        "height": 40,
+        "top": 628,
+        "right": 555.046875,
+        "bottom": 668,
+        "left": 48
+      },
+      "nav": [
+        {
+          "text": "Tunja",
+          "aria": "Cambiar ubicación: Tunja",
+          "y": 18,
+          "h": 44
+        },
+        {
+          "text": "Perfil",
+          "aria": null,
+          "y": 16,
+          "h": 48
+        },
+        {
+          "text": "ayuda",
+          "aria": null,
+          "y": 16,
+          "h": 48
+        },
+        {
+          "text": "Info y contacto",
+          "aria": null,
+          "y": 772,
+          "h": 40
+        },
+        {
+          "text": "Solicitar reserva",
+          "aria": "Solicitar reserva",
+          "y": 628,
+          "h": 40
+        },
+        {
+          "text": "Seguir",
+          "aria": "Seguir",
+          "y": 676,
+          "h": 40
+        },
+        {
+          "text": "Evalúanos",
+          "aria": "Deja tu opinión",
+          "y": 676,
+          "h": 40
+        },
+        {
+          "text": "Inicio",
+          "aria": null,
+          "y": 833,
+          "h": 54
+        },
+        {
+          "text": "Publicaciones",
+          "aria": null,
+          "y": 833,
+          "h": 54
+        },
+        {
+          "text": "Productos",
+          "aria": null,
+          "y": 833,
+          "h": 54
+        },
+        {
+          "text": "Negocio",
+          "aria": null,
+          "y": 833,
+          "h": 54
+        },
+        {
+          "text": "Reseñas",
+          "aria": null,
+          "y": 833,
+          "h": 54
+        },
+        {
+          "text": "Platos Fuertes",
+          "aria": null,
+          "y": 954,
+          "h": 36
+        },
+        {
+          "text": "Bebidas",
+          "aria": null,
+          "y": 954,
+          "h": 36
+        },
+        {
+          "text": "Postres",
+          "aria": null,
+          "y": 954,
+          "h": 36
+        },
+        {
+          "text": "Entradas",
+          "aria": null,
+          "y": 954,
+          "h": 36
+        },
+        {
+          "text": "Todo",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Comida Rápida",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Jugos",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Postres",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Menús del Día",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Carnes",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Granizados",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Pescados",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Bebidas frías",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Pollo",
+          "aria": null,
+          "y": 1014,
+          "h": 40
+        },
+        {
+          "text": "Almuerzos",
+          "aria": null,
+          "y": 1062,
+          "h": 40
+        },
+        {
+          "text": "Especiales",
+          "aria": null,
+          "y": 1062,
+          "h": 40
+        },
+        {
+          "text": "Entradas",
+          "aria": null,
+          "y": 1062,
+          "h": 40
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cuajada con Melao al carrito",
+          "y": 1415.09375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pollo en Salsa Criolla al carrito",
+          "y": 1415.09375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pulpo a la Parrilla al carrito",
+          "y": 1415.09375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Empanadas Boyacenses al carrito",
+          "y": 1780.1875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Coctel de Camarones al carrito",
+          "y": 1780.1875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Mojarra Frita al carrito",
+          "y": 1762.640625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cheesecake de Arándanos al carrito",
+          "y": 2145.28125,
+          "h": 36
+        },
+        {
+          "text": "Elegir",
+          "aria": "Elegir opciones de Salchipapas premium",
+          "y": 2145.28125,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Chuleta de pollo apanada al carrito",
+          "y": 2145.28125,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Bandeja Paisa al carrito",
+          "y": 2510.375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Bandeja de carnes mixta especial 1 al carrito",
+          "y": 2510.375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Jugo de Maracuyá al carrito",
+          "y": 2510.375,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Arequipe con Queso al carrito",
+          "y": 2875.46875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Granizado de Limón al carrito",
+          "y": 2875.46875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Pollo Asado Boyacense al carrito",
+          "y": 2857.921875,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Salchipapa colombiano al carrito",
+          "y": 3223.015625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Carne de Res a la Parrilla al carrito",
+          "y": 3240.5625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Trucha al Ajillo al carrito",
+          "y": 3223.015625,
+          "h": 36
+        },
+        {
+          "text": "Agregar",
+          "aria": "Agregar Cerdo Ahumado al carrito",
+          "y": 3605.65625,
+          "h": 36
+        }
+      ],
+      "images": [
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80",
+          "complete": true,
+          "naturalWidth": 48,
+          "rect": {
+            "x": 96,
+            "y": 18,
+            "width": 44,
+            "height": 44,
+            "top": 18,
+            "right": 140,
+            "bottom": 62,
+            "left": 96
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/home.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1092,
+            "y": 17.75,
+            "width": 24,
+            "height": 24,
+            "top": 17.75,
+            "right": 1116,
+            "bottom": 41.75,
+            "left": 1092
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/cart.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1146,
+            "y": 17.75,
+            "width": 24,
+            "height": 24,
+            "top": 17.75,
+            "right": 1170,
+            "bottom": 41.75,
+            "left": 1146
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/heart.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1200,
+            "y": 17.75,
+            "width": 24,
+            "height": 24,
+            "top": 17.75,
+            "right": 1224,
+            "bottom": 41.75,
+            "left": 1200
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/profile.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1254,
+            "y": 17.75,
+            "width": 24,
+            "height": 24,
+            "top": 17.75,
+            "right": 1278,
+            "bottom": 41.75,
+            "left": 1254
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/comidas.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 41,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 73,
+            "bottom": 175,
+            "left": 41
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/drinks.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 137,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 169,
+            "bottom": 175,
+            "left": 137
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/moda.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 233,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 265,
+            "bottom": 175,
+            "left": 233
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/tecnologia.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 329,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 361,
+            "bottom": 175,
+            "left": 329
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/hogar.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 425,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 457,
+            "bottom": 175,
+            "left": 425
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/belleza.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 521,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 553,
+            "bottom": 175,
+            "left": 521
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/salud.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 617,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 649,
+            "bottom": 175,
+            "left": 617
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/deportes.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 713,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 745,
+            "bottom": 175,
+            "left": 713
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/mascotas.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 809,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 841,
+            "bottom": 175,
+            "left": 809
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/libros.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 905,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 937,
+            "bottom": 175,
+            "left": 905
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/vehiculos.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1001,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1033,
+            "bottom": 175,
+            "left": 1001
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/juguetesNinos.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1097,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1129,
+            "bottom": 175,
+            "left": 1097
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/jardineria.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1193,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1225,
+            "bottom": 175,
+            "left": 1193
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/viajes.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1289,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1321,
+            "bottom": 175,
+            "left": 1289
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/inmuebles.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1385,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1417,
+            "bottom": 175,
+            "left": 1385
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/hospedaje.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1481,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1513,
+            "bottom": 175,
+            "left": 1481
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/servicios-profesionales.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1577,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1609,
+            "bottom": 175,
+            "left": 1577
+          }
+        },
+        {
+          "src": "https://myckeo.com/imgs/iconos/negocios.png",
+          "complete": true,
+          "naturalWidth": 1024,
+          "rect": {
+            "x": 1673,
+            "y": 143,
+            "width": 32,
+            "height": 32,
+            "top": 143,
+            "right": 1705,
+            "bottom": 175,
+            "left": 1673
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 0,
+            "y": 204,
+            "width": 1440,
+            "height": 384,
+            "top": 204,
+            "right": 1440,
+            "bottom": 588,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=256&q=80",
+          "complete": true,
+          "naturalWidth": 160,
+          "rect": {
+            "x": 24,
+            "y": 460,
+            "width": 144,
+            "height": 144,
+            "top": 460,
+            "right": 168,
+            "bottom": 604,
+            "left": 24
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fcomidas.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 183.40625,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 199.40625,
+            "bottom": 1042,
+            "left": 183.40625
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2FjugosNaturales.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 355.4375,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 371.4375,
+            "bottom": 1042,
+            "left": 355.4375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fpostres.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 459.1875,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 475.1875,
+            "bottom": 1042,
+            "left": 459.1875
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Falmuerzo-dia.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 575.84375,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 591.84375,
+            "bottom": 1042,
+            "left": 575.84375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fcarnes.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 741.125,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 757.125,
+            "bottom": 1042,
+            "left": 741.125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fgranizados.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 855.78125,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 871.78125,
+            "bottom": 1042,
+            "left": 855.78125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fpescados.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 1000.40625,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 1016.40625,
+            "bottom": 1042,
+            "left": 1000.40625
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2FbebidaFria.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 1131.28125,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 1147.28125,
+            "bottom": 1042,
+            "left": 1131.28125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fpollo.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 1287.9375,
+            "y": 1026,
+            "width": 16,
+            "height": 16,
+            "top": 1026,
+            "right": 1303.9375,
+            "bottom": 1042,
+            "left": 1287.9375
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Falmuerzos.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 537.25,
+            "y": 1074,
+            "width": 16,
+            "height": 16,
+            "top": 1074,
+            "right": 553.25,
+            "bottom": 1090,
+            "left": 537.25
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2FcomidaEspecial.png&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 676.8125,
+            "y": 1074,
+            "width": 16,
+            "height": 16,
+            "top": 1074,
+            "right": 692.8125,
+            "bottom": 1090,
+            "left": 676.8125
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=%2Fimgs%2Ficonos%2Fentradas.webp&w=16&q=80",
+          "complete": true,
+          "naturalWidth": 16,
+          "rect": {
+            "x": 816.421875,
+            "y": 1074,
+            "width": 16,
+            "height": 16,
+            "top": 1074,
+            "right": 832.421875,
+            "bottom": 1090,
+            "left": 816.421875
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 71,
+            "y": 1126,
+            "width": 410,
+            "height": 208,
+            "top": 1126,
+            "right": 481,
+            "bottom": 1334,
+            "left": 71
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 515,
+            "y": 1126,
+            "width": 410,
+            "height": 208,
+            "top": 1126,
+            "right": 925,
+            "bottom": 1334,
+            "left": 515
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 959,
+            "y": 1126,
+            "width": 410,
+            "height": 208,
+            "top": 1126,
+            "right": 1369,
+            "bottom": 1334,
+            "left": 959
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 71,
+            "y": 1491.09375,
+            "width": 410,
+            "height": 208,
+            "top": 1491.09375,
+            "right": 481,
+            "bottom": 1699.09375,
+            "left": 71
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591417%2Fred-social%2Fh0qde2kh0wqtx8pvowqf.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 515,
+            "y": 1491.09375,
+            "width": 410,
+            "height": 208,
+            "top": 1491.09375,
+            "right": 925,
+            "bottom": 1699.09375,
+            "left": 515
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1751906406%2FmagicSurprise_images%2Fghlywgfxsnursdbsew6z.avif&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 959,
+            "y": 1491.09375,
+            "width": 410,
+            "height": 208,
+            "top": 1491.09375,
+            "right": 1369,
+            "bottom": 1699.09375,
+            "left": 959
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777590185%2Fmyckeo%2Fproducts%2Fgenerated%2F5ee0be8d-ed2c-4f90-9afc-628c8c796e28%2Fcustom-b98ae957326b-v1.png&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 71,
+            "y": 1856.1875,
+            "width": 410,
+            "height": 208,
+            "top": 1856.1875,
+            "right": 481,
+            "bottom": 2064.1875,
+            "left": 71
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkwosk8qd%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1776241252%2Fzv0caubf62mqq9jjczqf.jpg&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 515,
+            "y": 1856.1875,
+            "width": 410,
+            "height": 208,
+            "top": 1856.1875,
+            "right": 925,
+            "bottom": 2064.1875,
+            "left": 515
+          }
+        },
+        {
+          "src": "https://myckeo.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1757658199%2Fred-social%2Fjvvrvldj86ygnlot0gvu.jpg&w=640&q=80",
+          "complete": true,
+          "naturalWidth": 475,
+          "rect": {
+            "x": 959,
+            "y": 1856.1875,
+            "width": 410,
+            "height": 208,
+            "top": 1856.1875,
+            "right": 1369,
+            "bottom": 2064.1875,
+            "left": 959
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 71,
+            "y": 2221.28125,
+            "width": 410,
+            "height": 208,
+            "top": 2221.28125,
+            "right": 481,
+            "bottom": 2429.28125,
+            "left": 71
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 515,
+            "y": 2221.28125,
+            "width": 410,
+            "height": 208,
+            "top": 2221.28125,
+            "right": 925,
+            "bottom": 2429.28125,
+            "left": 515
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 959,
+            "y": 2221.28125,
+            "width": 410,
+            "height": 208,
+            "top": 2221.28125,
+            "right": 1369,
+            "bottom": 2429.28125,
+            "left": 959
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 71,
+            "y": 2586.375,
+            "width": 410,
+            "height": 208,
+            "top": 2586.375,
+            "right": 481,
+            "bottom": 2794.375,
+            "left": 71
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 515,
+            "y": 2586.375,
+            "width": 410,
+            "height": 208,
+            "top": 2586.375,
+            "right": 925,
+            "bottom": 2794.375,
+            "left": 515
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 959,
+            "y": 2586.375,
+            "width": 410,
+            "height": 208,
+            "top": 2586.375,
+            "right": 1369,
+            "bottom": 2794.375,
+            "left": 959
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 71,
+            "y": 2951.46875,
+            "width": 410,
+            "height": 208,
+            "top": 2951.46875,
+            "right": 481,
+            "bottom": 3159.46875,
+            "left": 71
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 515,
+            "y": 2951.46875,
+            "width": 410,
+            "height": 208,
+            "top": 2951.46875,
+            "right": 925,
+            "bottom": 3159.46875,
+            "left": 515
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 959,
+            "y": 2951.46875,
+            "width": 410,
+            "height": 208,
+            "top": 2951.46875,
+            "right": 1369,
+            "bottom": 3159.46875,
+            "left": 959
+          }
+        },
+        {
+          "src": "",
+          "complete": false,
+          "naturalWidth": 0,
+          "rect": {
+            "x": 71,
+            "y": 3316.5625,
+            "width": 410,
+            "height": 208,
+            "top": 3316.5625,
+            "right": 481,
+            "bottom": 3524.5625,
+            "left": 71
+          }
+        }
+      ]
+    },
+    "contact": "SOBRE EL NEGOCIO\n\nRestaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo\n\nUBICACIÓN\n\nTunja, Boyacá - CRA 14 # 7-36 Tunja\n\nENLACES ÚTILES\n\nCómo llegar\n\nCONTACTO Y REDES",
+    "links": [
+      {
+        "text": "Cómo llegar",
+        "aria": null,
+        "href": "https://www.google.com/maps?q=5.542843766403192,-73.35332528302003"
+      },
+      {
+        "text": "",
+        "aria": "Instagram",
+        "href": "https://myckeo-principal"
+      },
+      {
+        "text": "",
+        "aria": "Facebook",
+        "href": "https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/"
+      },
+      {
+        "text": "",
+        "aria": "TikTok",
+        "href": "https://www.tiktok.com/@camilalara031"
+      },
+      {
+        "text": "",
+        "aria": "YouTube",
+        "href": "https://www.youtube.com/channel/UCOANtcwoFl_Hm02fMWVIgGg"
+      },
+      {
+        "text": "",
+        "aria": "WhatsApp",
+        "href": "https://wa.me/573182293083"
+      },
+      {
+        "text": "",
+        "aria": "Google Maps",
+        "href": "https://www.google.com/maps?q=5.542843766403192,-73.35332528302003"
+      }
+    ],
+    "propsFound": true,
+    "log": {
+      "reads": [],
+      "blocked": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "method": "GET",
+          "reason": "contact/analytics deliberately blocked"
+        }
+      ],
+      "errors": [],
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: net::ERR_FAILED"
+        }
+      ],
+      "httpFailures": [],
+      "requestFailures": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-SCB5R5ZEC",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://myckeo.com/category/comida?_rsc=f6uln",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&_rsc=rs6by",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://myckeo.com/category/libros?_rsc=f6uln",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://myckeo.com/producto/pulpo-a-la-parrilla-qwxs?from=profile-products&_rsc=f6uln",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://myckeo.com/producto/salchipapas-premium-zyuv?from=profile-products&_rsc=f6uln",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "responses": []
+    }
+  }
+]

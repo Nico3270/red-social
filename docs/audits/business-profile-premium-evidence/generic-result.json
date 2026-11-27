@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "syntheticPresentationMode": true,
+  "sourceData": "same frozen public sample and group relationships; not a new real business",
+  "measure": {
+    "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos&group=bebidas",
+    "scrollY": 0,
+    "width": 390,
+    "overflow": false,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 64,
+      "top": 0,
+      "right": 390,
+      "bottom": 64,
+      "left": 0
+    },
+    "firstProduct": {
+      "x": 24,
+      "y": 798,
+      "width": 342,
+      "height": 331.84375,
+      "top": 798,
+      "right": 366,
+      "bottom": 1129.84375,
+      "left": 24
+    },
+    "stickyTop": null,
+    "profileOffset": "64px",
+    "bottom": {
+      "x": 0,
+      "y": 836,
+      "width": 390,
+      "height": 64,
+      "top": 836,
+      "right": 390,
+      "bottom": 900,
+      "left": 0
+    },
+    "images": [
+      {
+        "complete": true,
+        "width": 32,
+        "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+      },
+      {
+        "complete": true,
+        "width": 731,
+        "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+      },
+      {
+        "complete": true,
+        "width": 160,
+        "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": false,
+        "width": 0,
+        "src": ""
+      },
+      {
+        "complete": true,
+        "width": 390,
+        "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758590802%2Fred-social%2Filnhyefxehbkjtd4sy0m.png&w=640&q=80"
+      }
+    ],
+    "products": [
+      "/producto/granizado-de-limon-yq5b?from=profile-products&group=bebidas",
+      "/producto/jugo-de-maracuya-vhh3?from=profile-products&group=bebidas",
+      "/producto/cuajada-con-melao-eql0?from=profile-products&group=bebidas",
+      "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+      "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+      "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+      "/producto/coctel-de-camarones-1eg2?from=profile-products",
+      "/producto/mojarra-frita-qtt6?from=profile-products",
+      "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+      "/producto/salchipapas-premium-zyuv?from=profile-products",
+      "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+      "/producto/bandeja-paisa-8j6g?from=profile-products",
+      "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+      "/producto/arequipe-con-queso-itd2?from=profile-products",
+      "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+      "/producto/salchipapa-colombiano?from=profile-products",
+      "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+      "/producto/trucha-al-ajillo-odds?from=profile-products",
+      "/producto/cerdo-ahumado-az6g?from=profile-products"
+    ]
+  },
+  "log": {
+    "errors": [],
+    "console": [
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      },
+      {
+        "type": "warning",
+        "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/dt2njre2aq7uuqxatkp6.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+      }
+    ],
+    "blocked": [],
+    "httpFailures": []
+  }
+}

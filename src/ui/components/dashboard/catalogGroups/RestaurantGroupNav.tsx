@@ -32,7 +32,7 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
   onClearSelection,
   isLoading = false,
 }) => {
-  if (isLoading) {
+  if (isLoading && groups.length === 0) {
     return (
       <div className="sticky top-0 z-10 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
         <div className="mx-auto w-full max-w-[1560px] px-4 py-1.5 sm:px-6 lg:px-8 2xl:px-10">
@@ -50,17 +50,19 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
   }
 
   return (
-    <div
+    <nav
       className="sticky top-0 z-10 w-full border-b border-slate-200/80 bg-white/95 backdrop-blur-xl"
       data-testid="restaurant-group-nav"
-      aria-label="Secciones del menu"
+      aria-label="Grupos del menú"
+      aria-busy={isLoading}
     >
       <div className="mx-auto w-full max-w-[1560px] px-4 py-1.5 sm:px-6 lg:px-8 2xl:px-10">
         <div className="flex gap-1.5 overflow-x-auto pb-1 md:flex-wrap md:justify-center md:overflow-visible">
-          {selectedGroupId && onClearSelection && (
+          {onClearSelection && (
             <button
               type="button"
               onClick={onClearSelection}
+              aria-pressed={!selectedGroupId}
               className="inline-flex h-9 min-w-max shrink-0 items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 text-sm font-medium text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
             >
               <span className="h-2 w-2 rounded-full bg-slate-300" />
@@ -77,6 +79,8 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.05 }}
+                type="button"
+                aria-pressed={isSelected}
                 onClick={() => onSelectGroup(group.id)}
                 className={`inline-flex h-9 min-w-max flex-shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition-colors duration-200 ${
                   isSelected
@@ -95,6 +99,6 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
           })}
         </div>
       </div>
-    </div>
+    </nav>
   );
 };

@@ -1,0 +1,51 @@
+"""Assemble the offline comparison; no application or remote data writes."""
+import os, pathlib, json, re, shutil, html
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+REVIEW = pathlib.Path(os.environ.get("PROFILE_REVIEW_DIR", ROOT / "test-results/business-profile-premium"))
+DEST = ROOT / "docs/audits/business-profile-premium-evidence"
+DEST.mkdir(parents=True, exist_ok=True)
+labels = {"top":"Primera pantalla", "scroll":"Después del desplazamiento", "contact":"Información y contacto", "groups":"Menú y grupos", "variants":"Producto y variantes", "publications":"Publicaciones", "reviews":"Reseñas", "tienda-de-revision":"Tienda · datos sintéticos", "profesional-de-revision":"Profesional · datos sintéticos", "negocio-datos-escasos":"Datos escasos · sintético", "owner":"Propietario · sesión simulada", "shop-scroll":"Tienda en scroll · sintético"}
+pairs = []
+for before in sorted(REVIEW.glob("reference-*.png")):
+    match = re.fullmatch(r"reference-(\d+)-(.+)\.png", before.name)
+    if not match or match[2] not in labels:
+        continue
+    width, case = int(match[1]), match[2]
+    after = REVIEW / f"candidate-{width}-{case}.png"
+    assert after.exists(), after
+    for file in [before, after]:
+        shutil.copyfile(file, DEST / file.name)
+    pairs.append({"width":width,"case":case,"label":labels[case],"before":before.name,"after":after.name,"synthetic":case in ["tienda-de-revision","profesional-de-revision","negocio-datos-escasos","owner","shop-scroll"]})
+assert len(pairs) == 36, f"Expected 36 complete comparisons, received {len(pairs)}"
+extras = [("candidate-share-manual-390.png","Compartir: alternativa manual controlada"),("candidate-cover-fallback-390.png","Fallback: error de imagen provocado localmente"),("candidate-catalog-end-390.png","Último producto y barra inferior"),("candidate-generic-groups-390.png","Simulación técnica del catálogo agrupado general"),("candidate-shop-variants-390.png","Variantes de calzado · datos sintéticos")]
+for name, _ in extras:
+    assert (REVIEW/name).exists(), name
+    shutil.copyfile(REVIEW/name, DEST/name)
+for file in REVIEW.glob("public-*.png"):
+    shutil.copyfile(file,DEST/file.name)
+files = ["public-audit.json","baseline-selection.json","open-graph-image.json","source-freeze.json","reference-captures.json","candidate-captures.json","generic-result.json","continuation-result.json","functional-accepted.json","functional-navigation-stable.json","functional-responsive-final.json","functional-synthetic-final.json","unit-final.txt","playwright-accepted.txt","playwright-navigation-stable.txt","playwright-generic.txt","playwright-continuation.txt","playwright-responsive-final.txt","playwright-synthetic-final.txt","typecheck.txt","lint.txt","build.txt","build-db-prepare.txt"]
+for name in files:
+    assert (REVIEW/name).exists(), name
+    if name.endswith(".txt"):
+        (DEST/name).write_text("\n".join(line.rstrip() for line in (REVIEW/name).read_text().splitlines()).rstrip()+"\n")
+    else:
+        shutil.copyfile(REVIEW/name,DEST/name)
+(DEST/"data").mkdir(exist_ok=True)
+for file in (ROOT/"e2e/business-profile-premium/fixtures").glob("*.json"):
+    shutil.copyfile(file,DEST/"data"/file.name)
+(DEST/"comparison-manifest.json").write_text(json.dumps(pairs,indent=2,ensure_ascii=False)+"\n")
+extra_html = "".join(f'<figure><figcaption>{html.escape(label)}</figcaption><a href="{name}" target="_blank" rel="noopener"><img loading="lazy" src="{name}" alt="{html.escape(label)}"></a></figure>' for name,label in extras)
+noscript = "".join(f'<li>{x["width"]} · {html.escape(x["label"])}: <a href="{x["before"]}">antes</a> · <a href="{x["after"]}">después</a></li>' for x in pairs)
+data = json.dumps(pairs,ensure_ascii=False).replace("</","<\\/")
+document = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Myckeo · Perfil comercial premium</title><style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,sans-serif;background:#fcf8fb;color:#382d3e}main{max-width:1600px;margin:auto;padding:24px}h1{font-size:clamp(24px,4vw,34px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 14px}h2{font-size:19px}a{color:#9c2855}button,select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid #d7c6d1;border-radius:10px;color:#50374f;background:white}button[aria-pressed=true]{background:#982650;color:white;border-color:#982650}:focus-visible{outline:2px solid #ae2a61;outline-offset:3px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:#a12a55}.intro{max-width:1000px}.links{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}.controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap;padding:16px;background:white;border:1px solid #efdee7;border-radius:16px;margin:24px 0 12px}.controls label{display:grid;gap:4px;font-size:12px;font-weight:650}.mode{display:flex;gap:4px}.notice{padding:12px 16px;border:1px solid #e9d8b7;border-radius:12px;background:#fff9eb;color:#705325;margin-bottom:16px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.panel{border:1px solid #eadce5;border-radius:16px;background:white;padding:12px;min-width:0}figure{margin:0}figcaption{font-size:13px;font-weight:650;margin-bottom:8px}img{display:block;max-width:100%;height:auto;margin:auto;border-radius:6px}#beforePanel[hidden],#afterPanel[hidden]{display:none}.pair.single{grid-template-columns:1fr}.extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.extras figure{padding:12px;border:1px solid #eadce5;border-radius:14px;background:white}.extras img{max-height:750px}.status{font-size:13px;color:#755e75}section{margin-top:32px}footer{margin-top:32px;color:#736577;font-size:13px}@media(max-width:700px){main{padding:12px}.pair{grid-template-columns:1fr}.controls{align-items:stretch}.mode{flex-wrap:wrap}}
+</style></head><body><main><p class="eyebrow">MYCKEO · PROTOTIPO LOCAL</p><h1>Un perfil preparado para compartir y convertir</h1><p class="intro">Identidad más clara, WhatsApp visible, reserva cuando existe y una oferta más fácil de recorrer. Comparación con el mismo inventario y fotografías públicas. La referencia usa el código publicado <code>e0409fec</code> en un entorno aislado.</p><nav class="links" aria-label="Documentación"><a href="README.md">Diagnóstico y límites</a><a href="EDITORIAL.md">Pendientes editoriales</a><a href="verification-summary.json">Resultados de QA</a><a href="comparison-manifest.json">Inventario de capturas</a></nav><p class="status">Sin push, merge ni despliegue. No hay una prueba de conversión con usuarios ni validación en teléfonos físicos.</p><div class="controls"><label>Ancho<select id="width"><option>360</option><option selected>390</option><option>430</option><option>768</option><option>1440</option><option>1920</option></select></label><label>Escenario<select id="case"></select></label><div class="mode" role="group" aria-label="Vista de comparación"><button data-mode="compare" aria-pressed="true">Comparar</button><button data-mode="after" aria-pressed="false">Solo propuesta</button><button data-mode="before" aria-pressed="false">Solo referencia</button></div></div><p id="scenarioNotice" class="notice" hidden></p><div id="pair" class="pair"><figure id="beforePanel" class="panel"><figcaption>Publicada · e0409fec · entorno aislado</figcaption><a id="beforeLink" target="_blank" rel="noopener"><img id="before" alt="Referencia publicada"></a></figure><figure id="afterPanel" class="panel"><figcaption>Propuesta local · mismos datos</figcaption><a id="afterLink" target="_blank" rel="noopener"><img id="after" alt="Propuesta del perfil"></a></figure></div><section><h2>Interacciones y casos focales</h2><p>Los errores de imagen y las APIs nativas se controlan únicamente en el navegador de prueba. Los escenarios sintéticos y la sesión propietaria no representan cuentas o comercios reales.</p><div class="extras">EXTRAS</div></section><footer>Extraer el ZIP y abrir index.html. Los enlaces de imágenes son relativos; este comparador no necesita servidor, librerías ni conexión a Internet. La implementación funcional permanece en el worktree indicado en el informe.</footer><noscript><ul>NOSCRIPT</ul></noscript><script id="comparisonData" type="application/json">DATA</script><script>
+const entries=JSON.parse(document.getElementById('comparisonData').textContent),width=document.getElementById('width'),scenario=document.getElementById('case');let mode='compare';
+function options(){const previous=scenario.value;scenario.replaceChildren();for(const x of entries.filter(e=>e.width===Number(width.value))){const option=document.createElement('option');option.value=x.case;option.textContent=x.label;scenario.append(option)}if([...scenario.options].some(o=>o.value===previous))scenario.value=previous;else scenario.value='top';render()}
+function render(){const x=entries.find(e=>e.width===Number(width.value)&&e.case===scenario.value);if(!x)return;for(const key of ['before','after']){document.getElementById(key).src=x[key];document.getElementById(key).alt=x.label+' · '+(key==='before'?'referencia':'propuesta');document.getElementById(key+'Link').href=x[key]}const notice=document.getElementById('scenarioNotice');notice.hidden=!x.synthetic;notice.textContent=x.case==='owner'?'Sesión de propietario simulada sobre la muestra pública. No se realizó autenticación real.':'Escenario sintético de revisión. Nombres, datos y capacidades de ejemplo; no representa un comercio real.';document.getElementById('beforePanel').hidden=mode==='after';document.getElementById('afterPanel').hidden=mode==='before';document.getElementById('pair').classList.toggle('single',mode!=='compare')}
+width.addEventListener('change',options);scenario.addEventListener('change',render);for(const button of document.querySelectorAll('[data-mode]'))button.addEventListener('click',()=>{mode=button.dataset.mode;for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b===button));render()});options();
+</script></main></body></html>'''
+document=document.replace('EXTRAS',extra_html).replace('NOSCRIPT',noscript).replace('DATA</script>',data+'</script>')
+(DEST/"index.html").write_text(document)
+print(json.dumps({"comparisons":len(pairs),"extras":len(extras),"destination":str(DEST)}))

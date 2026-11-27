@@ -1,0 +1,14 @@
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": PostgreSQL database "myckeo_profile_review", schema "public" at "127.0.0.1:5547"
+
+🚀  Your database is now in sync with your Prisma schema. Done in 638ms
+┌─────────────────────────────────────────────────────────┐
+│  Update available 6.18.0 -> 8.0.0-rc.36                 │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘

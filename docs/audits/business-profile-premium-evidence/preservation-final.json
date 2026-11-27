@@ -1,0 +1,68 @@
+[
+  {
+    "worktree": "/home/nico/red-social",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 2740
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-business-entry-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1136
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-centered-desktop-final-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1431
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-centered-feed-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1365
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-desktop-feed-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1225
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v1-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1629
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-20261126",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1959
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-device-qa-20261126",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 2025
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-main-integration-20261126",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1959
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-public-candidate-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1107
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-public-main-integration-20261125",
+    "changedFiles": [],
+    "metadataChanges": [],
+    "checkedFiles": 1431
+  }
+]

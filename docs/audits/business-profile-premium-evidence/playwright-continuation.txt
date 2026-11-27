@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 e2e/business-profile-premium/generic.spec.cjs:8:1 › continuacion del catalogo: todos los productos y ultimo control accesibles (18.3s)
+
+  1 passed (19.2s)

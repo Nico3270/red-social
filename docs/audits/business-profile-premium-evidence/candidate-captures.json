@@ -1,0 +1,4634 @@
+[
+  {
+    "scenario": "public restaurant",
+    "width": 360,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 0,
+      "width": 360,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 64,
+        "top": 0,
+        "right": 360,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 785.5,
+        "width": 344,
+        "height": 331.84375,
+        "top": 785.5,
+        "right": 352,
+        "bottom": 1117.34375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 655.5,
+        "width": 344,
+        "height": 61,
+        "top": 655.5,
+        "right": 352,
+        "bottom": 716.5,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 360,
+        "height": 64,
+        "top": 836,
+        "right": 360,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 675,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 599,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=384&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 780,
+      "width": 360,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 64,
+        "top": 0,
+        "right": 360,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 5.5,
+        "width": 344,
+        "height": 331.84375,
+        "top": 5.5,
+        "right": 352,
+        "bottom": 337.34375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 64,
+        "width": 344,
+        "height": 61,
+        "top": 64,
+        "right": 352,
+        "bottom": 125,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 360,
+        "height": 64,
+        "top": 836,
+        "right": 360,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 599,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=384&q=80"
+        },
+        {
+          "complete": true,
+          "width": 599,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=384&q=80"
+        },
+        {
+          "complete": true,
+          "width": 599,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=384&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 103,
+      "width": 360,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 64,
+        "top": 0,
+        "right": 360,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 981.5625,
+        "width": 344,
+        "height": 331.84375,
+        "top": 981.5625,
+        "right": 352,
+        "bottom": 1313.40625,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 851.5625,
+        "width": 344,
+        "height": 61,
+        "top": 851.5625,
+        "right": 352,
+        "bottom": 912.5625,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 360,
+        "height": 64,
+        "top": 836,
+        "right": 360,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 675,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "public restaurant",
+    "width": 390,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 0,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 757,
+        "width": 374,
+        "height": 331.84375,
+        "top": 757,
+        "right": 382,
+        "bottom": 1088.84375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 627,
+        "width": 374,
+        "height": 61,
+        "top": 627,
+        "right": 382,
+        "bottom": 688,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 731,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 780,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": -23,
+        "width": 374,
+        "height": 331.84375,
+        "top": -23,
+        "right": 382,
+        "bottom": 308.84375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 64,
+        "width": 374,
+        "height": 61,
+        "top": 64,
+        "right": 382,
+        "bottom": 125,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 74,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 982.0625,
+        "width": 374,
+        "height": 331.84375,
+        "top": 982.0625,
+        "right": 382,
+        "bottom": 1313.90625,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 852.0625,
+        "width": 374,
+        "height": 61,
+        "top": 852.0625,
+        "right": 382,
+        "bottom": 913.0625,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 731,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/rymikw71cb7v1komguv7.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/rymikw71cb7v1komguv7.jpg\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_720,h_540/v1762746123/vhz8iw0o4iy9doehmw3j.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "public restaurant",
+    "width": 430,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 0,
+      "width": 430,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 64,
+        "top": 0,
+        "right": 430,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 757,
+        "width": 414,
+        "height": 331.84375,
+        "top": 757,
+        "right": 422,
+        "bottom": 1088.84375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 627,
+        "width": 414,
+        "height": 61,
+        "top": 627,
+        "right": 422,
+        "bottom": 688,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 430,
+        "height": 64,
+        "top": 836,
+        "right": 430,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 806,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 430,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 780,
+      "width": 430,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 64,
+        "top": 0,
+        "right": 430,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": -23,
+        "width": 414,
+        "height": 331.84375,
+        "top": -23,
+        "right": 422,
+        "bottom": 308.84375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 64,
+        "width": 414,
+        "height": 61,
+        "top": 64,
+        "right": 422,
+        "bottom": 125,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 430,
+        "height": 64,
+        "top": 836,
+        "right": 430,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 430,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 430,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 430,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 74,
+      "width": 430,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 64,
+        "top": 0,
+        "right": 430,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 982.0625,
+        "width": 414,
+        "height": 331.84375,
+        "top": 982.0625,
+        "right": 422,
+        "bottom": 1313.90625,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 852.0625,
+        "width": 414,
+        "height": 61,
+        "top": 852.0625,
+        "right": 422,
+        "bottom": 913.0625,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 430,
+        "height": 64,
+        "top": 836,
+        "right": 430,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 806,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "public restaurant",
+    "width": 768,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq",
+      "scrollY": 0,
+      "width": 768,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 64,
+        "top": 0,
+        "right": 768,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 44,
+        "y": 832.6875,
+        "width": 330,
+        "height": 353.09375,
+        "top": 832.6875,
+        "right": 374,
+        "bottom": 1185.78125,
+        "left": 44
+      },
+      "groupNav": {
+        "x": 20,
+        "y": 702.6875,
+        "width": 728,
+        "height": 61,
+        "top": 702.6875,
+        "right": 748,
+        "bottom": 763.6875,
+        "left": 20
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 768,
+        "height": 64,
+        "top": 836,
+        "right": 768,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1113,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=828&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq",
+      "scrollY": 780,
+      "width": 768,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 64,
+        "top": 0,
+        "right": 768,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 44,
+        "y": 52.6875,
+        "width": 330,
+        "height": 353.09375,
+        "top": 52.6875,
+        "right": 374,
+        "bottom": 405.78125,
+        "left": 44
+      },
+      "groupNav": {
+        "x": 20,
+        "y": 64,
+        "width": 728,
+        "height": 61,
+        "top": 64,
+        "right": 748,
+        "bottom": 125,
+        "left": 20
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 768,
+        "height": 64,
+        "top": 836,
+        "right": 768,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591417%2Fred-social%2Fh0qde2kh0wqtx8pvowqf.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1751906406%2FmagicSurprise_images%2Fghlywgfxsnursdbsew6z.avif&w=828&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq",
+      "scrollY": 146,
+      "width": 768,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 64,
+        "top": 0,
+        "right": 768,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 44,
+        "y": 855.65625,
+        "width": 330,
+        "height": 353.09375,
+        "top": 855.65625,
+        "right": 374,
+        "bottom": 1208.75,
+        "left": 44
+      },
+      "groupNav": {
+        "x": 20,
+        "y": 725.65625,
+        "width": 728,
+        "height": 61,
+        "top": 725.65625,
+        "right": 748,
+        "bottom": 786.65625,
+        "left": 20
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 768,
+        "height": 64,
+        "top": 836,
+        "right": 768,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1113,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=828&q=80"
+        },
+        {
+          "complete": true,
+          "width": 593,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=828&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "public restaurant",
+    "width": 1440,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 0,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 96,
+        "y": 919.75,
+        "width": 402.65625,
+        "height": 353.09375,
+        "top": 919.75,
+        "right": 498.65625,
+        "bottom": 1272.84375,
+        "left": 96
+      },
+      "groupNav": {
+        "x": 80,
+        "y": 789.75,
+        "width": 1280,
+        "height": 61,
+        "top": 789.75,
+        "right": 1360,
+        "bottom": 850.75,
+        "left": 80
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 780,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 96,
+        "y": 139.75,
+        "width": 402.65625,
+        "height": 353.09375,
+        "top": 139.75,
+        "right": 498.65625,
+        "bottom": 492.84375,
+        "left": 96
+      },
+      "groupNav": {
+        "x": 80,
+        "y": 233,
+        "width": 1280,
+        "height": 61,
+        "top": 233,
+        "right": 1360,
+        "bottom": 294,
+        "left": 80
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591417%2Fred-social%2Fh0qde2kh0wqtx8pvowqf.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1751906406%2FmagicSurprise_images%2Fghlywgfxsnursdbsew6z.avif&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777590185%2Fmyckeo%2Fproducts%2Fgenerated%2F5ee0be8d-ed2c-4f90-9afc-628c8c796e28%2Fcustom-b98ae957326b-v1.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkwosk8qd%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1776241252%2Fzv0caubf62mqq9jjczqf.jpg&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1757658199%2Fred-social%2Fjvvrvldj86ygnlot0gvu.jpg&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 233,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 96,
+        "y": 855.71875,
+        "width": 402.65625,
+        "height": 353.09375,
+        "top": 855.71875,
+        "right": 498.65625,
+        "bottom": 1208.8125,
+        "left": 96
+      },
+      "groupNav": {
+        "x": 80,
+        "y": 725.71875,
+        "width": 1280,
+        "height": 61,
+        "top": 725.71875,
+        "right": 1360,
+        "bottom": 786.71875,
+        "left": 80
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586993/red-social/rs5hd4bu3ucblqinnsnp.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "The resource http://127.0.0.1:3471/_next/static/css/app/(catalogo)/perfil/%5Bslug%5D/page.css?1795740293405 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586993/red-social/rs5hd4bu3ucblqinnsnp.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/rymikw71cb7v1komguv7.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "public restaurant",
+    "width": 1920,
+    "top": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq",
+      "scrollY": 0,
+      "width": 1920,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 233,
+        "top": 0,
+        "right": 1920,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 344,
+        "y": 919.75,
+        "width": 290,
+        "height": 353.09375,
+        "top": 919.75,
+        "right": 634,
+        "bottom": 1272.84375,
+        "left": 344
+      },
+      "groupNav": {
+        "x": 320,
+        "y": 789.75,
+        "width": 1280,
+        "height": 61,
+        "top": 789.75,
+        "right": 1600,
+        "bottom": 850.75,
+        "left": 320
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "scroll": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 780,
+      "width": 1920,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 233,
+        "top": 0,
+        "right": 1920,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 344,
+        "y": 139.75,
+        "width": 290,
+        "height": 353.09375,
+        "top": 139.75,
+        "right": 634,
+        "bottom": 492.84375,
+        "left": 344
+      },
+      "groupNav": {
+        "x": 320,
+        "y": 233,
+        "width": 1280,
+        "height": 61,
+        "top": 233,
+        "right": 1600,
+        "bottom": 294,
+        "left": 320
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591417%2Fred-social%2Fh0qde2kh0wqtx8pvowqf.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1751906406%2FmagicSurprise_images%2Fghlywgfxsnursdbsew6z.avif&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777590185%2Fmyckeo%2Fproducts%2Fgenerated%2F5ee0be8d-ed2c-4f90-9afc-628c8c796e28%2Fcustom-b98ae957326b-v1.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkwosk8qd%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1776241252%2Fzv0caubf62mqq9jjczqf.jpg&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "contact": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 233,
+      "width": 1920,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 233,
+        "top": 0,
+        "right": 1920,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 344,
+        "y": 855.71875,
+        "width": 290,
+        "height": 353.09375,
+        "top": 855.71875,
+        "right": 634,
+        "bottom": 1208.8125,
+        "left": 344
+      },
+      "groupNav": {
+        "x": 320,
+        "y": 725.71875,
+        "width": 1280,
+        "height": 61,
+        "top": 725.71875,
+        "right": 1600,
+        "bottom": 786.71875,
+        "left": 320
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587125%2Fred-social%2Frq7uri6j6vgjkr9uwmku.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1777589525%2Fmyckeo%2Fproducts%2Fgenerated%2F31b18ab8-264d-48e0-a4a0-0385ed990eeb%2Fcustom-dd8109841197-v1.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 633,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758591213%2Fred-social%2Fkitqkqxfxn8eyhyvmdaj.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590597/red-social/mzo7tfd2h3kfut36sfqy.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590802/red-social/ilnhyefxehbkjtd4sy0m.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586993/red-social/rs5hd4bu3ucblqinnsnp.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1766627475/myckeo/business-media/boh3vnpeelqo5buj35nu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587273/red-social/bmbeulpb6mi5kgwpkmko.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758586861/red-social/xzgbvxeuiayyz8oi2c7n.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587473/red-social/nkfwebs0rtgms7zimsjh.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "tienda-de-revision",
+    "synthetic": true,
+    "owner": false,
+    "width": 390,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/tienda-de-revision?tab=productos",
+      "scrollY": 0,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 24,
+        "y": 688.5,
+        "width": 342,
+        "height": 331.84375,
+        "top": 688.5,
+        "right": 366,
+        "bottom": 1020.34375,
+        "left": 24
+      },
+      "stickyTop": null,
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 731,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758330642%2Fred-social%2Fz1nm04fzthvozmgvson9.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758330642%2Fred-social%2Fz1nm04fzthvozmgvson9.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/producto-sintetico-0?from=profile-products",
+        "/producto/producto-sintetico-1?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758330642/red-social/z1nm04fzthvozmgvson9.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1756786695/red-social/vvaorrchfn1igvikwtqe.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758330642/red-social/z1nm04fzthvozmgvson9.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "profesional-de-revision",
+    "synthetic": true,
+    "owner": false,
+    "width": 390,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/profesional-de-revision?tab=negocio",
+      "scrollY": 0,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "stickyTop": null,
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        }
+      ],
+      "products": []
+    },
+    "log": {
+      "errors": [],
+      "console": [],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "negocio-datos-escasos",
+    "synthetic": true,
+    "owner": false,
+    "width": 390,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/negocio-datos-escasos",
+      "scrollY": 0,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "stickyTop": null,
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        }
+      ],
+      "products": []
+    },
+    "log": {
+      "errors": [],
+      "console": [],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "parrilla-internacional-tunja-tunja-r3jq",
+    "synthetic": true,
+    "owner": true,
+    "width": 390,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=productos",
+      "scrollY": 0,
+      "width": 390,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 64,
+        "top": 0,
+        "right": 390,
+        "bottom": 64,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 8,
+        "y": 757,
+        "width": 374,
+        "height": 331.84375,
+        "top": 757,
+        "right": 382,
+        "bottom": 1088.84375,
+        "left": 8
+      },
+      "groupNav": {
+        "x": 8,
+        "y": 627,
+        "width": 374,
+        "height": 61,
+        "top": 627,
+        "right": 382,
+        "bottom": 688,
+        "left": 8
+      },
+      "stickyTop": "64px",
+      "profileOffset": "64px",
+      "bottom": {
+        "x": 0,
+        "y": 836,
+        "width": 390,
+        "height": 64,
+        "top": 836,
+        "right": 390,
+        "bottom": 900,
+        "left": 0
+      },
+      "images": [
+        {
+          "complete": true,
+          "width": 32,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=32&q=80"
+        },
+        {
+          "complete": true,
+          "width": 731,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 390,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758587629%2Fred-social%2Fugnte7uhpwpapqqr2dc8.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" was detected as the Largest Contentful Paint (LCP). Please add the \"priority\" property if this image is above the fold.\nRead more: https://nextjs.org/docs/api-reference/next/image#priority"
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "tienda-de-revision",
+    "synthetic": true,
+    "owner": false,
+    "width": 1440,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/tienda-de-revision?tab=productos",
+      "scrollY": 0,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 112,
+        "y": 801.75,
+        "width": 392,
+        "height": 353.09375,
+        "top": 801.75,
+        "right": 504,
+        "bottom": 1154.84375,
+        "left": 112
+      },
+      "stickyTop": null,
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758330642%2Fred-social%2Fz1nm04fzthvozmgvson9.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": false,
+          "width": 0,
+          "src": ""
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1758330642%2Fred-social%2Fz1nm04fzthvozmgvson9.png&w=640&q=80"
+        },
+        {
+          "complete": true,
+          "width": 475,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_640%2Ch_640%2Fv1756786695%2Fred-social%2Fvvaorrchfn1igvikwtqe.png&w=640&q=80"
+        }
+      ],
+      "products": [
+        "/producto/producto-sintetico-0?from=profile-products",
+        "/producto/producto-sintetico-1?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758330642/red-social/z1nm04fzthvozmgvson9.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1756786695/red-social/vvaorrchfn1igvikwtqe.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "profesional-de-revision",
+    "synthetic": true,
+    "owner": false,
+    "width": 1440,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/profesional-de-revision?tab=negocio",
+      "scrollY": 0,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "stickyTop": null,
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 704,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        }
+      ],
+      "products": []
+    },
+    "log": {
+      "errors": [],
+      "console": [],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "negocio-datos-escasos",
+    "synthetic": true,
+    "owner": false,
+    "width": 1440,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/negocio-datos-escasos",
+      "scrollY": 0,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "stickyTop": null,
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 704,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 96,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2Fplaceholder-negocio-2.png&w=96&q=80"
+        }
+      ],
+      "products": []
+    },
+    "log": {
+      "errors": [],
+      "console": [],
+      "blocked": [],
+      "httpFailures": []
+    }
+  },
+  {
+    "scenario": "parrilla-internacional-tunja-tunja-r3jq",
+    "synthetic": true,
+    "owner": true,
+    "width": 1440,
+    "measurement": {
+      "url": "http://127.0.0.1:3471/perfil/parrilla-internacional-tunja-tunja-r3jq",
+      "scrollY": 0,
+      "width": 1440,
+      "overflow": false,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 233,
+        "top": 0,
+        "right": 1440,
+        "bottom": 233,
+        "left": 0
+      },
+      "firstProduct": {
+        "x": 96,
+        "y": 919.75,
+        "width": 402.65625,
+        "height": 353.09375,
+        "top": 919.75,
+        "right": 498.65625,
+        "bottom": 1272.84375,
+        "left": 96
+      },
+      "groupNav": {
+        "x": 80,
+        "y": 789.75,
+        "width": 1280,
+        "height": 61,
+        "top": 789.75,
+        "right": 1360,
+        "bottom": 850.75,
+        "left": 80
+      },
+      "stickyTop": "233px",
+      "profileOffset": "233px",
+      "images": [
+        {
+          "complete": true,
+          "width": 48,
+          "src": "http://127.0.0.1:3471/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=48&q=80"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/home.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/cart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/heart.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/plus.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/profile.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/comidas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/drinks.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/moda.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/tecnologia.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hogar.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/belleza.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/salud.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/deportes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/mascotas.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/libros.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/vehiculos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/juguetesNinos.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/jardineria.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/viajes.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/inmuebles.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/hospedaje.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/servicios-profesionales.png"
+        },
+        {
+          "complete": true,
+          "width": 1024,
+          "src": "http://127.0.0.1:3471/imgs/iconos/negocios.png"
+        },
+        {
+          "complete": true,
+          "width": 825,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1200%2Ch_400%2Fv1758509405%2Fred-social%2Fqvlzyyjhkarekmunt9qx.png&w=1920&q=80"
+        },
+        {
+          "complete": true,
+          "width": 160,
+          "src": "http://127.0.0.1:3471/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdkfsejtx9%2Fimage%2Fupload%2Ff_auto%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_160%2Ch_160%2Fv1758509399%2Fred-social%2Fhco0zuwbphkf18ocrozc.png&w=96&q=80"
+        }
+      ],
+      "products": [
+        "/producto/cuajada-con-melao-eql0?from=profile-products",
+        "/producto/pollo-en-salsa-criolla-y8gq?from=profile-products",
+        "/producto/pulpo-a-la-parrilla-qwxs?from=profile-products",
+        "/producto/empanadas-boyacenses-9qzg?from=profile-products",
+        "/producto/coctel-de-camarones-1eg2?from=profile-products",
+        "/producto/mojarra-frita-qtt6?from=profile-products",
+        "/producto/cheesecake-de-arandanos-bq1o?from=profile-products",
+        "/producto/salchipapas-premium-zyuv?from=profile-products",
+        "/producto/chuleta-de-pollo-apanada-i98c?from=profile-products",
+        "/producto/bandeja-paisa-8j6g?from=profile-products",
+        "/producto/bandeja-de-carnes-mixta-s5rj?from=profile-products",
+        "/producto/jugo-de-maracuya-vhh3?from=profile-products",
+        "/producto/arequipe-con-queso-itd2?from=profile-products",
+        "/producto/granizado-de-limon-yq5b?from=profile-products",
+        "/producto/pollo-asado-boyacense-afpl?from=profile-products",
+        "/producto/salchipapa-colombiano?from=profile-products",
+        "/producto/carne-de-res-a-la-parrilla-2sxl?from=profile-products",
+        "/producto/trucha-al-ajillo-odds?from=profile-products",
+        "/producto/cerdo-ahumado-az6g?from=profile-products"
+      ]
+    },
+    "log": {
+      "errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587629/red-social/ugnte7uhpwpapqqr2dc8.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758587125/red-social/rq7uri6j6vgjkr9uwmku.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777589525/myckeo/products/generated/31b18ab8-264d-48e0-a4a0-0385ed990eeb/custom-dd8109841197-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758591417/red-social/h0qde2kh0wqtx8pvowqf.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1777590185/myckeo/products/generated/5ee0be8d-ed2c-4f90-9afc-628c8c796e28/custom-b98ae957326b-v1.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkwosk8qd/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1776241252/zv0caubf62mqq9jjczqf.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1757658199/red-social/jvvrvldj86ygnlot0gvu.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1751913404/magicSurprise_images/ely07d6yfgbjdc2l7f5m.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1752647839/red-social/wmpbmjkvcpol63e9ssrv.jpg\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        },
+        {
+          "type": "warning",
+          "text": "Image with src \"https://res.cloudinary.com/dkfsejtx9/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_640,h_640/v1758590948/red-social/ku6gygsmaw8rm2hvrk3p.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "blocked": [],
+      "httpFailures": []
+    }
+  }
+]

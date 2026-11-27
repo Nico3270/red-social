@@ -1,0 +1,19 @@
+
+Running 14 tests using 1 worker
+
+  ✓   1 e2e/business-profile-premium/flows.spec.cjs:52:1 › identidad y acciones configuradas, sin menu redundante (30.7s)
+  ✓   2 e2e/business-profile-premium/flows.spec.cjs:97:1 › entrada desde Inicio y guia existentes (6.4s)
+  ✓   3 e2e/business-profile-premium/flows.spec.cjs:110:1 › todos los grupos destacan su inventario y conservan el catalogo (20.8s)
+  ✓   4 e2e/business-profile-premium/flows.spec.cjs:146:1 › filtros, retorno de pestaña y back/forward retienen seleccion (26.9s)
+  ✓   5 e2e/business-profile-premium/flows.spec.cjs:185:1 › Compartir: API nativa, copiar, cancelacion y fallback manual (14.4s)
+  ✓   6 e2e/business-profile-premium/flows.spec.cjs:265:1 › variantes, precio, WhatsApp, favoritos y carrito locales (16.0s)
+  ✓   7 e2e/business-profile-premium/flows.spec.cjs:306:1 › negocio escaso sin prueba social o capacidades inventadas (3.7s)
+  ✓   8 e2e/business-profile-premium/flows.spec.cjs:330:1 › tienda y profesional sinteticos mantienen prioridades distintas (20.6s)
+  ✓   9 e2e/business-profile-premium/flows.spec.cjs:356:1 › propietario simulado: editar y compartir sin acciones de visitante (13.7s)
+  ✓  10 e2e/business-profile-premium/flows.spec.cjs:388:1 › rail sticky, foco, dimensiones y responsive en seis anchos (59.1s)
+  ✓  11 e2e/business-profile-premium/flows.spec.cjs:418:1 › error de servicios es distinto de vacio y reintento funcional (3.3s)
+  ✓  12 e2e/business-profile-premium/flows.spec.cjs:447:1 › imagen de portada fallida conserva espacio y fallback (12.5s)
+  ✓  13 e2e/business-profile-premium/generic.spec.cjs:3:1 › catalogo agrupado general: simulacion de presentacion, relaciones originales (20.6s)
+  ✓  14 e2e/business-profile-premium/generic.spec.cjs:8:1 › continuacion del catalogo: todos los productos y ultimo control accesibles (12.0s)
+
+  14 passed (4.4m)

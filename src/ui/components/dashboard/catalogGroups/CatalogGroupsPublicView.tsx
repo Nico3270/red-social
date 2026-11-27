@@ -1,6 +1,12 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
 import {
   reportOperationalError,
@@ -27,6 +33,8 @@ interface CatalogGroupsPublicViewProps {
   initialGroupProducts?: ProductRedSocial[];
   guideContext?: ProductGuideExploreContext | null;
   onGroupChange?: (groupId: string | null) => void;
+  initialSectionId?: string | null;
+  onSectionChange?: (sectionId: string | null) => void;
 }
 
 interface GroupSelectionState {
@@ -36,7 +44,7 @@ interface GroupSelectionState {
 
 function resolveSelectionFromGroupId(
   groupsTree: CatalogGroupTreeNode[],
-  targetGroupId?: string | null
+  targetGroupId?: string | null,
 ): GroupSelectionState {
   if (!groupsTree.length || !targetGroupId) {
     return {
@@ -68,28 +76,36 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
   initialGroupProducts,
   guideContext = null,
   onGroupChange,
+  initialSectionId,
+  onSectionChange,
 }) => {
   const initialSelection = useMemo(
     () => resolveSelectionFromGroupId(groupsTree, initialGroupId ?? null),
-    [groupsTree, initialGroupId]
+    [groupsTree, initialGroupId],
   );
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(
-    initialSelection.selectedGroupId
+    initialSelection.selectedGroupId,
   );
   const [selectedSubgroupId, setSelectedSubgroupId] = useState<string | null>(
-    initialSelection.selectedSubgroupId
+    initialSelection.selectedSubgroupId,
   );
-  const [groupsWithProducts, setGroupsWithProducts] = useState<Record<string, ProductRedSocial[]>>(
-    initialGroupId && initialGroupProducts ? { [initialGroupId]: initialGroupProducts } : {}
+  const [groupsWithProducts, setGroupsWithProducts] = useState<
+    Record<string, ProductRedSocial[]>
+  >(
+    initialGroupId && initialGroupProducts
+      ? { [initialGroupId]: initialGroupProducts }
+      : {},
   );
-  const [groupLoadErrors, setGroupLoadErrors] = useState<Record<string, string>>({});
+  const [groupLoadErrors, setGroupLoadErrors] = useState<
+    Record<string, string>
+  >({});
   const [, setLoadingGroups] = useState<Set<string>>(new Set());
   const previousGroupIdRef = useRef<string | null>(null);
   const reportedGroupIdRef = useRef<string | null | undefined>(undefined);
 
   const currentGroupId = useMemo(
     () => selectedSubgroupId ?? selectedGroupId,
-    [selectedSubgroupId, selectedGroupId]
+    [selectedSubgroupId, selectedGroupId],
   );
 
   useEffect(() => {
@@ -123,7 +139,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
 
       previousGroupIdRef.current = finalGroupId;
     },
-    [groupsTree, groupsWithProducts, negocioSlug]
+    [groupsTree, groupsWithProducts, negocioSlug],
   );
 
   useEffect(() => {
@@ -157,7 +173,10 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
 
     void (async () => {
       try {
-        const result = await getGroupProductsPublic(currentGroupId, negocioSlug);
+        const result = await getGroupProductsPublic(
+          currentGroupId,
+          negocioSlug,
+        );
 
         if (result.ok && result.products) {
           const rows = result.products;
@@ -165,7 +184,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
           setGroupsWithProducts((prev) => ({
             ...prev,
             [currentGroupId]: rows.map((row) =>
-              mapPublicCatalogGroupProductToProductRedSocial(row, negocioSlug)
+              mapPublicCatalogGroupProductToProductRedSocial(row, negocioSlug),
             ),
           }));
 
@@ -182,7 +201,8 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
           return;
         }
 
-        const failureMessage = result.message || "No se pudo cargar la categoría seleccionada.";
+        const failureMessage =
+          result.message || "No se pudo cargar la categoría seleccionada.";
         setGroupLoadErrors((prev) => ({
           ...prev,
           [currentGroupId]: failureMessage,
@@ -191,7 +211,8 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
         reportOperationalWarning({
           area: "catalog-public",
           event: "catalog_group_products_unavailable",
-          message: "La carga pública de productos del grupo devolvió un estado no exitoso.",
+          message:
+            "La carga pública de productos del grupo devolvió un estado no exitoso.",
           context: {
             negocioSlug,
             groupId: currentGroupId,
@@ -208,7 +229,8 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
         reportOperationalError({
           area: "catalog-public",
           event: "catalog_group_products_failed",
-          message: "Falló la carga pública de productos del grupo seleccionado.",
+          message:
+            "Falló la carga pública de productos del grupo seleccionado.",
           context: {
             negocioSlug,
             groupId: currentGroupId,
@@ -227,11 +249,18 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
   }, [currentGroupId, groupsWithProducts, negocioSlug]);
 
   const currentProducts = useMemo(
-    () => dedupeProductsById(currentGroupId ? groupsWithProducts[currentGroupId] ?? [] : []),
-    [currentGroupId, groupsWithProducts]
+    () =>
+      dedupeProductsById(
+        currentGroupId ? (groupsWithProducts[currentGroupId] ?? []) : [],
+      ),
+    [currentGroupId, groupsWithProducts],
   );
-  const currentGroupError = currentGroupId ? groupLoadErrors[currentGroupId] : null;
-  const selectedGroupNode = currentGroupId ? findGroupInTree(currentGroupId, groupsTree) : null;
+  const currentGroupError = currentGroupId
+    ? groupLoadErrors[currentGroupId]
+    : null;
+  const selectedGroupNode = currentGroupId
+    ? findGroupInTree(currentGroupId, groupsTree)
+    : null;
   const selectedRootGroup = selectedGroupId
     ? findGroupInTree(selectedGroupId, groupsTree)
     : null;
@@ -239,7 +268,8 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
   if (groupsTree.length === 0) {
     return (
       <div className="rounded-lg bg-gray-50 p-8 text-center text-gray-600">
-        Este catálogo todavía se está configurando. Vuelve a intentarlo en unos minutos.
+        Este catálogo todavía se está configurando. Vuelve a intentarlo en unos
+        minutos.
       </div>
     );
   }
@@ -267,7 +297,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
             const preferredGroupId =
               rootGroup.productCount > 0
                 ? rootGroup.id
-                : getPreferredGroupIdFromNode(rootGroup) ?? rootGroup.id;
+                : (getPreferredGroupIdFromNode(rootGroup) ?? rootGroup.id);
             const nextSubgroupId =
               preferredGroupId !== rootGroup.id ? preferredGroupId : null;
             const nextGroupId = nextSubgroupId ?? rootGroup.id;
@@ -276,6 +306,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
               <button
                 key={rootGroup.id}
                 type="button"
+                aria-pressed={isSelectedRoot}
                 onClick={() => {
                   if (
                     selectedGroupId === rootGroup.id &&
@@ -309,12 +340,14 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
           <div className="flex gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/80 p-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
             {selectedRootGroup.children.map((subgroup) => {
               const isSubSelected =
-                selectedSubgroupId === subgroup.id && selectedGroupId === selectedRootGroup.id;
+                selectedSubgroupId === subgroup.id &&
+                selectedGroupId === selectedRootGroup.id;
 
               return (
                 <button
                   key={subgroup.id}
                   type="button"
+                  aria-pressed={isSubSelected}
                   onClick={() => {
                     if (
                       selectedGroupId === selectedRootGroup.id &&
@@ -323,10 +356,10 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
                       return;
                     }
 
-                      setSelectedGroupId(selectedRootGroup.id);
-                      setSelectedSubgroupId(subgroup.id);
-                      handleGroupSelection(selectedRootGroup.id, subgroup.id);
-                    }}
+                    setSelectedGroupId(selectedRootGroup.id);
+                    setSelectedSubgroupId(subgroup.id);
+                    handleGroupSelection(selectedRootGroup.id, subgroup.id);
+                  }}
                   className={`inline-flex h-8 min-w-max shrink-0 items-center gap-1.5 rounded-full border px-3 text-[13px] font-medium transition-colors sm:h-9 ${
                     isSubSelected
                       ? "border-slate-300 bg-white text-slate-900 shadow-sm"
@@ -348,13 +381,16 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
 
       {currentGroupError && (
         <div className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-          No pudimos cargar la colección seleccionada ahora. El catálogo completo sigue disponible
-          abajo.
+          No pudimos cargar la colección seleccionada ahora. El catálogo
+          completo sigue disponible abajo.
         </div>
       )}
 
       <ProductGridWithSectionFilter
         initialProducts={catalogProducts}
+        compactFilters
+        initialSectionId={initialSectionId}
+        onSectionChange={onSectionChange}
         slug={negocioSlug}
         guideContext={guideContext}
         groupContext={

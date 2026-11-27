@@ -1,0 +1,193 @@
+{
+  "cmga4f9zn000j43orzy81o6bm": {
+    "ok": true,
+    "resena": {
+      "id": "cmga4f9zn000j43orzy81o6bm",
+      "descripcion": "Me gustó mucho pero falto el ají",
+      "calificacion": 1,
+      "visibilidad": "PUBLICA",
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759452101/red-social/wlvhite4cw2wwjtd3nyn.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg",
+        "imagen": {
+          "id": "3c0f1f4a-90c3-49f1-89bf-a44004e960b9",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "productId": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  },
+  "cmga1sipx000f43or691h0bt0": {
+    "ok": true,
+    "resena": {
+      "id": "cmga1sipx000f43or691h0bt0",
+      "descripcion": "La mejor combinación",
+      "calificacion": 4,
+      "visibilidad": "PUBLICA",
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447791/red-social/cejf9kdazsxlz4hhhcpn.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg",
+        "imagen": {
+          "id": "3c0f1f4a-90c3-49f1-89bf-a44004e960b9",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "productId": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  },
+  "cmga1rred000b43orhjfl61hh": {
+    "ok": true,
+    "resena": {
+      "id": "cmga1rred000b43orhjfl61hh",
+      "descripcion": "La acompañe con este delicioso coctel",
+      "calificacion": 4,
+      "visibilidad": "PUBLICA",
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447751/red-social/ultgielat7tariedd2ik.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg",
+        "imagen": {
+          "id": "3c0f1f4a-90c3-49f1-89bf-a44004e960b9",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "productId": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  },
+  "cmga1r21w000743or4x824nsf": {
+    "ok": true,
+    "resena": {
+      "id": "cmga1r21w000743or4x824nsf",
+      "descripcion": "Que buen servicio",
+      "calificacion": 4,
+      "visibilidad": "PUBLICA",
+      "multimedia": [],
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg",
+        "imagen": {
+          "id": "3c0f1f4a-90c3-49f1-89bf-a44004e960b9",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "productId": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  },
+  "cmga1qf3t000143or68yyssiz": {
+    "ok": true,
+    "resena": {
+      "id": "cmga1qf3t000143or68yyssiz",
+      "descripcion": "Me encantarón estas empanadas y fue muy buena la atención",
+      "calificacion": 4,
+      "visibilidad": "PUBLICA",
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447677/red-social/xfb8zlanoqlishcrfyfx.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759447678/red-social/tyvm4zvrjjgrrth5igjz.png",
+          "tipo": "IMAGEN",
+          "orden": 1
+        }
+      ],
+      "producto": {
+        "id": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+        "nombre": "Empanadas Boyacenses",
+        "slug": "empanadas-boyacenses-9qzg",
+        "imagen": {
+          "id": "3c0f1f4a-90c3-49f1-89bf-a44004e960b9",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758591213/red-social/kitqkqxfxn8eyhyvmdaj.png",
+          "productId": "40dc41e6-c33f-4d9d-bd66-36d86f73ca13"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  },
+  "cmg8xpm16000143n02v9qeaty": {
+    "ok": true,
+    "resena": {
+      "id": "cmg8xpm16000143n02v9qeaty",
+      "descripcion": "Me gusta mucho, excelente sabor",
+      "calificacion": 3,
+      "visibilidad": "PUBLICA",
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1759380475/red-social/qmhhd84f7yvmvzyd8mrn.jpg",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "producto": {
+        "id": "45acac87-83a0-45d8-937c-5993d7027f71",
+        "nombre": "Mojarra Frita",
+        "slug": "mojarra-frita-qtt6",
+        "imagen": {
+          "id": "efbd5704-9267-4a8f-b0d3-d93e8e3db9f7",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1751906406/magicSurprise_images/ghlywgfxsnursdbsew6z.avif",
+          "productId": "45acac87-83a0-45d8-937c-5993d7027f71"
+        }
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      }
+    }
+  }
+}

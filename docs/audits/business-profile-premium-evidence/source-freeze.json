@@ -1,0 +1,42 @@
+{
+  "base": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+  "sourceFiles": {
+    "src/app/(catalogo)/perfil/[slug]/page.tsx": "ca7732d332169e1edd06bb00d67443695df9a5eaa3e9009b5577edadc70056f5",
+    "src/perfil/componentes/ PerfilLanding.tsx": "d2bd7008cd5eb3723dcf45f27f4118b9b65323a6817a927285a60fe2ba90031d",
+    "src/ui/components/dashboard/catalogGroups/CatalogGroupsPublicView.tsx": "0a7c7acce12ae33f3479bee910d0b0b0886ff6978c8f7db78f458ed50483c55c",
+    "src/ui/components/dashboard/catalogGroups/RestaurantCatalogView.tsx": "fd8683f5be036d89bca2995cbdabb2af9ecf1bf89d02c9ef624d9141e6e2e96c",
+    "src/ui/components/dashboard/catalogGroups/RestaurantGroupNav.tsx": "cb5ce00b44a84fb1ae5120e6f16b0d753ffdf757540623455335c9d812cedcd0",
+    "src/ui/components/perfil-usuario-header/PerfilUsuarioHeader.tsx": "0bf2f2731db69a22076b547448c4a101ff1a0a5688949ce4c863db29287fd06e",
+    "src/ui/components/sectonFilterBar/SectionFilterBar.tsx": "8a78ca60f91a54afc2a2d520f6d96e1d8236584faf7b94f343a3baf5ef0516a9",
+    "src/perfil/componentes/BusinessProfileIdentity.tsx": "4b991ab697f0389f02dfbc0f5a8c67f78f94eb3f2b914f9b586d1c88dd925b17",
+    "src/perfil/componentes/ShareBusinessProfile.tsx": "c8433c73d35531074861949a173451ef4dffb1e5cb633ed3db87138b9752e6ba",
+    "src/perfil/componentes/businessProfilePremium.module.css": "55b4f52563afa61270d38acbe7d0cc1551b3bb88b92f0a2900d5db4e825db581",
+    "src/perfil/helpers/profile-presentation.test.ts": "c54e9bceb924f55ca638f01bfd06355f2f270d1474b12decacab34591558bb18",
+    "src/perfil/helpers/profile-presentation.ts": "e9d011300d5bdab5675e39c31dc9582d86ab0488411fc75e76fa95cd29821553"
+  },
+  "protectedPathsUnchanged": [
+    "src/actions",
+    "src/lib",
+    "src/feed",
+    "src/store",
+    "src/publicaciones",
+    "src/servicios",
+    "src/auth.config.ts",
+    "src/app/api",
+    "prisma",
+    "package.json",
+    "pnpm-lock.yaml",
+    "next.config.ts",
+    "src/ui/components/topMenu",
+    "src/ui/components/topMenuMobile",
+    "src/ui/components/productos"
+  ],
+  "metadataByteIdentical": true,
+  "runtimeOverrides": [
+    "src/app/(catalogo)/perfil/[slug]/page.tsx",
+    "src/actions/catalogGroups/getGroupProductsPublic.ts",
+    "src/app/api/productos/[slug]/route.ts",
+    "src/app/api/getServiciosBySlug/route.ts"
+  ],
+  "feedPreserved": "source and shared chrome unchanged; CSS selectors scoped to profile"
+}

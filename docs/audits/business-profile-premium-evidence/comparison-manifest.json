@@ -1,0 +1,290 @@
+[
+  {
+    "width": 1440,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-1440-contact.png",
+    "after": "candidate-1440-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "groups",
+    "label": "Menú y grupos",
+    "before": "reference-1440-groups.png",
+    "after": "candidate-1440-groups.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "negocio-datos-escasos",
+    "label": "Datos escasos · sintético",
+    "before": "reference-1440-negocio-datos-escasos.png",
+    "after": "candidate-1440-negocio-datos-escasos.png",
+    "synthetic": true
+  },
+  {
+    "width": 1440,
+    "case": "owner",
+    "label": "Propietario · sesión simulada",
+    "before": "reference-1440-owner.png",
+    "after": "candidate-1440-owner.png",
+    "synthetic": true
+  },
+  {
+    "width": 1440,
+    "case": "profesional-de-revision",
+    "label": "Profesional · datos sintéticos",
+    "before": "reference-1440-profesional-de-revision.png",
+    "after": "candidate-1440-profesional-de-revision.png",
+    "synthetic": true
+  },
+  {
+    "width": 1440,
+    "case": "publications",
+    "label": "Publicaciones",
+    "before": "reference-1440-publications.png",
+    "after": "candidate-1440-publications.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "reviews",
+    "label": "Reseñas",
+    "before": "reference-1440-reviews.png",
+    "after": "candidate-1440-reviews.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-1440-scroll.png",
+    "after": "candidate-1440-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "shop-scroll",
+    "label": "Tienda en scroll · sintético",
+    "before": "reference-1440-shop-scroll.png",
+    "after": "candidate-1440-shop-scroll.png",
+    "synthetic": true
+  },
+  {
+    "width": 1440,
+    "case": "tienda-de-revision",
+    "label": "Tienda · datos sintéticos",
+    "before": "reference-1440-tienda-de-revision.png",
+    "after": "candidate-1440-tienda-de-revision.png",
+    "synthetic": true
+  },
+  {
+    "width": 1440,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-1440-top.png",
+    "after": "candidate-1440-top.png",
+    "synthetic": false
+  },
+  {
+    "width": 1440,
+    "case": "variants",
+    "label": "Producto y variantes",
+    "before": "reference-1440-variants.png",
+    "after": "candidate-1440-variants.png",
+    "synthetic": false
+  },
+  {
+    "width": 1920,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-1920-contact.png",
+    "after": "candidate-1920-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 1920,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-1920-scroll.png",
+    "after": "candidate-1920-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 1920,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-1920-top.png",
+    "after": "candidate-1920-top.png",
+    "synthetic": false
+  },
+  {
+    "width": 360,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-360-contact.png",
+    "after": "candidate-360-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 360,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-360-scroll.png",
+    "after": "candidate-360-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 360,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-360-top.png",
+    "after": "candidate-360-top.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-390-contact.png",
+    "after": "candidate-390-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "groups",
+    "label": "Menú y grupos",
+    "before": "reference-390-groups.png",
+    "after": "candidate-390-groups.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "negocio-datos-escasos",
+    "label": "Datos escasos · sintético",
+    "before": "reference-390-negocio-datos-escasos.png",
+    "after": "candidate-390-negocio-datos-escasos.png",
+    "synthetic": true
+  },
+  {
+    "width": 390,
+    "case": "owner",
+    "label": "Propietario · sesión simulada",
+    "before": "reference-390-owner.png",
+    "after": "candidate-390-owner.png",
+    "synthetic": true
+  },
+  {
+    "width": 390,
+    "case": "profesional-de-revision",
+    "label": "Profesional · datos sintéticos",
+    "before": "reference-390-profesional-de-revision.png",
+    "after": "candidate-390-profesional-de-revision.png",
+    "synthetic": true
+  },
+  {
+    "width": 390,
+    "case": "publications",
+    "label": "Publicaciones",
+    "before": "reference-390-publications.png",
+    "after": "candidate-390-publications.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "reviews",
+    "label": "Reseñas",
+    "before": "reference-390-reviews.png",
+    "after": "candidate-390-reviews.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-390-scroll.png",
+    "after": "candidate-390-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "shop-scroll",
+    "label": "Tienda en scroll · sintético",
+    "before": "reference-390-shop-scroll.png",
+    "after": "candidate-390-shop-scroll.png",
+    "synthetic": true
+  },
+  {
+    "width": 390,
+    "case": "tienda-de-revision",
+    "label": "Tienda · datos sintéticos",
+    "before": "reference-390-tienda-de-revision.png",
+    "after": "candidate-390-tienda-de-revision.png",
+    "synthetic": true
+  },
+  {
+    "width": 390,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-390-top.png",
+    "after": "candidate-390-top.png",
+    "synthetic": false
+  },
+  {
+    "width": 390,
+    "case": "variants",
+    "label": "Producto y variantes",
+    "before": "reference-390-variants.png",
+    "after": "candidate-390-variants.png",
+    "synthetic": false
+  },
+  {
+    "width": 430,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-430-contact.png",
+    "after": "candidate-430-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 430,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-430-scroll.png",
+    "after": "candidate-430-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 430,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-430-top.png",
+    "after": "candidate-430-top.png",
+    "synthetic": false
+  },
+  {
+    "width": 768,
+    "case": "contact",
+    "label": "Información y contacto",
+    "before": "reference-768-contact.png",
+    "after": "candidate-768-contact.png",
+    "synthetic": false
+  },
+  {
+    "width": 768,
+    "case": "scroll",
+    "label": "Después del desplazamiento",
+    "before": "reference-768-scroll.png",
+    "after": "candidate-768-scroll.png",
+    "synthetic": false
+  },
+  {
+    "width": 768,
+    "case": "top",
+    "label": "Primera pantalla",
+    "before": "reference-768-top.png",
+    "after": "candidate-768-top.png",
+    "synthetic": false
+  }
+]

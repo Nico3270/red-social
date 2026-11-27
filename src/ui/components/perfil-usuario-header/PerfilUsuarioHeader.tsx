@@ -1,35 +1,27 @@
 "use client";
 
-import { toWhatsAppNumber } from "@/lib/contact/phone";
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
-  FaMapMarkerAlt,
-  FaLink,
-  FaChevronDown,
-  FaInstagram,
-  FaFacebook,
-  FaTiktok,
-  FaYoutube,
-  FaWhatsapp,
   FaRegNewspaper,
   FaStore,
   FaBriefcase,
-  FaCalendarCheck,
-  FaRegCommentDots,
-  FaPencilAlt,
   FaHome,
   FaStar,
-  FaInfoCircle,
 } from "react-icons/fa";
-import { Button } from "../button/Button";
 import clsx from "clsx";
+import { BusinessProfileIdentity } from "@/perfil/componentes/BusinessProfileIdentity";
+import premium from "@/perfil/componentes/businessProfilePremium.module.css";
 import type { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
 import { EstadoNegocio } from "@prisma/client";
 import { ProductGridWithSectionFilter } from "../sectonFilterBar/SectionFilterBar";
 import Image from "next/image";
-import Link from "next/link";
-import { SiGooglemaps } from "react-icons/si";
 import FeedPublicaciones from "@/publicaciones/componentes/FeedPublicaciones";
 import ServicioViewer from "@/servicios/componentes/ServicioViewer";
 import ResenaProductoCard from "@/resenas/componentes/ResenaProductoCard";
@@ -55,13 +47,11 @@ import {
   resolveGroupSlugToIdInTree,
   urlParamToTab,
 } from "@/perfil/helpers/catalog-group-url";
-import { resolveSectionSlugToId } from "@/perfil/helpers/catalog-section-url";
-import { trackAnalyticsEvent } from "@/analytics/events";
 import {
-  PLACEHOLDER_BUSINESS_IMAGE,
-  resolveSafeImageSource,
-} from "@/lib/media/resolveSafeImageSource";
-import { getCloudinaryImageUrl } from "@/lib/cloudinary/buildCloudinaryDeliveryUrl";
+  resolveSectionSlugToId,
+  resolveSectionIdToSlug,
+} from "@/perfil/helpers/catalog-section-url";
+import { trackAnalyticsEvent } from "@/analytics/events";
 import {
   reportOperationalError,
   reportOperationalWarning,
@@ -131,7 +121,12 @@ export interface InformacionInicialNegocio {
 }
 
 interface Props {
-  activeTabComponent: "Inicio" | "Publicaciones" | "Productos" | "Negocio" | "Reseñas";
+  activeTabComponent:
+    | "Inicio"
+    | "Publicaciones"
+    | "Productos"
+    | "Negocio"
+    | "Reseñas";
   productos?: ProductRedSocial[];
   publicaciones?: EnhancedPublicacion[];
   informacionNegocio?: InformacionInicialNegocio;
@@ -145,7 +140,12 @@ interface Props {
   initialSectionSlug?: string;
 }
 
-type ProfileTab = "Inicio" | "Publicaciones" | "Productos" | "Negocio" | "Reseñas";
+type ProfileTab =
+  | "Inicio"
+  | "Publicaciones"
+  | "Productos"
+  | "Negocio"
+  | "Reseñas";
 
 export default function PerfilUsuarioHeader({
   productos = [],
@@ -155,60 +155,19 @@ export default function PerfilUsuarioHeader({
   resumenPerfil,
   catalogPreloadData,
   initialTab,
-  initialGroupSlug,
-  initialSectionSlug,
 }: Props) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  const groupSlugFromUrl = searchParams.get("group") ?? undefined;
+  const sectionSlugFromUrl = searchParams.get("section");
   const navigationMode = catalogPreloadData?.navigationMode || "traditional";
   const analyticsNavigationMode =
     navigationMode === "catalogGroups" ? "catalog_groups" : "traditional";
   const catalogGroupsTree = useMemo(
-    () => (catalogPreloadData?.catalogGroupsTree ?? []) as CatalogGroupTreeNode[],
-    [catalogPreloadData?.catalogGroupsTree]
-  );
-  const buildExternalHref = useCallback((value?: string, type: "default" | "whatsapp" = "default") => {
-    if (!value?.trim()) {
-      return "";
-    }
-
-    if (type === "whatsapp") {
-      const phoneNumber = toWhatsAppNumber(value, "CO");
-      return phoneNumber ? `https://wa.me/${phoneNumber}` : "";
-    }
-
-    if (/^(https?:)?\/\//i.test(value) || value.startsWith("mailto:") || value.startsWith("tel:")) {
-      return value.startsWith("//") ? `https:${value}` : value;
-    }
-
-    return `https://${value}`;
-  }, []);
-  const getCompactWebsiteLabel = useCallback(
-    (value?: string) => {
-      const href = buildExternalHref(value);
-
-      if (!href) {
-        return "";
-      }
-
-      try {
-        const parsedUrl = new URL(href);
-        const host = parsedUrl.hostname.replace(/^www\./i, "");
-        const path = parsedUrl.pathname && parsedUrl.pathname !== "/" ? parsedUrl.pathname : "";
-        const compactValue = `${host}${path}`.replace(/\/$/, "");
-
-        return compactValue.length > 28 ? `${compactValue.slice(0, 28)}…` : compactValue;
-      } catch {
-        const fallbackValue = href
-          .replace(/^https?:\/\//i, "")
-          .replace(/^www\./i, "")
-          .replace(/\/$/, "");
-
-        return fallbackValue.length > 28 ? `${fallbackValue.slice(0, 28)}…` : fallbackValue;
-      }
-    },
-    [buildExternalHref]
+    () =>
+      (catalogPreloadData?.catalogGroupsTree ?? []) as CatalogGroupTreeNode[],
+    [catalogPreloadData?.catalogGroupsTree],
   );
   const shouldDefaultToProducts = useMemo(() => {
     if (initialTab) {
@@ -219,9 +178,14 @@ export default function PerfilUsuarioHeader({
     const publicationCount = resumenPerfil?.publicaciones ?? 0;
     const serviceCount = resumenPerfil?.servicios ?? 0;
     const reviewCount = resumenPerfil?.reseñas ?? 0;
-    const maxNonProductCount = Math.max(publicationCount, serviceCount, reviewCount);
+    const maxNonProductCount = Math.max(
+      publicationCount,
+      serviceCount,
+      reviewCount,
+    );
     const hasCatalogGroups = Boolean(
-      catalogPreloadData?.hasCatalogGroups && (catalogPreloadData?.catalogGroupsTree?.length ?? 0) > 0
+      catalogPreloadData?.hasCatalogGroups &&
+        (catalogPreloadData?.catalogGroupsTree?.length ?? 0) > 0,
     );
     const hasRestaurantMenu = Boolean(catalogPreloadData?.isRestaurantMenuMode);
     const hasStrongTraditionalCatalog =
@@ -246,15 +210,18 @@ export default function PerfilUsuarioHeader({
         : shouldDefaultToProducts
           ? "Productos"
           : activeTabComponent) as ProfileTab) || "Inicio",
-    [activeTabComponent, initialTab, shouldDefaultToProducts]
+    [activeTabComponent, initialTab, shouldDefaultToProducts],
   );
   const requestedGroupIdFromUrl = useMemo(
-    () => resolveGroupSlugToIdInTree(initialGroupSlug, catalogGroupsTree),
-    [catalogGroupsTree, initialGroupSlug]
+    () => resolveGroupSlugToIdInTree(groupSlugFromUrl, catalogGroupsTree),
+    [catalogGroupsTree, groupSlugFromUrl],
   );
   const resolvedGroupId = useMemo(() => {
-    if (initialGroupSlug) {
-      if (requestedGroupIdFromUrl && isValidGroup(requestedGroupIdFromUrl, catalogGroupsTree)) {
+    if (groupSlugFromUrl) {
+      if (
+        requestedGroupIdFromUrl &&
+        isValidGroup(requestedGroupIdFromUrl, catalogGroupsTree)
+      ) {
         return requestedGroupIdFromUrl;
       }
 
@@ -274,35 +241,49 @@ export default function PerfilUsuarioHeader({
   }, [
     catalogGroupsTree,
     catalogPreloadData?.initialGroupId,
-    initialGroupSlug,
+    groupSlugFromUrl,
     navigationMode,
     requestedGroupIdFromUrl,
   ]);
   const resolvedGroupNode = useMemo(
-    () => (resolvedGroupId ? findGroupInTree(resolvedGroupId, catalogGroupsTree) : null),
-    [catalogGroupsTree, resolvedGroupId]
+    () =>
+      resolvedGroupId
+        ? findGroupInTree(resolvedGroupId, catalogGroupsTree)
+        : null,
+    [catalogGroupsTree, resolvedGroupId],
   );
   const initialSectionId = useMemo(
-    () => resolveSectionSlugToId(initialSectionSlug),
-    [initialSectionSlug]
+    () => resolveSectionSlugToId(sectionSlugFromUrl),
+    [sectionSlugFromUrl],
   );
 
+  const [retainedSectionId, setRetainedSectionId] = useState<string | null>(
+    initialSectionId,
+  );
   const [activeTab, setActiveTab] = useState<ProfileTab>(requestedTab);
   const [servicios, setServicios] = useState<ServicioData[]>([]);
   const [loadingServicios, setLoadingServicios] = useState(false);
-  const [isInfoPanelOpen, setIsInfoPanelOpen] = useState(false);
-  const [productGuideContext, setProductGuideContext] = useState<ProductGuideExploreContext | null>(null);
-  const [selectedGroupIdFromNav, setSelectedGroupIdFromNav] = useState<string | null>(resolvedGroupId);
-  const previousTabRef = useRef<string>(requestedTab === "Productos" ? "direct" : requestedTab);
+  const [serviciosError, setServiciosError] = useState(false);
+  const [serviciosRetry, setServiciosRetry] = useState(0);
+  const [productGuideContext, setProductGuideContext] =
+    useState<ProductGuideExploreContext | null>(null);
+  const [selectedGroupIdFromNav, setSelectedGroupIdFromNav] = useState<
+    string | null
+  >(resolvedGroupId);
+  const previousTabRef = useRef<string>(
+    requestedTab === "Productos" ? "direct" : requestedTab,
+  );
   const invalidGroupTrackedRef = useRef(false);
   const deepLinkTrackedRef = useRef<string | null>(null);
 
   const { data: session } = useSession();
-  const isNegocio = session?.user.negocioSlug === informacionNegocio?.slugNegocio;
+  const isNegocio =
+    session?.user.negocioSlug === informacionNegocio?.slugNegocio;
 
   const resenas = useMemo(
-    () => publicaciones.filter((pub) => pub.tipo === "TESTIMONIO" && pub.producto),
-    [publicaciones]
+    () =>
+      publicaciones.filter((pub) => pub.tipo === "TESTIMONIO" && pub.producto),
+    [publicaciones],
   );
 
   const selectedGroupNodeFromNav = useMemo(
@@ -310,7 +291,7 @@ export default function PerfilUsuarioHeader({
       selectedGroupIdFromNav
         ? findGroupInTree(selectedGroupIdFromNav, catalogGroupsTree)
         : null,
-    [catalogGroupsTree, selectedGroupIdFromNav]
+    [catalogGroupsTree, selectedGroupIdFromNav],
   );
   const currentProfileUrl = useMemo(() => {
     if (!informacionNegocio?.slugNegocio) {
@@ -320,7 +301,8 @@ export default function PerfilUsuarioHeader({
     return buildProfileUrl(
       informacionNegocio.slugNegocio,
       searchParams.get("tab") ?? undefined,
-      searchParams.get("group") ?? undefined
+      searchParams.get("group") ?? undefined,
+      searchParams.get("section") ?? undefined,
     );
   }, [informacionNegocio?.slugNegocio, pathname, searchParams]);
   const pendingProfileUrlRef = useRef(currentProfileUrl);
@@ -338,13 +320,13 @@ export default function PerfilUsuarioHeader({
       pendingProfileUrlRef.current = nextUrl;
 
       if (mode === "replace") {
-        router.replace(nextUrl);
+        router.replace(nextUrl, { scroll: false });
         return;
       }
 
-      router.push(nextUrl);
+      router.push(nextUrl, { scroll: false });
     },
-    [router]
+    [router],
   );
 
   useEffect(() => {
@@ -352,49 +334,82 @@ export default function PerfilUsuarioHeader({
   }, [requestedTab]);
 
   useEffect(() => {
-    setSelectedGroupIdFromNav((currentGroupId) =>
-      currentGroupId === resolvedGroupId ? currentGroupId : resolvedGroupId
-    );
-  }, [resolvedGroupId]);
+    setSelectedGroupIdFromNav((currentGroupId) => {
+      if (
+        requestedTab !== "Productos" &&
+        !groupSlugFromUrl &&
+        currentGroupId &&
+        findGroupInTree(currentGroupId, catalogGroupsTree)
+      )
+        return currentGroupId;
+      return resolvedGroupId;
+    });
+  }, [catalogGroupsTree, groupSlugFromUrl, requestedTab, resolvedGroupId]);
+
+  useEffect(() => {
+    if (requestedTab === "Productos") setRetainedSectionId(initialSectionId);
+  }, [requestedTab, initialSectionId]);
+
+  // Both controls operate on inventory already present in the client. Native
+  // history is integrated with Next 15 useSearchParams and avoids an unnecessary
+  // server render racing with the next tab click. Deep links still work on load.
+  const replaceSelectionUrl = useCallback((nextUrl: string) => {
+    pendingProfileUrlRef.current = nextUrl;
+    window.history.replaceState(null, "", nextUrl);
+  }, []);
+
+  const handleCatalogSectionChange = useCallback(
+    (sectionId: string | null) => {
+      setRetainedSectionId(sectionId);
+      if (!informacionNegocio?.slugNegocio) return;
+      replaceSelectionUrl(
+        buildProfileUrl(
+          informacionNegocio.slugNegocio,
+          "productos",
+          selectedGroupNodeFromNav?.slug,
+          resolveSectionIdToSlug(sectionId) ?? undefined,
+        ),
+      );
+    },
+    [
+      informacionNegocio?.slugNegocio,
+      replaceSelectionUrl,
+      selectedGroupNodeFromNav?.slug,
+    ],
+  );
 
   const handleCatalogGroupChange = useCallback(
     (newGroupId: string | null) => {
-      setSelectedGroupIdFromNav((currentGroupId) =>
-        currentGroupId === newGroupId ? currentGroupId : newGroupId
-      );
-
+      // A mount/report of the current group is not a navigation intent.
+      if (selectedGroupIdFromNav === newGroupId) return;
+      setSelectedGroupIdFromNav(newGroupId);
+      setRetainedSectionId(null);
       if (
         activeTab !== "Productos" ||
         navigationMode !== "catalogGroups" ||
         !informacionNegocio?.slugNegocio
-      ) {
+      )
         return;
-      }
-
       const nextGroupSlug = newGroupId
         ? findGroupInTree(newGroupId, catalogGroupsTree)?.slug
         : undefined;
-
-      if (newGroupId && !nextGroupSlug) {
-        return;
-      }
-
-      navigateToProfileUrl(
+      if (newGroupId && !nextGroupSlug) return;
+      replaceSelectionUrl(
         buildProfileUrl(
           informacionNegocio.slugNegocio,
           "productos",
-          nextGroupSlug
+          nextGroupSlug,
         ),
-        "replace"
       );
     },
     [
       activeTab,
       catalogGroupsTree,
       informacionNegocio?.slugNegocio,
-      navigateToProfileUrl,
       navigationMode,
-    ]
+      replaceSelectionUrl,
+      selectedGroupIdFromNav,
+    ],
   );
 
   const handleExploreGuideProducts = useCallback(
@@ -412,7 +427,7 @@ export default function PerfilUsuarioHeader({
         setSelectedGroupIdFromNav(null);
         navigateToProfileUrl(
           buildProfileUrl(informacionNegocio.slugNegocio, "productos"),
-          "push"
+          "push",
         );
         return;
       }
@@ -428,16 +443,17 @@ export default function PerfilUsuarioHeader({
       const targetGroupSlug =
         selection.exploreContext.groupSlug ||
         (selection.exploreContext.groupId
-          ? findGroupInTree(selection.exploreContext.groupId, catalogGroupsTree)?.slug
+          ? findGroupInTree(selection.exploreContext.groupId, catalogGroupsTree)
+              ?.slug
           : undefined);
 
       navigateToProfileUrl(
         buildProfileUrl(
           informacionNegocio.slugNegocio,
           "productos",
-          targetGroupSlug
+          targetGroupSlug,
         ),
-        "push"
+        "push",
       );
     },
     [
@@ -445,7 +461,7 @@ export default function PerfilUsuarioHeader({
       informacionNegocio?.slugNegocio,
       navigateToProfileUrl,
       navigationMode,
-    ]
+    ],
   );
 
   const handleChangeTab = useCallback(
@@ -463,8 +479,15 @@ export default function PerfilUsuarioHeader({
             : undefined;
 
         navigateToProfileUrl(
-          buildProfileUrl(informacionNegocio.slugNegocio, tab, groupSlug),
-          "push"
+          buildProfileUrl(
+            informacionNegocio.slugNegocio,
+            tab,
+            groupSlug,
+            tab === "Productos"
+              ? (resolveSectionIdToSlug(retainedSectionId) ?? undefined)
+              : undefined,
+          ),
+          "push",
         );
         trackAnalyticsEvent({
           event: "catalog_group_tab_selected",
@@ -485,13 +508,14 @@ export default function PerfilUsuarioHeader({
       navigateToProfileUrl,
       navigationMode,
       selectedGroupNodeFromNav?.slug,
-    ]
+      retainedSectionId,
+    ],
   );
 
   useEffect(() => {
     if (
       navigationMode === "catalogGroups" &&
-      initialGroupSlug &&
+      groupSlugFromUrl &&
       !requestedGroupIdFromUrl &&
       resolvedGroupNode &&
       informacionNegocio?.slugNegocio &&
@@ -505,7 +529,7 @@ export default function PerfilUsuarioHeader({
         negocioSlug: informacionNegocio.slugNegocio,
         navigationMode: analyticsNavigationMode,
         source: "url",
-        requestedGroupSlug: initialGroupSlug,
+        requestedGroupSlug: groupSlugFromUrl,
         fallbackGroupId: resolvedGroupNode.id,
         fallbackGroupSlug: resolvedGroupNode.slug,
         fallbackGroupName: resolvedGroupNode.nombre ?? "",
@@ -514,14 +538,15 @@ export default function PerfilUsuarioHeader({
       reportOperationalWarning({
         area: "public-profile",
         event: "catalog_group_invalid_url_fallback",
-        message: "Se detectó un deep link inválido y se aplicó fallback a un grupo válido.",
+        message:
+          "Se detectó un deep link inválido y se aplicó fallback a un grupo válido.",
         context: {
           negocioSlug: informacionNegocio.slugNegocio,
-          requestedGroupSlug: initialGroupSlug,
+          requestedGroupSlug: groupSlugFromUrl,
           fallbackGroupId: resolvedGroupNode.id,
           fallbackGroupSlug: resolvedGroupNode.slug,
         },
-        dedupeKey: `invalid-group-fallback:${informacionNegocio.slugNegocio}:${initialGroupSlug}`,
+        dedupeKey: `invalid-group-fallback:${informacionNegocio.slugNegocio}:${groupSlugFromUrl}`,
       });
 
       if (requestedTab === "Productos") {
@@ -529,16 +554,16 @@ export default function PerfilUsuarioHeader({
           buildProfileUrl(
             informacionNegocio.slugNegocio,
             "productos",
-            resolvedGroupNode.slug
+            resolvedGroupNode.slug,
           ),
-          "replace"
+          "replace",
         );
       }
     }
   }, [
     analyticsNavigationMode,
     informacionNegocio?.slugNegocio,
-    initialGroupSlug,
+    groupSlugFromUrl,
     navigationMode,
     navigateToProfileUrl,
     requestedGroupIdFromUrl,
@@ -551,12 +576,12 @@ export default function PerfilUsuarioHeader({
       activeTab !== "Productos" ||
       !informacionNegocio?.slugNegocio ||
       !resolvedGroupNode ||
-      !initialGroupSlug
+      !groupSlugFromUrl
     ) {
       return;
     }
 
-    const deepLinkKey = `${resolvedGroupNode.id}:${initialGroupSlug}`;
+    const deepLinkKey = `${resolvedGroupNode.id}:${groupSlugFromUrl}`;
     if (deepLinkTrackedRef.current === deepLinkKey) {
       return;
     }
@@ -573,14 +598,14 @@ export default function PerfilUsuarioHeader({
       groupName: resolvedGroupNode.nombre ?? "",
       urlParams: {
         tab: initialTab ?? "",
-        group: initialGroupSlug,
+        group: groupSlugFromUrl,
       },
     });
   }, [
     activeTab,
     analyticsNavigationMode,
     informacionNegocio?.slugNegocio,
-    initialGroupSlug,
+    groupSlugFromUrl,
     initialTab,
     resolvedGroupNode,
   ]);
@@ -600,7 +625,7 @@ export default function PerfilUsuarioHeader({
       fromTab: previousTabRef.current,
       groupId: selectedGroupNodeFromNav?.id,
       groupSlug: selectedGroupNodeFromNav?.slug,
-      isDeepLink: Boolean(initialGroupSlug),
+      isDeepLink: Boolean(groupSlugFromUrl),
     });
 
     previousTabRef.current = activeTab;
@@ -608,20 +633,27 @@ export default function PerfilUsuarioHeader({
     activeTab,
     analyticsNavigationMode,
     informacionNegocio?.slugNegocio,
-    initialGroupSlug,
+    groupSlugFromUrl,
     selectedGroupNodeFromNav?.id,
     selectedGroupNodeFromNav?.slug,
   ]);
 
   useEffect(() => {
     const fetchServicios = async () => {
-      if (activeTab !== "Negocio" || !informacionNegocio?.slugNegocio || servicios.length > 0) {
+      if (
+        activeTab !== "Negocio" ||
+        !informacionNegocio?.slugNegocio ||
+        servicios.length > 0
+      ) {
         return;
       }
 
       try {
         setLoadingServicios(true);
-        const res = await fetch(`/api/getServiciosBySlug?slug=${informacionNegocio.slugNegocio}`);
+        setServiciosError(false);
+        const res = await fetch(
+          `/api/getServiciosBySlug?slug=${informacionNegocio.slugNegocio}`,
+        );
         if (!res.ok) throw new Error("Error al obtener servicios");
         const data = await res.json();
         setServicios(data.servicios || []);
@@ -629,7 +661,8 @@ export default function PerfilUsuarioHeader({
         reportOperationalError({
           area: "public-profile",
           event: "profile_services_fetch_failed",
-          message: "No fue posible cargar los servicios del negocio en el perfil público.",
+          message:
+            "No fue posible cargar los servicios del negocio en el perfil público.",
           error: err,
           context: {
             negocioSlug: informacionNegocio.slugNegocio,
@@ -637,6 +670,7 @@ export default function PerfilUsuarioHeader({
           },
           dedupeKey: `profile-services-fetch:${informacionNegocio.slugNegocio}`,
         });
+        setServiciosError(true);
         setServicios([]);
       } finally {
         setLoadingServicios(false);
@@ -644,508 +678,205 @@ export default function PerfilUsuarioHeader({
     };
 
     void fetchServicios();
-  }, [activeTab, informacionNegocio?.slugNegocio, servicios.length]);
+  }, [
+    activeTab,
+    informacionNegocio?.slugNegocio,
+    servicios.length,
+    serviciosRetry,
+  ]);
 
-  const redes = [
-    {
-      icon: <FaInstagram aria-label="Instagram" />,
-      url: buildExternalHref(informacionNegocio?.instagram),
-      color: "text-pink-600 hover:text-pink-700",
-      label: "Instagram",
-    },
-    {
-      icon: <FaFacebook aria-label="Facebook" />,
-      url: buildExternalHref(informacionNegocio?.facebook),
-      color: "text-blue-600 hover:text-blue-700",
-      label: "Facebook",
-    },
-    {
-      icon: <FaTiktok aria-label="TikTok" />,
-      url: buildExternalHref(informacionNegocio?.tiktok),
-      color: "text-gray-900 hover:text-gray-800",
-      label: "TikTok",
-    },
-    {
-      icon: <FaYoutube aria-label="YouTube" />,
-      url: buildExternalHref(informacionNegocio?.youtube),
-      color: "text-red-600 hover:text-red-700",
-      label: "YouTube",
-    },
-    {
-      icon: <FaWhatsapp aria-label="WhatsApp" />,
-      url: buildExternalHref(informacionNegocio?.telefonoContacto, "whatsapp"),
-      color: "text-green-600 hover:text-green-700",
-      label: "WhatsApp",
-    },
-    {
-      icon: <SiGooglemaps aria-label="Google Maps" />,
-      url: buildExternalHref(informacionNegocio?.urlGoogleMaps),
-      color: "text-rose-600 hover:text-rose-700",
-      label: "Google Maps",
-    },
-  ];
-
-  const visibleRedes = redes.filter(({ url }) => url?.trim() !== "");
-  const safeCoverImage = resolveSafeImageSource(
-    informacionNegocio?.imagenPortada,
-    PLACEHOLDER_BUSINESS_IMAGE
-  );
-  const safeProfileImage = resolveSafeImageSource(
-    informacionNegocio?.imagenPerfil,
-    PLACEHOLDER_BUSINESS_IMAGE
-  );
-  const optimizedCoverUrl = getCloudinaryImageUrl(
-    safeCoverImage,
-    "business-cover"
-  );
-  const optimizedAvatarUrl = getCloudinaryImageUrl(
-    safeProfileImage,
-    "avatar"
-  );
   const tabAccentStyles: Record<ProfileTab, string> = {
     Inicio: "text-slate-600",
     Publicaciones: "text-sky-600",
-    Productos: "text-amber-600",
+    Productos: "text-rose-700",
     Negocio: "text-emerald-600",
     Reseñas: "text-violet-600",
   };
-  const tabActiveSurfaceStyles: Record<ProfileTab, string> = {
-    Inicio: "bg-slate-100 text-slate-900 shadow-sm ring-1 ring-slate-200",
-    Publicaciones: "bg-sky-50 text-slate-900 shadow-sm ring-1 ring-sky-100",
-    Productos: "bg-amber-50 text-slate-900 shadow-sm ring-1 ring-amber-100",
-    Negocio: "bg-emerald-50 text-slate-900 shadow-sm ring-1 ring-emerald-100",
-    Reseñas: "bg-violet-50 text-slate-900 shadow-sm ring-1 ring-violet-100",
-  };
-  const tabContextCopy: Record<ProfileTab, { description: string; dotClassName: string }> = {
-    Inicio: {
-      description: "Empieza por una ruta rápida y entra al contenido principal sin perder contexto.",
-      dotClassName: "bg-slate-400",
-    },
-    Publicaciones: {
-      description: "Novedades, promociones y señales de actividad reciente del negocio.",
-      dotClassName: "bg-sky-500",
-    },
-    Productos: {
-      description: "Catálogo activo del negocio, listo para explorar, elegir y comprar.",
-      dotClassName: "bg-amber-500",
-    },
-    Negocio: {
-      description: "Servicios y oferta complementaria para entender mejor todo lo que ofrece.",
-      dotClassName: "bg-emerald-500",
-    },
-    Reseñas: {
-      description: "Opiniones y experiencias que ayudan a decidir con más confianza.",
-      dotClassName: "bg-violet-500",
-    },
-  };
-
   const tabs = [
     { name: "Inicio", isActive: true },
-    { name: "Publicaciones", isActive: (resumenPerfil?.publicaciones ?? 0) > 0 },
-    { name: "Productos", isActive: (resumenPerfil?.productos ?? 0) > 0 || catalogGroupsTree.length > 0 },
+    {
+      name: "Productos",
+      isActive:
+        (resumenPerfil?.productos ?? 0) > 0 || catalogGroupsTree.length > 0,
+    },
     { name: "Negocio", isActive: (resumenPerfil?.servicios ?? 0) > 0 },
+    {
+      name: "Publicaciones",
+      isActive: (resumenPerfil?.publicaciones ?? 0) > 0,
+    },
     { name: "Reseñas", isActive: (resumenPerfil?.reseñas ?? 0) > 0 },
-  ].filter((tab) => tab.isActive) as Array<{ name: ProfileTab; isActive: boolean }>;
+  ].filter((tab) => tab.isActive) as Array<{
+    name: ProfileTab;
+    isActive: boolean;
+  }>;
 
   useEffect(() => {
     if (!tabs.some((tab) => tab.name === activeTab)) {
       setActiveTab(tabs[0]?.name ?? "Inicio");
     }
   }, [activeTab, tabs]);
-  const rawBusinessDescription = informacionNegocio?.descripcionNegocio?.trim() ?? "";
-  const compactDescriptionPreview =
-    rawBusinessDescription.length > 118
-      ? `${rawBusinessDescription.slice(0, 118).trim()}…`
-      : rawBusinessDescription;
-  const websiteHref = buildExternalHref(informacionNegocio?.sitioWeb);
-  const negocioSlug = informacionNegocio?.slugNegocio ?? "";
-  const mapsHref = buildExternalHref(informacionNegocio?.urlGoogleMaps);
-  const compactWebsiteLabel = getCompactWebsiteLabel(informacionNegocio?.sitioWeb);
-  const compactLocationLabel = [informacionNegocio?.ciudadNegocio, informacionNegocio?.departamentoNegocio]
-    .filter(Boolean)
-    .join(", ");
-  const fullLocationLabel = [
-    compactLocationLabel,
-    informacionNegocio?.direccionNegocio?.trim() || "",
-  ]
-    .filter(Boolean)
-    .join(" - ");
-  const shouldShowWebsiteLink = useMemo(() => {
-    if (!websiteHref || !compactWebsiteLabel) {
-      return false;
-    }
-
-    try {
-      const parsedUrl = new URL(websiteHref);
-      const normalizedHost = parsedUrl.hostname.replace(/^www\./i, "");
-      const isInternalProfileLink =
-        normalizedHost.includes("myckeo.com") && parsedUrl.pathname.startsWith("/perfil/");
-
-      return !isInternalProfileLink;
-    } catch {
-      return !/\/perfil\//i.test(websiteHref);
-    }
-  }, [compactWebsiteLabel, websiteHref]);
-  const primaryButtonBase =
-    "inline-flex min-h-10 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold shadow-sm transition focus:outline-none focus:ring-2 focus:ring-offset-2";
-  const secondaryButtonBase =
-    "inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-300 focus:ring-offset-2";
-  const showOwnerEditAction = Boolean(isNegocio);
-  const showReservationAction = !isNegocio && Boolean(informacionNegocio?.configReservation);
-  const showFollowAction = !isNegocio;
-  const showSurveyAction = !isNegocio && Boolean(informacionNegocio?.configEncuestas);
-  const showSecondaryActionRow = showFollowAction || showSurveyAction;
-  const secondaryActionGridClass =
-    showFollowAction && showSurveyAction ? "grid grid-cols-2 gap-2" : "grid grid-cols-1 gap-2";
-  const followButtonClass =
-    "mt-0 !min-w-0 !w-full !rounded-xl !px-4 !py-2.5 text-sm font-semibold focus:ring-slate-300";
-  const hasExpandedProfileInfo = Boolean(
-    rawBusinessDescription ||
-      fullLocationLabel ||
-      shouldShowWebsiteLink ||
-      mapsHref ||
-      visibleRedes.length > 0
-  );
-  const infoPanelGridColumns = Math.min(Math.max(visibleRedes.length, 1), 6);
-  const hasLocationChip = Boolean(compactLocationLabel);
-  const hasInfoTrigger = hasExpandedProfileInfo;
-  const hasDualHeaderChips = hasLocationChip && hasInfoTrigger;
-  const activeTabContext = tabContextCopy[activeTab];
+  const profileRef = useRef<HTMLDivElement>(null);
+  // Observe the existing global header, including its desktop categories. Do not
+  // alter shared navigation; the menu rail belongs below its actual fixed edge.
+  useEffect(() => {
+    const host =
+      document.querySelector("[data-mobile-profile]") ||
+      document.querySelector("header")?.parentElement;
+    if (!host) return;
+    let observedHeader: Element | null = null;
+    const alignMenu = () => {
+      const header = host.querySelector("header");
+      if (header !== observedHeader) {
+        observer.disconnect();
+        observedHeader = header;
+        if (header) observer.observe(header);
+      }
+      if (header)
+        profileRef.current?.style.setProperty(
+          "--business-profile-sticky-offset",
+          `${Math.ceil(header.getBoundingClientRect().height)}px`,
+        );
+    };
+    const observer = new ResizeObserver(alignMenu);
+    const mutations = new MutationObserver(alignMenu);
+    mutations.observe(host, { childList: true });
+    alignMenu();
+    return () => {
+      observer.disconnect();
+      mutations.disconnect();
+    };
+  }, []);
 
   return (
-    <div className="w-full overflow-auto rounded-b-3xl bg-white shadow-lg">
-      <div className="relative h-40 w-full bg-gray-200 sm:h-56 md:h-80 lg:h-96">
-        <Image
-          src={optimizedCoverUrl}
-          alt={`Portada de ${informacionNegocio?.nombreNegocio || "Negocio"}`}
-          className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
-          width={1200}
-          height={400}
-          loading="lazy"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+    <div ref={profileRef} className={premium.profile} data-business-profile>
+      {informacionNegocio && (
+        <BusinessProfileIdentity
+          key={informacionNegocio.slugNegocio}
+          business={informacionNegocio}
+          isOwner={Boolean(isNegocio)}
+          isRestaurant={Boolean(catalogPreloadData?.isRestaurantMenuMode)}
+          productCount={resumenPerfil?.productos ?? productos.length}
+          serviceCount={resumenPerfil?.servicios ?? 0}
+          activeTab={activeTab}
+          onSelectTab={handleChangeTab}
+          followControl={
+            <FollowButton
+              followedId={informacionNegocio.negocioId}
+              type="USER_TO_BUSINESS"
+              className={premium.follow}
+            />
+          }
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/20" />
-
-        <div className="absolute bottom-[-16px] left-4 z-10 sm:left-6">
-          <Image
-            src={optimizedAvatarUrl}
-            alt={`Perfil de ${informacionNegocio?.nombreNegocio || "Negocio"}`}
-            className="h-20 w-20 rounded-full border-[3px] border-white object-cover shadow-lg transition-transform duration-300 hover:scale-105 sm:h-28 sm:w-28 lg:h-36 lg:w-36"
-            width={160}
-            height={160}
-            loading="lazy"
-          />
-        </div>
-      </div>
-
-      <div className="px-4 pb-2 pt-6 sm:px-6 sm:pt-10 md:px-8 lg:px-12">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between lg:gap-8">
-          <div className="flex max-w-2xl flex-col space-y-3">
-            <div className="flex flex-wrap items-center gap-2.5">
-              <h1 className="text-[2rem] font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
-                {informacionNegocio?.nombreNegocio}
-              </h1>
-            </div>
-            <p className="text-sm text-slate-500 sm:text-base">@{informacionNegocio?.slugNegocio}</p>
-
-            <div className="space-y-2">
-              {compactDescriptionPreview && (
-                <p className="line-clamp-2 text-sm leading-6 text-slate-700 sm:text-base">
-                  {compactDescriptionPreview}
-                </p>
-              )}
-
-              <div
-                className={clsx(
-                  "grid w-full gap-2 text-sm text-slate-600 sm:max-w-[440px] sm:text-base",
-                  hasDualHeaderChips ? "grid-cols-2" : "grid-cols-1"
-                )}
-              >
-                {compactLocationLabel && (
-                  <span
-                    className={clsx(
-                      "inline-flex min-h-[40px] w-full max-w-full items-center justify-center gap-2 rounded-full border border-slate-200 bg-slate-50/90 px-3 py-1.5 text-xs font-medium text-slate-600 shadow-[inset_0_1px_0_rgba(255,255,255,0.75)] sm:text-sm",
-                      !hasDualHeaderChips && "sm:max-w-[260px]"
-                    )}
-                  >
-                    <FaMapMarkerAlt className="shrink-0 text-slate-400" />
-                    <span className="truncate text-center">{compactLocationLabel}</span>
-                  </span>
-                )}
-
-                {hasExpandedProfileInfo && (
-                  <button
-                    type="button"
-                    onClick={() => setIsInfoPanelOpen((current) => !current)}
-                    className={clsx(
-                      "group inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-full border px-3 py-1.5 text-xs font-semibold transition focus:outline-none focus:ring-2 focus:ring-offset-1 sm:text-sm",
-                      isInfoPanelOpen
-                        ? "border-[#5f1f2d] bg-[linear-gradient(135deg,#7b2738_0%,#551b27_100%)] text-white shadow-[0_12px_24px_rgba(93,38,51,0.28)] ring-1 ring-[#f2c8c5]/30 focus:ring-[#c48793]"
-                        : "border-[#6f2533] bg-[linear-gradient(135deg,#8b3142_0%,#6c2230_100%)] text-white shadow-[0_10px_22px_rgba(122,53,68,0.18)] hover:border-[#62202d] hover:bg-[linear-gradient(135deg,#7f2c3c_0%,#5e1d2a_100%)] focus:ring-[#d7a3a0]"
-                    )}
-                    aria-expanded={isInfoPanelOpen}
-                    aria-controls="profile-info-contact-panel"
-                  >
-                    <span
-                      className={clsx(
-                        "flex h-5 w-5 items-center justify-center rounded-full transition-colors",
-                        isInfoPanelOpen
-                          ? "bg-white/16 text-rose-50"
-                          : "bg-white/14 text-rose-50 group-hover:bg-white/18"
-                      )}
-                    >
-                      <FaInfoCircle className="text-[11px]" />
-                    </span>
-                    <span>Info y contacto</span>
-                    <FaChevronDown
-                      className={clsx(
-                        "text-[11px] transition-transform duration-200",
-                        isInfoPanelOpen ? "rotate-180 text-white" : "text-[#8a3d49]"
-                      )}
-                    />
-                  </button>
-                )}
-              </div>
-            </div>
-          </div>
-
-          <div className="flex w-full flex-col items-stretch gap-2.5 sm:w-auto sm:min-w-[280px] lg:min-w-[420px] xl:min-w-[480px]">
-            <div className="w-full space-y-2">
-              {showOwnerEditAction ? (
-                <Link href="/dashboard/editar-perfil" className="flex w-full">
-                  <Button
-                    className={clsx(
-                      primaryButtonBase,
-                      "w-full bg-slate-900 text-white hover:bg-slate-800 focus:ring-slate-400"
-                    )}
-                    aria-label="Editar perfil"
-                  >
-                    <FaPencilAlt className="text-sm" />
-                    Editar perfil
-                  </Button>
-                </Link>
-              ) : (
-                <>
-                  {showReservationAction && (
-                    <Link href={`/reservas/${negocioSlug}`} className="flex w-full">
-                      <Button
-                        className={clsx(
-                          primaryButtonBase,
-                          "w-full bg-emerald-600 text-white hover:bg-emerald-700 focus:ring-emerald-400"
-                        )}
-                        aria-label="Solicitar reserva"
-                      >
-                        <FaCalendarCheck className="text-sm" />
-                        Solicitar reserva
-                      </Button>
-                    </Link>
-                  )}
-
-                  {showSecondaryActionRow && (
-                    <div className={secondaryActionGridClass}>
-                      {showFollowAction && (
-                        <FollowButton
-                          followedId={informacionNegocio?.negocioId || ""}
-                          type="USER_TO_BUSINESS"
-                          className={followButtonClass}
-                        />
-                      )}
-
-                      {showSurveyAction && (
-                        <Link href={`/encuestas/${negocioSlug}`} className="flex">
-                          <Button className={clsx(secondaryButtonBase, "w-full")} aria-label="Deja tu opinión">
-                            <FaRegCommentDots className="text-sm" />
-                            Evalúanos
-                          </Button>
-                        </Link>
-                      )}
-                    </div>
-                  )}
-                </>
-              )}
-            </div>
-
-            {!showOwnerEditAction && showReservationAction && showSurveyAction && (
-              <div className="flex items-center justify-start">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-100 bg-emerald-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-emerald-700">
-                  <FaCalendarCheck className="text-[10px]" />
-                  Reserva y opiniones activas
-                </span>
-              </div>
-            )}
-          </div>
-        </div>
-
-        {hasExpandedProfileInfo && isInfoPanelOpen && (
-          <div
-            id="profile-info-contact-panel"
-            className="mt-3 rounded-[22px] border border-[#ead2cf] bg-[linear-gradient(180deg,rgba(255,248,247,0.96),rgba(248,250,252,0.98))] p-4 shadow-[0_14px_30px_rgba(15,23,42,0.05)] sm:p-5"
-          >
-            <div className="grid gap-4 lg:grid-cols-[minmax(0,1.2fr)_minmax(320px,0.8fr)]">
-              <div className="space-y-4">
-                {rawBusinessDescription && (
-                  <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                      Sobre el negocio
-                    </p>
-                    <p className="mt-2 text-sm leading-6 text-slate-700 sm:text-base">
-                      {rawBusinessDescription}
-                    </p>
-                  </div>
-                )}
-
-                {fullLocationLabel && (
-                  <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                      Ubicación
-                    </p>
-                    <div className="mt-2 flex items-start gap-2.5 text-sm text-slate-700 sm:text-base">
-                      <FaMapMarkerAlt className="mt-0.5 shrink-0 text-slate-400" />
-                      <span>{fullLocationLabel}</span>
-                    </div>
-                  </div>
-                )}
-              </div>
-
-              <div className="space-y-4">
-                {(shouldShowWebsiteLink || mapsHref) && (
-                  <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                      Enlaces útiles
-                    </p>
-                    <div className="mt-2 flex flex-wrap gap-2">
-                      {shouldShowWebsiteLink && (
-                        <Link
-                          href={websiteHref}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-100"
-                        >
-                          <FaLink className="text-slate-400" />
-                          <span>{compactWebsiteLabel}</span>
-                        </Link>
-                      )}
-
-                      {mapsHref && (
-                        <Link
-                          href={mapsHref}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-100"
-                        >
-                          <SiGooglemaps className="text-rose-500" />
-                          <span>Cómo llegar</span>
-                        </Link>
-                      )}
-                    </div>
-                  </div>
-                )}
-
-                {visibleRedes.length > 0 && (
-                  <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                      Contacto y redes
-                    </p>
-                    <div
-                      className="mt-2 grid gap-2.5"
-                      style={{ gridTemplateColumns: `repeat(${infoPanelGridColumns}, minmax(0, 1fr))` }}
-                    >
-                      {visibleRedes.map(({ icon, url, color, label }, index) => (
-                        <Link
-                          key={index}
-                          href={url || ""}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={clsx(
-                            "group mx-auto inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-base shadow-sm transition hover:border-slate-300 hover:bg-slate-100 sm:h-11 sm:w-11 sm:text-[18px]",
-                            color
-                          )}
-                          aria-label={label}
-                        >
-                          {icon}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        )}
-
-        <div className="mt-3 flex justify-start gap-1 overflow-x-auto whitespace-nowrap rounded-2xl border border-slate-200 bg-slate-50/90 p-1 lg:grid lg:grid-cols-[repeat(auto-fit,minmax(160px,1fr))] lg:gap-2 lg:overflow-visible lg:p-2">
+      )}
+      <div className={premium.body}>
+        <nav className={premium.tabs} aria-label="Contenido del negocio">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.name;
+            const label =
+              tab.name === "Productos" &&
+              catalogPreloadData?.isRestaurantMenuMode
+                ? "Menú"
+                : tab.name === "Negocio"
+                  ? "Servicios"
+                  : tab.name;
             const icon =
               tab.name === "Inicio" ? (
-                <FaHome className={clsx("text-base lg:text-lg", isActive ? tabAccentStyles[tab.name] : "text-slate-400")} />
+                <FaHome
+                  className={clsx(
+                    "text-base lg:text-lg",
+                    isActive ? tabAccentStyles[tab.name] : "text-slate-400",
+                  )}
+                />
               ) : tab.name === "Publicaciones" ? (
-                <FaRegNewspaper className={clsx("text-base lg:text-lg", isActive ? tabAccentStyles[tab.name] : "text-slate-400")} />
+                <FaRegNewspaper
+                  className={clsx(
+                    "text-base lg:text-lg",
+                    isActive ? tabAccentStyles[tab.name] : "text-slate-400",
+                  )}
+                />
               ) : tab.name === "Productos" ? (
-                <FaStore className={clsx("text-base lg:text-lg", isActive ? tabAccentStyles[tab.name] : "text-slate-400")} />
+                <FaStore
+                  className={clsx(
+                    "text-base lg:text-lg",
+                    isActive ? tabAccentStyles[tab.name] : "text-slate-400",
+                  )}
+                />
               ) : tab.name === "Negocio" ? (
-                <FaBriefcase className={clsx("text-base lg:text-lg", isActive ? tabAccentStyles[tab.name] : "text-slate-400")} />
+                <FaBriefcase
+                  className={clsx(
+                    "text-base lg:text-lg",
+                    isActive ? tabAccentStyles[tab.name] : "text-slate-400",
+                  )}
+                />
               ) : (
-                <FaStar className={clsx("text-base lg:text-lg", isActive ? tabAccentStyles[tab.name] : "text-slate-400")} />
+                <FaStar
+                  className={clsx(
+                    "text-base lg:text-lg",
+                    isActive ? tabAccentStyles[tab.name] : "text-slate-400",
+                  )}
+                />
               );
 
             return (
               <button
                 key={tab.name}
                 onClick={() => handleChangeTab(tab.name)}
-                className={clsx(
-                  "group flex min-w-max shrink-0 items-center gap-2 rounded-[14px] px-3.5 py-2 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-300 focus-visible:ring-offset-2 sm:px-4 lg:min-h-[54px] lg:min-w-0 lg:w-full lg:justify-center lg:gap-2.5 lg:px-5 lg:text-[15px]",
-                  isActive
-                    ? tabActiveSurfaceStyles[tab.name]
-                    : "text-slate-500 hover:bg-white/80 hover:text-slate-900"
-                )}
+                className={premium.tab}
+                data-active={isActive}
                 aria-current={isActive ? "page" : undefined}
-                aria-expanded={isActive}
+                aria-pressed={isActive}
               >
                 {icon}
-                <span>{tab.name}</span>
+                <span>{label}</span>
               </button>
             );
           })}
-        </div>
+        </nav>
 
-        <div className="mt-2 flex items-center gap-2 px-1 text-[12px] font-medium text-slate-500 sm:mt-3 sm:text-sm">
-          <span className={clsx("h-2 w-2 rounded-full", activeTabContext.dotClassName)} />
-          <span>{activeTabContext.description}</span>
-        </div>
+        <div className={premium.content} id="business-profile-content">
+          {activeTab === "Inicio" &&
+            (informacionNegocio &&
+            resumenPerfil &&
+            Object.values(resumenPerfil).some((count) => count > 0) ? (
+              <LandingPage
+                informacionNegocio={informacionNegocio!}
+                productos={productos}
+                publicaciones={publicaciones || []}
+                resenas={resenas}
+                servicios={servicios}
+                resumenPerfil={resumenPerfil!}
+                onSelectTab={handleChangeTab}
+                onExploreProducts={handleExploreGuideProducts}
+                onSelectGroupFromNav={(groupId: string) => {
+                  setSelectedGroupIdFromNav(groupId);
+                  setActiveTab("Productos");
 
-        <div className="mt-2.5 space-y-2.5 transition-opacity duration-300 ease-in-out sm:mt-5">
-          {activeTab === "Inicio" && (
-            <LandingPage
-              informacionNegocio={informacionNegocio!}
-              productos={productos}
-              publicaciones={publicaciones || []}
-              resenas={resenas}
-              servicios={servicios}
-              resumenPerfil={resumenPerfil!}
-              onSelectTab={handleChangeTab}
-              onExploreProducts={handleExploreGuideProducts}
-              onSelectGroupFromNav={(groupId: string) => {
-                setSelectedGroupIdFromNav(groupId);
-                setActiveTab("Productos");
-
-                if (informacionNegocio?.slugNegocio) {
-                  const group = findGroupInTree(groupId, catalogGroupsTree);
-                  if (group) {
-                    navigateToProfileUrl(
-                      buildProfileUrl(
-                        informacionNegocio.slugNegocio,
-                        "productos",
-                        group.slug
-                      ),
-                      "push"
-                    );
+                  if (informacionNegocio?.slugNegocio) {
+                    const group = findGroupInTree(groupId, catalogGroupsTree);
+                    if (group) {
+                      navigateToProfileUrl(
+                        buildProfileUrl(
+                          informacionNegocio.slugNegocio,
+                          "productos",
+                          group.slug,
+                        ),
+                        "push",
+                      );
+                    }
                   }
-                }
-              }}
-              catalogPreloadData={catalogPreloadData}
-            />
-          )}
+                }}
+                catalogPreloadData={catalogPreloadData}
+              />
+            ) : (
+              <div className={premium.emptyOffer}>
+                <FaStore aria-hidden="true" />
+                <h2>Aún no hay oferta publicada</h2>
+                <p>
+                  Los productos, servicios y novedades de este negocio
+                  aparecerán aquí.
+                </p>
+              </div>
+            ))}
 
           {activeTab === "Publicaciones" && (
             <div className="flex flex-col items-center gap-3 text-base text-gray-700 sm:text-lg">
@@ -1185,7 +916,8 @@ export default function PerfilUsuarioHeader({
 
           {activeTab === "Productos" && (
             <div className="flex w-full flex-col gap-4 text-gray-700">
-              {navigationMode === "catalogGroups" && catalogGroupsTree.length > 0 ? (
+              {navigationMode === "catalogGroups" &&
+              catalogGroupsTree.length > 0 ? (
                 catalogPreloadData?.isRestaurantMenuMode ? (
                   <RestaurantCatalogView
                     groupsTree={catalogGroupsTree}
@@ -1194,12 +926,15 @@ export default function PerfilUsuarioHeader({
                     initialGroupId={selectedGroupIdFromNav || undefined}
                     initialGroupProducts={
                       selectedGroupIdFromNav &&
-                      selectedGroupIdFromNav === catalogPreloadData?.initialGroupId
+                      selectedGroupIdFromNav ===
+                        catalogPreloadData?.initialGroupId
                         ? catalogPreloadData?.initialGroupProducts
                         : undefined
                     }
                     guideContext={productGuideContext}
                     onGroupChange={handleCatalogGroupChange}
+                    initialSectionId={retainedSectionId}
+                    onSectionChange={handleCatalogSectionChange}
                   />
                 ) : (
                   <CatalogGroupsPublicView
@@ -1209,12 +944,15 @@ export default function PerfilUsuarioHeader({
                     initialGroupId={selectedGroupIdFromNav || undefined}
                     initialGroupProducts={
                       selectedGroupIdFromNav &&
-                      selectedGroupIdFromNav === catalogPreloadData?.initialGroupId
+                      selectedGroupIdFromNav ===
+                        catalogPreloadData?.initialGroupId
                         ? catalogPreloadData?.initialGroupProducts
                         : undefined
                     }
                     guideContext={productGuideContext}
                     onGroupChange={handleCatalogGroupChange}
+                    initialSectionId={retainedSectionId}
+                    onSectionChange={handleCatalogSectionChange}
                   />
                 )
               ) : productos.length === 0 ? (
@@ -1237,7 +975,9 @@ export default function PerfilUsuarioHeader({
                     initialProducts={productos}
                     slug={informacionNegocio?.slugNegocio || ""}
                     guideContext={productGuideContext}
-                    initialSectionId={initialSectionId}
+                    initialSectionId={retainedSectionId}
+                    onSectionChange={handleCatalogSectionChange}
+                    compactFilters
                     analyticsContext={{
                       negocioSlug: informacionNegocio?.slugNegocio || "",
                       navigationMode: "traditional",
@@ -1259,16 +999,34 @@ export default function PerfilUsuarioHeader({
               {loadingServicios ? (
                 <div className="animate-pulse space-y-4">
                   {Array.from({ length: 3 }).map((_, i) => (
-                    <div key={i} className="flex h-32 items-center rounded-lg bg-gray-200 p-4">
+                    <div
+                      key={i}
+                      className="flex h-32 items-center rounded-lg bg-gray-200 p-4"
+                    >
                       <div className="h-4 w-3/4 flex-1 rounded bg-gray-300" />
                       <div className="ml-4 h-16 w-16 rounded-full bg-gray-300" />
                     </div>
                   ))}
                 </div>
+              ) : serviciosError ? (
+                <div role="alert" className={premium.emptyOffer}>
+                  <h2>No pudimos cargar los servicios</h2>
+                  <p>Comprueba tu conexión y vuelve a intentarlo.</p>
+                  <button
+                    type="button"
+                    className="mt-3 min-h-11 rounded-xl border border-rose-200 px-4 font-semibold text-rose-800"
+                    onClick={() => setServiciosRetry((value) => value + 1)}
+                  >
+                    Volver a intentar
+                  </button>
+                </div>
               ) : servicios.length > 0 ? (
                 <div className="flex flex-col gap-6">
                   {servicios.map((servicio, idx) => (
-                    <ServicioViewer key={servicio.id || idx} servicio={servicio} />
+                    <ServicioViewer
+                      key={servicio.id || idx}
+                      servicio={servicio}
+                    />
                   ))}
                 </div>
               ) : (
@@ -1299,7 +1057,10 @@ export default function PerfilUsuarioHeader({
               {resenas.length > 0 ? (
                 <div className="grid grid-cols-1 gap-6 px-2 sm:grid-cols-2 sm:px-4 md:px-8 lg:grid-cols-3">
                   {resenas.map((resena, idx) => (
-                    <ResenaProductoCard key={resena.id || idx} publicacion={resena} />
+                    <ResenaProductoCard
+                      key={resena.id || idx}
+                      publicacion={resena}
+                    />
                   ))}
                 </div>
               ) : (
@@ -1321,7 +1082,6 @@ export default function PerfilUsuarioHeader({
           )}
         </div>
       </div>
-
     </div>
   );
 }

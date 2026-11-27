@@ -1,0 +1,661 @@
+{
+  "status": 200,
+  "ok": true,
+  "message": "Publicaciones obtenidas exitosamente",
+  "publicaciones": [
+    {
+      "id": "cmd803gku000643ldvt829p32",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Queso especial ",
+      "multimedia": [
+        {
+          "id": "34996563-b505-49cf-82d5-3eff06159ccd",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752793658/red-social/urwzsn3js2nhzlbo2rma.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-17T23:07:51.343Z",
+      "numLikes": 3,
+      "numComentarios": 26,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cme0yr9bs000n43dylardyni7",
+          "contenido": "Todo solucionado",
+          "createdAt": "2025-08-07T05:35:41.430Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0qjyhb001343ocevcd6y40",
+          "contenido": "Funciona bien",
+          "createdAt": "2025-08-07T01:46:03.881Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0qj314000z43occocm7c7g",
+          "contenido": "Que buen queso",
+          "createdAt": "2025-08-07T01:45:23.130Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0m8gpa000f43oczn7y6atq",
+          "contenido": "Me gusta mucho",
+          "createdAt": "2025-08-06T23:45:08.540Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdzc03d5002n43rk7gpimiy7",
+          "contenido": "g",
+          "createdAt": "2025-08-06T02:10:56.291Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmd7zxhz6000243ldumsgvdc6",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Martinique",
+      "multimedia": [
+        {
+          "id": "ec51273b-bd1a-4129-a5bf-bb0de1b4606c",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752793384/red-social/jhz8j357bcdzqxjnnara.png",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-17T23:03:13.216Z",
+      "numLikes": 3,
+      "numComentarios": 5,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmdzcrxwn002p43rkktmzbhsy",
+          "contenido": "Buen servicio",
+          "createdAt": "2025-08-06T02:32:35.580Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdup6b6l000143hy0vjn9w1l",
+          "contenido": "Hola",
+          "createdAt": "2025-08-02T20:20:50.482Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdum8tvx000d43vo9couhloe",
+          "contenido": "Agregar comentario",
+          "createdAt": "2025-08-02T18:58:49.213Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdum8bvc000b43vono2s0vvq",
+          "contenido": "Hola",
+          "createdAt": "2025-08-02T18:58:25.854Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdromxz2000143fclw9dfi0i",
+          "contenido": "Me gusto mucho este producto3f",
+          "createdAt": "2025-07-31T17:42:28.258Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmd7zhhr9000043lder2gtpy6",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "Negocio La Chanchería",
+      "multimedia": [
+        {
+          "id": "95219b7a-4490-4f9b-9e5a-b554a4818886",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752792390/red-social/gvxuodxbgfo2lrzdcnvm.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        },
+        {
+          "id": "67fa755b-b37a-42d8-9d70-46dd2232c088",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752792390/red-social/a4vovesuzz3luqdwimhs.png",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 1
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-17T22:50:46.436Z",
+      "numLikes": 3,
+      "numComentarios": 2,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmdywqtmj001343rkwk3j330z",
+          "contenido": "5 de agosto día del chef de la chanchería",
+          "createdAt": "2025-08-05T19:03:49.531Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdetscql000943rd7nipf9vt",
+          "contenido": "que buen servici",
+          "createdAt": "2025-07-22T17:45:38.580Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmd70d6lv000i43an4d9oprm0",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "CARRUSEL_IMAGENES",
+      "descripcion": "Hola",
+      "multimedia": [
+        {
+          "id": "af64d823-026d-4682-a85d-28009f29fd6b",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752733647/red-social/cdvzyulunrxijyzw2tnw.webp",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 0
+        },
+        {
+          "id": "a0c53e93-9ec1-4cc2-b621-023282c2f32f",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752733647/red-social/zcvrpwiibbtcey6naeid.jpg",
+          "tipo": "IMAGEN",
+          "formato": "image/jpeg",
+          "orden": 1
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-17T06:27:38.803Z",
+      "numLikes": 3,
+      "numComentarios": 3,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cme0ybn8e000f43dy1k5h7069",
+          "contenido": "Me gusta la parrila mixta",
+          "createdAt": "2025-08-07T05:23:32.976Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdyx9n7s001d43rk2eurcvcc",
+          "contenido": "Que buen servicio",
+          "createdAt": "2025-08-05T19:18:27.419Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdchfgr5000d43nsmnepmxj1",
+          "contenido": "Me gusta mucho",
+          "createdAt": "2025-07-21T02:24:09.527Z",
+          "usuario": {
+            "id": "0521fffa-c38a-467e-8fa7-fddff48f1497",
+            "nombre": "Sara",
+            "apellido": "Corrales",
+            "username": "sara1478"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmd50isao000143kz3xyliykn",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Hola y gracias",
+      "multimedia": [
+        {
+          "id": "69483381-e3ee-41aa-9d88-2a9acf2960e4",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752810843/red-social/kdqvsrnrf3eyakftdoae.png ",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-15T20:56:27.840Z",
+      "numLikes": 3,
+      "numComentarios": 6,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmfcx07ov000143bldf72iok0",
+          "contenido": "Que buenos productos",
+          "createdAt": "2025-09-09T18:59:36.385Z",
+          "usuario": {
+            "id": "7ffe2473-52a8-40b0-ab24-2606afd0cb9d",
+            "nombre": "Lorena",
+            "apellido": "Torres",
+            "username": "lorenatorres"
+          }
+        },
+        {
+          "id": "cme8wliwj000543kknzpaic69",
+          "contenido": "Hola",
+          "createdAt": "2025-08-12T18:57:24.121Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdzh1fus003543rkbe8l9rlr",
+          "contenido": "Publicación sin imagen o video",
+          "createdAt": "2025-08-06T04:31:57.222Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdywfem0000z43rkiiz0q1lc",
+          "contenido": "Nueva prueba",
+          "createdAt": "2025-08-05T18:54:56.853Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdyw9sft000x43rks8ggbn33",
+          "contenido": "Probando comentarios",
+          "createdAt": "2025-08-05T18:50:34.842Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmcy9nj7m000543e7ou96o0pf",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Procedimiento para crear un regalo",
+      "multimedia": [
+        {
+          "id": "7b23539a-9bc3-4e57-845b-d4d2a7e134db",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1752205047/magicSurprise_images/ew6hi3z5bcqtrctl2xrv.mp4",
+          "tipo": "VIDEO",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-11T03:37:42.659Z",
+      "numLikes": 3,
+      "numComentarios": 10,
+      "numCompartidos": 1,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cme8wlut1000743kkbntlxluq",
+          "contenido": "Buen video",
+          "createdAt": "2025-08-12T18:57:39.533Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdyxf71h001p43rk3s2h5p8v",
+          "contenido": "Gracias",
+          "createdAt": "2025-08-05T19:22:46.655Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdyxf3qa001n43rk8byfrp7i",
+          "contenido": "Que buen servicio",
+          "createdAt": "2025-08-05T19:22:42.360Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdyxeqpc001l43rkdakt7rux",
+          "contenido": "Me encanta como lo hacen en el video",
+          "createdAt": "2025-08-05T19:22:25.483Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdtsesgx001143me945t389s",
+          "contenido": "Me funciona",
+          "createdAt": "2025-08-02T05:03:38.839Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmcy98gai000143e7wawpohzd",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Proceso de una publicación",
+      "multimedia": [
+        {
+          "id": "4d7bbf5c-1e21-4a3f-965b-9974ebf66749",
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1752204344/magicSurprise_images/gmp0s8zfij00gtdde2ar.mp4",
+          "tipo": "VIDEO",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-11T03:25:59.035Z",
+      "numLikes": 4,
+      "numComentarios": 4,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cmdqxkylf000143oe1gvkgw94",
+          "contenido": "Hola",
+          "createdAt": "2025-07-31T05:05:06.253Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdch99qu000b43nssa0lto5q",
+          "contenido": "123456789",
+          "createdAt": "2025-07-21T02:19:20.510Z",
+          "usuario": {
+            "id": "0521fffa-c38a-467e-8fa7-fddff48f1497",
+            "nombre": "Sara",
+            "apellido": "Corrales",
+            "username": "sara1478"
+          }
+        },
+        {
+          "id": "cmczsa1py000b43p441sayu5j",
+          "contenido": "Grandes artistas",
+          "createdAt": "2025-07-12T05:06:52.260Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmczs4det000543p48bo0cbxc",
+          "contenido": "Hola buenas tardes",
+          "createdAt": "2025-07-12T05:02:27.455Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmcxve992000143o5twq8ewi0",
+      "usuario": {
+        "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+        "nombre": "Cristian",
+        "apellido": "Rodriguez",
+        "username": "cristianrodriguez3270"
+      },
+      "negocio": {
+        "id": "5506619e-3b3a-4e87-adb4-325396a98c26",
+        "nombre": "Pariila Internacional Tunja",
+        "slug": "parrilla-internacional-tunja-tunja-r3jq",
+        "fotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+      },
+      "tipo": "TESTIMONIO",
+      "descripcion": "Presentamos los creadores de la bandeja paisa",
+      "multimedia": [
+        {
+          "id": "0996236a-7bba-4fd8-8c9e-eb24921adc7b",
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1752181033/magicSurprise_images/mbbl680oalqdr7ebf59w.jpg",
+          "tipo": "IMAGEN",
+          "orden": 0
+        }
+      ],
+      "visibilidad": "PUBLICA",
+      "createdAt": "2025-07-10T20:58:35.219Z",
+      "numLikes": 5,
+      "numComentarios": 10,
+      "numCompartidos": 0,
+      "userReaction": null,
+      "comments": [
+        {
+          "id": "cme0y8qrf000743dy505qkqe5",
+          "contenido": "Que gran equipo",
+          "createdAt": "2025-08-07T05:21:17.584Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cme0y8dna000543dydx4a0iok",
+          "contenido": "Funciona correctamente",
+          "createdAt": "2025-08-07T05:21:00.581Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdox2prv000143y9mzpta1db",
+          "contenido": "Me gusta",
+          "createdAt": "2025-07-29T19:15:22.646Z",
+          "usuario": {
+            "id": "b9023a76-9bd8-47ec-b136-f76b32aab9fe",
+            "nombre": "Cristian",
+            "apellido": "Rodriguez",
+            "username": "cristianrodriguez3270"
+          }
+        },
+        {
+          "id": "cmdcghmax000943nsz15jdn1y",
+          "contenido": "Me gusta mucho este restaurante",
+          "createdAt": "2025-07-21T01:57:50.429Z",
+          "usuario": {
+            "id": "0521fffa-c38a-467e-8fa7-fddff48f1497",
+            "nombre": "Sara",
+            "apellido": "Corrales",
+            "username": "sara1478"
+          }
+        },
+        {
+          "id": "cmdcgezp6000743ns2219x5hz",
+          "contenido": "Que bendicion",
+          "createdAt": "2025-07-21T01:55:47.821Z",
+          "usuario": {
+            "id": "0521fffa-c38a-467e-8fa7-fddff48f1497",
+            "nombre": "Sara",
+            "apellido": "Corrales",
+            "username": "sara1478"
+          }
+        }
+      ]
+    }
+  ]
+}

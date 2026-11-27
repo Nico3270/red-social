@@ -1,0 +1,127 @@
+{
+  "status": 200,
+  "ok": true,
+  "message": "Servicios obtenidos correctamente",
+  "servicios": [
+    {
+      "id": "484de355-eaf5-4698-b491-5e982787347e",
+      "titulo": "Entregas express ",
+      "descripcion": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut aliquet purus. Ut vitae ornare odio. ",
+        "Ut sit amet suscipit lorem, a hendrerit odio. Mauris et condimentum nibh. Donec luctus tincidunt velit, quis aliquet odio auctor a. ",
+        "Quisque dignissim, leo a tempor bibendum, enim diam viverra sem, id egestas nibh nibh eu dolor. Nunc ac leo metus."
+      ],
+      "slug": "entregas-express-RlRKORGXN",
+      "precio": 45000,
+      "currency": "COP",
+      "status": "disponible",
+      "tags": [],
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755561281/red-social/x6hv70mfg5an5uqoc1jv.png",
+          "orden": 0,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755561281/red-social/k7uujkhbo3sffhmy9g1e.png",
+          "orden": 1,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755561283/red-social/oacbydol62j2thyychlh.png",
+          "orden": 2,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755561482/red-social/vxdcfyh77uzhf9qbpxfz.png",
+          "orden": 3,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755561482/red-social/gjnc5hn1cuuimcyijefz.png",
+          "orden": 4,
+          "tipo": "IMAGEN"
+        }
+      ],
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioSlug": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoNegocio": "+573182293083",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+    },
+    {
+      "id": "99e0c4aa-ee7e-4632-9f48-8ca6e16d164d",
+      "titulo": "Entrega a domicilio",
+      "descripcion": [
+        "Aliquam erat volutpat. Suspendisse quis nunc vehicula, scelerisque lorem id, sodales nulla. ",
+        "Aenean tincidunt ligula quis nunc laoreet rhoncus eget vitae velit. Nullam rutrum euismod mauris, at tempor dolor imperdiet ut. ",
+        "Aenean et purus sed justo imperdiet facilisis ut quis leo. Nullam euismod neque quis ornare aliquet. ",
+        "Vivamus nec luctus leo. Interdum et malesuada fames ac ante ipsum primis in faucibus. ",
+        "Mauris volutpat ex quis pellentesque vulputate. Fusce leo elit, feugiat ut magna porta, consectetur elementum diam. Sed volutpat sodales rutrum. ",
+        "Maecenas varius, nulla eget commodo imperdiet, elit nibh consequat lacus, aliquet laoreet nisl lectus eu erat. ",
+        "Duis tellus nibh, viverra ac lacus sit amet, fringilla tempus ex. Nullam imperdiet lacus nisl, ac dignissim nisl maximus a. Vestibulum eu magna ligula. ",
+        "Nulla vehicula maximus magna, ac sagittis odio sollicitudin sed."
+      ],
+      "slug": "entrega-a-domicilio-GpYDLFCWj",
+      "precio": 80000,
+      "currency": "COP",
+      "status": "disponible",
+      "tags": [],
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/video/upload/v1755560729/red-social/g4s5oa3zxgkb2i7tn9bv.mp4",
+          "orden": 0,
+          "tipo": "VIDEO"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755560734/red-social/lijzbozr81t9m6degcxm.png",
+          "orden": 1,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755560735/red-social/j1cmop7avefnz38iejwi.png",
+          "orden": 2,
+          "tipo": "IMAGEN"
+        }
+      ],
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioSlug": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoNegocio": "+573182293083",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+    },
+    {
+      "id": "0b213f9c-095d-4800-8552-07a008d30e16",
+      "titulo": "Servicio de parrilla y barril",
+      "descripcion": [
+        "Aliquam erat volutpat. Suspendisse quis nunc vehicula, scelerisque lorem id, sodales nulla. ",
+        "Aenean tincidunt ligula quis nunc laoreet rhoncus eget vitae velit. Nullam rutrum euismod mauris, at tempor dolor imperdiet ut. ",
+        "Aenean et purus sed justo imperdiet facilisis ut quis leo. Nullam euismod neque quis ornare aliquet. ",
+        "Vivamus nec luctus leo. Interdum et malesuada fames ac ante ipsum primis in faucibus. ",
+        "Mauris volutpat ex quis pellentesque vulputate. Fusce leo elit, feugiat ut magna porta, consectetur elementum diam. "
+      ],
+      "slug": "servicio-de-parrilla-y-barril-rBQ-vNy5I",
+      "precio": 85000,
+      "currency": "COP",
+      "status": "disponible",
+      "tags": [],
+      "multimedia": [
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755553247/red-social/svooasc7s6oqe7yrfbny.png",
+          "orden": 0,
+          "tipo": "IMAGEN"
+        },
+        {
+          "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1755553246/red-social/mphjovde1pafieyvwtki.png",
+          "orden": 1,
+          "tipo": "IMAGEN"
+        }
+      ],
+      "negocioId": "5506619e-3b3a-4e87-adb4-325396a98c26",
+      "negocioSlug": "parrilla-internacional-tunja-tunja-r3jq",
+      "nombreNegocio": "Pariila Internacional Tunja",
+      "telefonoNegocio": "+573182293083",
+      "negocioFotoPerfil": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509399/red-social/hco0zuwbphkf18ocrozc.png"
+    }
+  ]
+}
