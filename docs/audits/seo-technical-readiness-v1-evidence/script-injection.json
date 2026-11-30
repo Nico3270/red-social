@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic local description; no production data modified",
+  "results": [
+    {
+      "phase": "baseline",
+      "injected": true
+    },
+    {
+      "phase": "candidate",
+      "injected": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "path": "/perfil/seo-missing-production-fixture",
+    "status": 500
+  },
+  {
+    "path": "/producto/seo-missing-production-fixture",
+    "status": 404
+  }
+]

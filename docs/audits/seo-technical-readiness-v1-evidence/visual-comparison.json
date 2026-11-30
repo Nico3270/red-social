@@ -1,0 +1,39 @@
+{
+  "scope": "same frozen data; original public page modules and commercial components; only isolated data seams",
+  "pairs": [
+    {
+      "name": "home",
+      "width": 390,
+      "samePng": false,
+      "layoutIdentical": true,
+      "textAndLinksIdentical": true,
+      "imagesIdentical": true
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "samePng": false,
+      "layoutIdentical": true,
+      "textAndLinksIdentical": true,
+      "imagesIdentical": false
+    },
+    {
+      "name": "profile",
+      "width": 390,
+      "samePng": true,
+      "layoutIdentical": true,
+      "textAndLinksIdentical": true,
+      "imagesIdentical": true
+    },
+    {
+      "name": "profile",
+      "width": 1440,
+      "samePng": false,
+      "layoutIdentical": true,
+      "textAndLinksIdentical": true,
+      "imagesIdentical": true
+    }
+  ],
+  "pixelEqualityNotAnAcceptanceClaimForAllAssets": true,
+  "uiSourcesUnchanged": true
+}

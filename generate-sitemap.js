@@ -1,6 +1,6 @@
 require("tsx/cjs");
 
-const { PrismaClient } = require("@prisma/client");
+const { PrismaClient, ProductStatus } = require("@prisma/client");
 const fs = require("fs");
 const path = require("path");
 const {
@@ -9,7 +9,7 @@ const {
 } = require("./src/lib/business/business-visibility-policy.ts");
 
 const prisma = new PrismaClient();
-const siteUrl = process.env.SITE_URL || "https://myckeo.com";
+const siteUrl = new URL(process.env.SITE_URL || "https://myckeo.com").origin;
 
 async function fetchDynamicEntities(client = prisma) {
   const [negocios, productos, categorias, encuestas] = await Promise.all([
@@ -18,7 +18,7 @@ async function fetchDynamicEntities(client = prisma) {
       select: { slug: true, updatedAt: true },
     }),
     client.product.findMany({
-      where: { negocio: buildPublishedBusinessRelationWhere() },
+      where: { status: ProductStatus.disponible, negocio: buildPublishedBusinessRelationWhere() },
       select: { slug: true, updatedAt: true },
     }),
     client.category.findMany({ select: { slug: true, updatedAt: true } }),
@@ -29,6 +29,12 @@ async function fetchDynamicEntities(client = prisma) {
   ]);
 
   return { negocios, productos, categorias, encuestas };
+}
+
+function escapeXml(value) {
+  return String(value).replace(/[<>&"']/g, (character) => ({
+    "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&apos;",
+  })[character]);
 }
 
 function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
@@ -43,7 +49,7 @@ function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
   const perfilUrls = negocios
     .filter((negocio) => negocio.slug) // Solo si tiene slug válido
     .map((negocio) => ({
-      loc: `${siteUrl}/perfil/${negocio.slug}`,
+      loc: `${siteUrl}/perfil/${encodeURIComponent(negocio.slug)}`,
       lastmod: negocio.updatedAt.toISOString(),
       changefreq: "daily",
       priority: 0.8,
@@ -53,7 +59,7 @@ function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
   const productoUrls = productos
     .filter((producto) => producto.slug)
     .map((producto) => ({
-      loc: `${siteUrl}/producto/${producto.slug}`,
+      loc: `${siteUrl}/producto/${encodeURIComponent(producto.slug)}`,
       lastmod: producto.updatedAt.toISOString(),
       changefreq: "weekly",
       priority: 0.7,
@@ -63,7 +69,7 @@ function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
   const categoriaUrls = categorias
     .filter((categoria) => categoria.slug)
     .map((categoria) => ({
-      loc: `${siteUrl}/category/${categoria.slug}`,
+      loc: `${siteUrl}/category/${encodeURIComponent(categoria.slug)}`,
       lastmod: categoria.updatedAt.toISOString(),
       changefreq: "weekly",
       priority: 0.6,
@@ -73,23 +79,31 @@ function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
   const encuestaUrls = encuestas
     .filter((encuesta) => encuesta.negocio?.slug) // Solo si el negocio tiene slug
     .map((encuesta) => ({
-      loc: `${siteUrl}/encuestas/${encuesta.negocio.slug}`,
+      loc: `${siteUrl}/encuestas/${encodeURIComponent(encuesta.negocio.slug)}`,
       lastmod: encuesta.updatedAt.toISOString(),
       changefreq: "weekly",
       priority: 0.6,
     }));
 
   // Combina todas las URLs
-  const allUrls = [...staticUrls, ...perfilUrls, ...productoUrls, ...categoriaUrls, ...encuestaUrls];
+  const uniqueUrls = new Map();
+  for (const entry of [...staticUrls, ...perfilUrls, ...productoUrls, ...categoriaUrls, ...encuestaUrls]) {
+    const previous = uniqueUrls.get(entry.loc);
+    if (!previous || entry.lastmod > previous.lastmod) uniqueUrls.set(entry.loc, entry);
+  }
+  const allUrls = [...uniqueUrls.values()];
+  if (allUrls.length > 50000) {
+    throw new Error("Sitemap exceeds 50000 URLs; partition it before publishing.");
+  }
 
   // Genera XML
-  return `<?xml version="1.0" encoding="UTF-8"?>
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
       <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
         ${allUrls
           .map(
             (url) => `
               <url>
-                <loc>${url.loc}</loc>
+                <loc>${escapeXml(url.loc)}</loc>
                 <lastmod>${url.lastmod}</lastmod>
                 <changefreq>${url.changefreq}</changefreq>
                 <priority>${url.priority}</priority>
@@ -98,6 +112,10 @@ function buildSitemapContent({ negocios, productos, categorias, encuestas }) {
           )
           .join("\n")}
       </urlset>`;
+  if (Buffer.byteLength(xml, "utf8") > 50 * 1024 * 1024) {
+    throw new Error("Sitemap exceeds 50 MB; partition it before publishing.");
+  }
+  return xml;
 }
 
 async function main(client = prisma, fileSystem = fs) {

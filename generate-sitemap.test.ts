@@ -1,4 +1,6 @@
 import { join } from 'node:path';
+import { readFileSync } from 'node:fs';
+import { ProductStatus } from '@prisma/client';
 import {
   buildPublishedBusinessRelationWhere,
   buildPublishedBusinessWhere,
@@ -20,6 +22,7 @@ type BusinessFixture = {
 };
 
 type ProductFixture = {
+  status?: ProductStatus;
   slug: string | null;
   updatedAt: Date;
   negocio: BusinessFixture;
@@ -136,7 +139,7 @@ function createClient(
       findMany: jest.fn(async ({ where }) =>
         productos
           .filter((fixture) =>
-            matchesBusinessWhere(fixture.negocio, where?.negocio?.is),
+            matchesBusinessWhere(fixture.negocio, where?.negocio?.is) && (!where?.status || (fixture.status ?? ProductStatus.disponible) === where.status),
           )
           .map(({ slug, updatedAt: date }) => ({ slug, updatedAt: date })),
       ),
@@ -236,6 +239,30 @@ describe('generate-sitemap PUBLISHED visibility', () => {
     expect(entities.productos).toEqual([]);
   });
 
+  it.each([ProductStatus.agotado, ProductStatus.oculto, ProductStatus.descontinuado])('excludes product status %s exactly as the public detail loader', async status => {
+    const entities = await fetchDynamicEntities(createClient({ productos: [{ slug: 'excluded', updatedAt, negocio: business(), status }] }));
+    expect(entities.productos).toEqual([]);
+  });
+
+  it('deduplicates survey canonical URLs and retains the latest real update', () => {
+    const xml = buildSitemapContent({ negocios: [], productos: [], categorias: [], encuestas: [
+      { id: 'a', updatedAt, negocio: { slug: 'fixture' } },
+      { id: 'b', updatedAt: new Date('2026-09-01T00:00:00Z'), negocio: { slug: 'fixture' } },
+    ] });
+    expect(locations(xml).filter(url => url.endsWith('/encuestas/fixture'))).toHaveLength(1);
+    expect(xml).toContain('2026-09-01T00:00:00.000Z');
+  });
+
+  it('encodes slugs as a single URL segment, including characters unsafe in XML', () => {
+    const xml = buildSitemapContent({ negocios: [{ slug: 'name & <tag>/?', updatedAt }], productos: [], categorias: [], encuestas: [] });
+    expect(xml).toContain('/perfil/name%20%26%20%3Ctag%3E%2F%3F');
+    expect(xml).not.toContain('<tag>');
+  });
+
+  it('fails before writing an oversized sitemap instead of silently dropping URLs', () => {
+    expect(() => buildSitemapContent({ negocios: Array.from({ length: 50001 }, (_, i) => ({ slug: `fixture-${i}`, updatedAt })), productos: [], categorias: [], encuestas: [] })).toThrow('partition');
+  });
+
   it('includes a survey only when its business is PUBLISHED', async () => {
     const entities = await fetchDynamicEntities(
       createClient({
@@ -281,7 +308,7 @@ describe('generate-sitemap PUBLISHED visibility', () => {
       select: { slug: true, updatedAt: true },
     });
     expect(client.product.findMany).toHaveBeenCalledWith({
-      where: { negocio: buildPublishedBusinessRelationWhere() },
+      where: { status: ProductStatus.disponible, negocio: buildPublishedBusinessRelationWhere() },
       select: { slug: true, updatedAt: true },
     });
     expect(client.encuesta.findMany).toHaveBeenCalledWith({
@@ -358,6 +385,15 @@ describe('generate-sitemap PUBLISHED visibility', () => {
     expect(xml).toContain('<priority>0.8</priority>');
     expect(locations(xml)).toHaveLength(4);
     expect(xml.endsWith('</urlset>')).toBe(true);
+  });
+
+  it('regenerates the public sitemap before every supported application build', () => {
+    const scripts = JSON.parse(readFileSync(join(process.cwd(), 'package.json'), 'utf8')).scripts;
+    expect(scripts.build.indexOf('npm run sitemap:generate')).toBeGreaterThan(-1);
+    expect(scripts.build.indexOf('npm run sitemap:generate')).toBeLessThan(scripts.build.indexOf('next build'));
+    expect(scripts['build:app']).toBe('npm run build');
+    expect(scripts['build:with-sitemap']).toBe('npm run build:app');
+    expect(readFileSync(join(process.cwd(), '.gitignore'), 'utf8')).toContain('/public/sitemap.xml');
   });
 
   it('writes the same sitemap target through the production orchestration without DB access', async () => {

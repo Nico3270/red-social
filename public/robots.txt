@@ -4,18 +4,29 @@
 
 User-agent: *
 
-# 1. Bloqueos generales (siempre primero)
+# Estas reglas de rastreo no sustituyen la autorización de la aplicación.
+Disallow: /admin$
+Disallow: /api$
+Disallow: /auth$
+Disallow: /dashboard$
+Disallow: /config$
+Disallow: /myckeoAdmin
+
+# Reglas por especificidad de ruta; el orden no determina la precedencia.
 Disallow: /admin/      # Paneles internos de gestión
 Disallow: /api/        # Endpoints privados (Prisma, NextAuth, etc.)
 Disallow: /auth/       # Login, registro, recuperación
 Disallow: /dashboard/  # Si tienes panel de usuario/negocio
 Disallow: /config/  # Configuraciones
-Disallow: /_next/      # Archivos estáticos de Next.js (no indexables)
-Disallow: /*?          # Evita indexar URLs con parámetros de tracking/filtros
+Disallow: /_next/      # Mantener otros recursos internos fuera del rastreo
+Allow: /_next/static/ # JavaScript y CSS públicos necesarios para renderizar
+Allow: /_next/image   # Optimizador de imágenes públicas, incluidos sus parámetros
+Disallow: /*?          # Regla de rastreo genérica; los Allow más específicos prevalecen
 Disallow: /*.json$     # Archivos de datos internos
 
-# 2. Permisos explícitos para contenido público (sobrescribe lo anterior si coincide)
+# Permisos públicos: gana la coincidencia más específica, no la última regla.
 Allow: /perfil/        # Perfiles de negocios (URL pública + QR)
+Allow: /producto/      # Fichas públicas y enlaces de regreso con canonical limpio
 Allow: /productos/     # Catálogos, secciones y páginas de producto
 Allow: /publicaciones/ # Feed social, reseñas multimedia, interacciones
 Allow: /catalogo/      # Si usas rutas alternativas para secciones

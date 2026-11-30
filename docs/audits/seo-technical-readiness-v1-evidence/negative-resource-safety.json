@@ -1,0 +1,92 @@
+[
+  {
+    "agent": "Googlebot",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "Googlebot",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "Googlebot",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "noPrivateFixtureContent": true
+  }
+]

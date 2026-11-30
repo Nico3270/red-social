@@ -7,6 +7,8 @@ import prisma from "@/lib/prisma";
 import { auth } from "@/auth.config";
 import PerfilUsuarioHeader from "@/ui/components/perfil-usuario-header/PerfilUsuarioHeader";
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { businessStructuredData, serializeJsonLd } from "@/lib/seo/structured-data";
 import { Suspense } from "react";
 import { unstable_cache } from "next/cache";
 import { getConteosSecciones } from "@/perfil/actions/getConteosSecciones";
@@ -40,9 +42,19 @@ export async function generateStaticParams() {
   return slugs.map((negocio) => ({ slug: negocio.slug }));
 }
 
+async function getProfilePageData(slug: string) {
+  const result = await getInfoPerfilBySlugNegocio(slug);
+  if (result.negocio) return result.negocio;
+  if (result.message === "Negocio no encontrado") notFound();
+  // A transient data failure must not be cached as a missing business.
+  throw new Error("No se pudo cargar el perfil público");
+}
+
 // Página principal del perfil de negocio
 export default async function NegocioPage({ params, searchParams }: Props) {
   const { slug } = await params;
+  // Missing profiles do not need request-bound query or session data.
+  const negocio = await getProfilePageData(slug);
   const { tab, group, section } = await searchParams;
 
   // Sesión del usuario autenticado (si existe)
@@ -64,16 +76,6 @@ export default async function NegocioPage({ params, searchParams }: Props) {
   );
 
   // === Llamadas cacheadas ===
-  const { negocio } = await getInfoPerfilBySlugNegocio(slug);
-
-  if (!negocio) {
-    return (
-      <div className="error-container text-center min-[769px]:mt-40">
-        Error al cargar el perfil del negocio.
-      </div>
-    );
-  }
-
   const [result, publicacionesIniciales, conteos, catalogData] = await Promise.all([
     getNegocioProductsBySlug(slug, 20),
     getCachedPublications(slug, 20, userId),
@@ -109,9 +111,18 @@ export default async function NegocioPage({ params, searchParams }: Props) {
   const servicios: ServicioData[] = [];
   const resenas: EnhancedPublicacion[] = [];
 
+  const siteUrl = (process.env.SITE_URL || "https://myckeo.com").replace(/\/$/, "");
+  const structuredData = businessStructuredData(negocio, `${siteUrl}/perfil/${slug}`);
+
   // === Render principal ===
   return (
     <div className="min-[769px]:mt-40 mb-20">
+      {structuredData && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
+        />
+      )}
       <Suspense fallback={<div className="loading-skeleton">Cargando perfil...</div>}>
         <PerfilUsuarioHeader
           activeTabComponent="Inicio"
@@ -138,19 +149,7 @@ export const revalidate = 60;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const siteUrl = (process.env.SITE_URL || "https://myckeo.com").replace(/\/$/, "");
-  const { negocio } = await getInfoPerfilBySlugNegocio(slug);
-
-  if (!negocio) {
-    return {
-      title: "Perfil no disponible | Myckeo",
-      description:
-        "El perfil solicitado no está disponible en este momento.",
-      robots: "noindex, nofollow",
-      alternates: {
-        canonical: `${siteUrl}/perfil/${slug}`,
-      },
-    };
-  }
+  const negocio = await getProfilePageData(slug);
 
   const title = negocio
     ? `${negocio.nombreNegocio} | Myckeo`
@@ -168,26 +167,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const canonicalUrl = `${siteUrl}/perfil/${slug}`;
   const isPublished = negocio.visibility === "PUBLISHED";
-
-  // === JSON-LD estructurado (para Google Rich Results) ===
-  const structuredData = negocio
-    ? {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        name: negocio.nombreNegocio,
-        description: description,
-        image: [image],
-        url: canonicalUrl,
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: negocio.ciudadNegocio || "",
-          addressRegion: negocio.departamentoNegocio || "",
-          addressCountry: "CO",
-        },
-        telephone: negocio.telefonoNegocio || "",
-        sameAs: negocio.facebook || negocio.instagram || [],
-      }
-    : null;
 
   return {
     title,
@@ -223,10 +202,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: canonicalUrl,
     },
-    other: isPublished && structuredData
-      ? {
-          "script:ld+json": JSON.stringify(structuredData),
-        }
-      : undefined,
   };
 }

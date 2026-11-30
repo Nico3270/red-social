@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://myckeo.com/_next/static/chunks/c492a97a-296e9d03155ad214.js",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8"
+  },
+  {
+    "url": "https://myckeo.com/_next/static/css/b5a57e71ddb412e2.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://myckeo.com/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=96&q=80",
+    "status": 200,
+    "contentType": "image/png"
+  }
+]

@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run prisma:generate && next build",
-    "build:app": "npm run prisma:generate && next build",
-    "build:with-sitemap": "npm run build:app && npm run sitemap:generate",
+    "build": "npm run prisma:generate && npm run sitemap:generate && next build",
+    "build:app": "npm run build",
+    "build:with-sitemap": "npm run build:app",
     "generate-sitemap": "npm run sitemap:generate",
     "sitemap:generate": "node generate-sitemap.js",
     "start": "next start",

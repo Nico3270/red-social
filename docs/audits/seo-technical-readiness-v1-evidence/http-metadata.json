@@ -1,0 +1,5063 @@
+[
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "script:ld+json",
+        "value": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Pariila Internacional Tunja\",\"description\":\"Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo\",\"image\":[\"https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png\"],\"url\":\"https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Tunja\",\"addressRegion\":\"Boyacá\",\"addressCountry\":\"CO\"},\"telephone\":\"+573182293083\",\"sameAs\":\"https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/\"}"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-hidden-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-missing-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/producto/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-error-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/producto/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Googlebot",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "script:ld+json",
+        "value": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Pariila Internacional Tunja\",\"description\":\"Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo\",\"image\":[\"https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png\"],\"url\":\"https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Tunja\",\"addressRegion\":\"Boyacá\",\"addressCountry\":\"CO\"},\"telephone\":\"+573182293083\",\"sameAs\":\"https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/\"}"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-hidden-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-missing-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-error-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "Mozilla/5.0",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "script:ld+json",
+        "value": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Pariila Internacional Tunja\",\"description\":\"Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo\",\"image\":[\"https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png\"],\"url\":\"https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Tunja\",\"addressRegion\":\"Boyacá\",\"addressCountry\":\"CO\"},\"telephone\":\"+573182293083\",\"sameAs\":\"https://www.facebook.com/people/Ximena-Perez/pfbid0UztivvBTThovdQzAke3hyptEdiMbaXrqgGJMewNL5ruupKniBFtX31tv18muVcaNl/\"}"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-hidden-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-missing-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/seo-missing-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "El perfil solicitado no está disponible en este momento."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-error-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/seo-error-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "baseline",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "LocalBusiness"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/perfil/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/producto/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Googlebot",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "LocalBusiness"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/perfil/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/producto/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "Mozilla/5.0",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/parrilla-internacional-tunja-tunja-r3jq",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/parrilla-internacional-tunja-tunja-r3jq"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "LocalBusiness"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/salchipapas-premium-zyuv",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "keywords",
+        "value": "Salchipapas premium, salchipapa colombiana, comida tradicional, ingredientes de calidad, salchichas, papas, tocineta, chorizo, queso, maíz dulce, pollo, carne desmenuzada, plato colombiano, comida rápida, snack gourmet."
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/producto/salchipapas-premium-zyuv"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Pariila Internacional Tunja"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Salchipapas premium"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Salchipapas premium - Pariila Internacional Tunja | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Auténtico sabor colombiano con ingredientes premium: salchichas, papas, tocineta, maíz, pollo, carne, chorizo, queso."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkwosk8qd/image/upload/v1776241252/zv0caubf62mqq9jjczqf.jpg"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization",
+      "Product"
+    ],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-unlisted-fixture",
+    "status": 200,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "theme-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "noindex, nofollow"
+      },
+      {
+        "name": "canonical",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "og:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com/perfil/seo-unlisted-fixture"
+      },
+      {
+        "name": "og:site_name",
+        "value": "Myckeo"
+      },
+      {
+        "name": "og:locale",
+        "value": "es_ES"
+      },
+      {
+        "name": "og:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "1200"
+      },
+      {
+        "name": "og:image:height",
+        "value": "630"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "UNLISTED fixture"
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "UNLISTED fixture | Myckeo"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Restaurante tradicional ubicado en la ciudad de Tunja, ofrecemos productos tipicos de la región, platos a la carta, trucha, mojarra, carne de res, cerdo"
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png"
+      }
+    ],
+    "jsonLdTypes": [
+      "Organization"
+    ],
+    "productAnchors": 38
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-hidden-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/seo-missing-fixture",
+    "status": 404,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      },
+      {
+        "name": "description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "keywords",
+        "value": "Myckeo plataforma, tienda online gratis, crear tienda online, catálogo productos emprendedores, red social negocios locales, reseñas multimedia productos, perfil profesional independiente, QR negocio digital, feed publicaciones comerciales, agenda citas profesionales, tiendas online para pymes, conectar clientes WhatsApp, vitrina virtual emprendedores, reseñas clientes reales, plataforma social comercial"
+      },
+      {
+        "name": "robots",
+        "value": "index, follow"
+      },
+      {
+        "name": "og:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "og:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:url",
+        "value": "https://myckeo.com"
+      },
+      {
+        "name": "og:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "og:image:width",
+        "value": "800"
+      },
+      {
+        "name": "og:image:height",
+        "value": "600"
+      },
+      {
+        "name": "og:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "og:type",
+        "value": "website"
+      },
+      {
+        "name": "twitter:card",
+        "value": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "value": "Myckeo: Crea Tu Tienda Online Rápida y Conecta con Clientes"
+      },
+      {
+        "name": "twitter:description",
+        "value": "Myckeo Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      },
+      {
+        "name": "twitter:image",
+        "value": "https://myckeo.com/imgs/Logo%20Final%20(1).png"
+      },
+      {
+        "name": "twitter:image:width",
+        "value": "800"
+      },
+      {
+        "name": "twitter:image:height",
+        "value": "600"
+      },
+      {
+        "name": "twitter:image:alt",
+        "value": "Myckeo: Red social-comercial para negocios locales, con perfiles profesionales, publicaciones multimedia y mapa de ubicación. Gestiona catálogo productos fácilmente y recibe reseñas que impulsan ventas. Crea tu tienda ahora."
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/perfil/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/producto/seo-error-fixture",
+    "status": 500,
+    "meta": [
+      {
+        "name": "viewport",
+        "value": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "value": "noindex"
+      },
+      {
+        "name": "next-size-adjust"
+      },
+      {
+        "name": "next-error",
+        "value": "not-found"
+      }
+    ],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/robots.txt",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  },
+  {
+    "phase": "candidate",
+    "agent": "facebookexternalhit/1.1",
+    "target": "/sitemap.xml",
+    "status": 200,
+    "meta": [],
+    "jsonLdTypes": [],
+    "productAnchors": 0
+  }
+]

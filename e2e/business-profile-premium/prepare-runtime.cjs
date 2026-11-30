@@ -273,7 +273,7 @@ const routePath = path.join(
 );
 const profilePageClass = fs
   .readFileSync(routePath, "utf8")
-  .match(/<div className="([^"]+)">\s*<Suspense/)?.[1];
+  .match(/<div className="([^"]+)">(?:(?!<\/div>)[\s\S])*?<Suspense/)?.[1];
 if (!profilePageClass)
   throw new Error("Cannot preserve the source profile page wrapper");
 fs.writeFileSync(

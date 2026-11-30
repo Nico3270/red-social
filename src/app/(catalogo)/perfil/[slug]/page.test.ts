@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import ts from 'typescript';
+import { businessStructuredData, serializeJsonLd } from '@/lib/seo/structured-data';
 import { buildPublishedBusinessWhere } from '../../../../lib/business/business-visibility-policy';
 import { buildPublicBusinessBySlugWhere } from '../../../../lib/business/publicBusinessVisibility';
 
@@ -69,10 +70,16 @@ type GeneratedMetadata = {
 };
 
 let metadataProfile: MetadataProfile | undefined;
-const mockMetadataLoader = jest.fn(async () => ({ negocio: metadataProfile }));
+const mockAuth = jest.fn();
+let pageUnderTest: (props: { params: Promise<{ slug: string }>; searchParams: Promise<Record<string, string>> }) => Promise<unknown>;
+const mockMetadataLoader = jest.fn(async () => ({ negocio: metadataProfile, message: metadataProfile ? '' : 'Negocio no encontrado' }));
 
 function requireForCompiledPage(moduleId: string): unknown {
   switch (moduleId) {
+    case 'next/navigation':
+      return { notFound: () => { throw new Error('NEXT_HTTP_ERROR_FALLBACK;404'); } };
+    case '@/lib/seo/structured-data':
+      return { businessStructuredData, serializeJsonLd };
     case 'react/jsx-runtime':
       return { jsx: jest.fn(), jsxs: jest.fn() };
     case '@/actions/perfil/getInfoPerfilSlugNegocio':
@@ -87,7 +94,7 @@ function requireForCompiledPage(moduleId: string): unknown {
         default: { negocio: { findMany: jest.fn() } },
       };
     case '@/auth.config':
-      return { auth: jest.fn() };
+      return { auth: mockAuth };
     case '@/ui/components/perfil-usuario-header/PerfilUsuarioHeader':
       return { __esModule: true, default: jest.fn() };
     case 'react':
@@ -135,6 +142,7 @@ function loadGenerateMetadata(): (
     require: requireForCompiledPage,
   });
 
+  pageUnderTest = compiledModule.exports.default as typeof pageUnderTest;
   return compiledModule.exports.generateMetadata as ReturnType<
     typeof loadGenerateMetadata
   >;
@@ -413,20 +421,12 @@ describe('/perfil/[slug] generateStaticParams PUBLISHED visibility', () => {
       );
     });
 
-    it('keeps LocalBusiness JSON-LD for PUBLISHED', async () => {
+    it('renders PUBLISHED JSON-LD in a script rather than an unrecognized metadata field', async () => {
       const metadata = await metadataFor('PUBLISHED', 'publicado');
-      const structuredData = JSON.parse(
-        metadata.other?.['script:ld+json'] || '{}',
-      );
-
-      expect(structuredData).toEqual(
-        expect.objectContaining({
-          '@context': 'https://schema.org',
-          '@type': 'LocalBusiness',
-          name: 'Negocio fixture',
-          url: `${siteUrl}/perfil/publicado`,
-        }),
-      );
+      expect(metadata.other).toBeUndefined();
+      expect(pageComponentSource).toContain('type="application/ld+json"');
+      expect(pageComponentSource).toContain('serializeJsonLd(structuredData)');
+      expect(pageComponentSource).toContain('businessStructuredData(negocio,');
     });
 
     it('omits LocalBusiness JSON-LD entirely for UNLISTED', async () => {
@@ -447,22 +447,22 @@ describe('/perfil/[slug] generateStaticParams PUBLISHED visibility', () => {
       );
     });
 
-    it('preserves the unavailable fallback when HIDDEN is excluded by the loader', async () => {
+    it('returns the Next 404 signal when the existing loader excludes HIDDEN or missing businesses', async () => {
       metadataProfile = undefined;
+      await expect(generateMetadataUnderTest({ params: Promise.resolve({ slug: 'hidden' }), searchParams: Promise.resolve({}) })).rejects.toThrow('NEXT_HTTP_ERROR_FALLBACK;404');
+    });
 
-      const metadata = plain(
-        await generateMetadataUnderTest({
-          params: Promise.resolve({ slug: 'hidden' }),
-          searchParams: Promise.resolve({}),
-        }),
-      );
+    it('returns a missing profile before reading query or session data during static fallback', async () => {
+      metadataProfile = undefined;
+      const query = { then: jest.fn(() => { throw new Error('request-bound search params read'); }) };
+      await expect(pageUnderTest({ params: Promise.resolve({ slug: 'missing' }), searchParams: query as unknown as Promise<Record<string, string>> })).rejects.toThrow('NEXT_HTTP_ERROR_FALLBACK;404');
+      expect(query.then).not.toHaveBeenCalled();
+      expect(mockAuth).not.toHaveBeenCalled();
+    });
 
-      expect(metadata).toEqual({
-        title: 'Perfil no disponible | Myckeo',
-        description: 'El perfil solicitado no está disponible en este momento.',
-        robots: 'noindex, nofollow',
-        alternates: { canonical: `${siteUrl}/perfil/hidden` },
-      });
+    it('keeps backend failures distinct from not-found responses', async () => {
+      mockMetadataLoader.mockResolvedValueOnce({ negocio: undefined, message: 'Error al obtener el perfil del negocio' });
+      await expect(generateMetadataUnderTest({ params: Promise.resolve({ slug: 'fixture' }), searchParams: Promise.resolve({}) })).rejects.toThrow('No se pudo cargar el perfil público');
     });
 
     it('uses profile.visibility as the only SEO authority', () => {

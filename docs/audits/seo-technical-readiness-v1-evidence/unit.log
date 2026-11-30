@@ -1,0 +1,19 @@
+PASS src/lib/seo/product-metadata.test.ts
+PASS src/app/(catalogo)/perfil/[slug]/page.test.ts
+PASS ./generate-sitemap.test.ts
+PASS src/feed/actions/getFeedDataByCategory.test.ts
+PASS src/feed/actions/getFeedData.test.ts
+PASS src/feed/desktopDiscovery.test.ts
+PASS src/lib/seo/robots.test.ts
+PASS src/lib/business/business-visibility-policy.test.ts
+PASS src/lib/business/publicBusinessVisibility.test.ts
+PASS src/perfil/helpers/profile-presentation.test.ts
+PASS src/lib/business/businessEntry.test.ts
+PASS src/lib/seo/structured-data.test.ts
+PASS src/feed/geography.test.ts
+
+Test Suites: 13 passed, 13 total
+Tests:       192 passed, 192 total
+Snapshots:   0 total
+Time:        3.442 s
+Ran all test suites within paths "src/lib/seo/product-metadata.test.ts", "src/lib/business/business-visibility-policy.test.ts", "src/lib/business/publicBusinessVisibility.test.ts", "src/lib/seo/robots.test.ts", "src/lib/seo/structured-data.test.ts", "generate-sitemap.test.ts", "src/perfil/helpers/profile-presentation.test.ts", "src/app/(catalogo)/perfil/[slug]/page.test.ts", "src/lib/business/businessEntry.test.ts", "src/feed/desktopDiscovery.test.ts", "src/feed/geography.test.ts", "src/feed/actions/getFeedData.test.ts", "src/feed/actions/getFeedDataByCategory.test.ts".

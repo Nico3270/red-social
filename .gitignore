@@ -42,3 +42,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 magisurprise-68052492ca1b.json
+
+# Generated from eligible public records by every application build.
+/public/sitemap.xml

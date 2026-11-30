@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/_next/static/chunks/c492a97a-296e9d03155ad214.js",
+    "beforeAllowed": false,
+    "afterAllowed": true
+  },
+  {
+    "path": "/_next/static/css/b5a57e71ddb412e2.css",
+    "beforeAllowed": false,
+    "afterAllowed": true
+  },
+  {
+    "path": "/_next/image?url=%2Fimgs%2FLogo%20Final%20(1).png&w=96&q=80",
+    "beforeAllowed": false,
+    "afterAllowed": true
+  },
+  {
+    "path": "/producto/salchipapas-premium-zyuv?from=profile-products",
+    "beforeAllowed": false,
+    "afterAllowed": true
+  },
+  {
+    "path": "/perfil/parrilla-internacional-tunja-tunja-r3jq?tab=rese%C3%B1as",
+    "beforeAllowed": true,
+    "afterAllowed": true
+  },
+  {
+    "path": "/api/orders",
+    "beforeAllowed": false,
+    "afterAllowed": false
+  },
+  {
+    "path": "/admin",
+    "beforeAllowed": true,
+    "afterAllowed": false
+  },
+  {
+    "path": "/dashboard/productos",
+    "beforeAllowed": false,
+    "afterAllowed": false
+  },
+  {
+    "path": "/myckeoAdmin",
+    "beforeAllowed": true,
+    "afterAllowed": false
+  }
+]

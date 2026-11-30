@@ -1,0 +1,305 @@
+[
+  {
+    "agent": "Googlebot",
+    "path": "/",
+    "status": 200,
+    "robots": [
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=31536000",
+      "ETag": "\"17239dz7tuv11ir\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "48705",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/perfil/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "MISS",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=60, stale-while-revalidate=31535940",
+      "ETag": "\"olk1gdlf06eid\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "18859",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/producto/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</_next/static/media/3f229d2a159704e7-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6c596dfcddeca1e9-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/97ddec5cd61a081c-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/02cdd293deece880-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/2a5452852137757f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/bfe8c811ed1df969-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </imgs/iconos/comidas.png>; rel=preload; as=\"image\", </imgs/iconos/drinks.png>; rel=preload; as=\"image\", </imgs/iconos/moda.png>; rel=preload; as=\"image\", </imgs/iconos/tecnologia.png>; rel=preload; as=\"image\", </imgs/iconos/hogar.png>; rel=preload; as=\"image\", </imgs/iconos/belleza.png>; rel=preload; as=\"image\", </imgs/iconos/salud.png>; rel=preload; as=\"image\", </imgs/iconos/deportes.png>; rel=preload; as=\"image\", </imgs/iconos/mascotas.png>; rel=preload; as=\"image\", </imgs/iconos/libros.png>; rel=preload; as=\"image\", </_next/static/css/b5a57e71ddb412e2.css>; rel=preload; as=\"style\", </_next/static/css/9776e023ef03758d.css>; rel=preload; as=\"style\", </_next/static/css/9df3b2f1df5f86d7.css>; rel=preload; as=\"style\", </_next/static/css/80a1e91f11a02642.css>; rel=preload; as=\"style\", </_next/static/css/19374dd8c66a9f4c.css>; rel=preload; as=\"style\", </_next/static/css/07190037809044ed.css>; rel=preload; as=\"style\", </_next/static/css/8b7d179711c59696.css>; rel=preload; as=\"style\", </_next/static/css/b749f11f1e62932a.css>; rel=preload; as=\"style\", </_next/static/css/c957ad7e00227388.css>; rel=preload; as=\"style\", </_next/static/css/f0b3049609c8c2b7.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "Content-Type": "text/html; charset=utf-8",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close",
+      "Transfer-Encoding": "chunked"
+    }
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/robots.txt",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:11:37 GMT",
+      "ETag": "W/\"6de-1a22eba6542\"",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "Content-Length": "1758",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:45:26 GMT",
+      "ETag": "W/\"37d-1a22ed95b70\"",
+      "Content-Type": "application/xml",
+      "Content-Length": "893",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/",
+    "status": 200,
+    "robots": [
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=31536000",
+      "ETag": "\"17239dz7tuv11ir\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "48705",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/perfil/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=60, stale-while-revalidate=31535940",
+      "ETag": "\"olk1gdlf06eid\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "18859",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/producto/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</_next/static/media/3f229d2a159704e7-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6c596dfcddeca1e9-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/97ddec5cd61a081c-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/02cdd293deece880-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/2a5452852137757f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/bfe8c811ed1df969-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </imgs/iconos/comidas.png>; rel=preload; as=\"image\", </imgs/iconos/drinks.png>; rel=preload; as=\"image\", </imgs/iconos/moda.png>; rel=preload; as=\"image\", </imgs/iconos/tecnologia.png>; rel=preload; as=\"image\", </imgs/iconos/hogar.png>; rel=preload; as=\"image\", </imgs/iconos/belleza.png>; rel=preload; as=\"image\", </imgs/iconos/salud.png>; rel=preload; as=\"image\", </imgs/iconos/deportes.png>; rel=preload; as=\"image\", </imgs/iconos/mascotas.png>; rel=preload; as=\"image\", </imgs/iconos/libros.png>; rel=preload; as=\"image\", </_next/static/css/b5a57e71ddb412e2.css>; rel=preload; as=\"style\", </_next/static/css/9776e023ef03758d.css>; rel=preload; as=\"style\", </_next/static/css/9df3b2f1df5f86d7.css>; rel=preload; as=\"style\", </_next/static/css/80a1e91f11a02642.css>; rel=preload; as=\"style\", </_next/static/css/19374dd8c66a9f4c.css>; rel=preload; as=\"style\", </_next/static/css/07190037809044ed.css>; rel=preload; as=\"style\", </_next/static/css/8b7d179711c59696.css>; rel=preload; as=\"style\", </_next/static/css/b749f11f1e62932a.css>; rel=preload; as=\"style\", </_next/static/css/c957ad7e00227388.css>; rel=preload; as=\"style\", </_next/static/css/f0b3049609c8c2b7.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "Content-Type": "text/html; charset=utf-8",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close",
+      "Transfer-Encoding": "chunked"
+    }
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/robots.txt",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:11:37 GMT",
+      "ETag": "W/\"6de-1a22eba6542\"",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "Content-Length": "1758",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:45:26 GMT",
+      "ETag": "W/\"37d-1a22ed95b70\"",
+      "Content-Type": "application/xml",
+      "Content-Length": "893",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "path": "/",
+    "status": 200,
+    "robots": [
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=31536000",
+      "ETag": "\"17239dz7tuv11ir\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "48705",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "path": "/perfil/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "s-maxage=60, stale-while-revalidate=31535940",
+      "ETag": "\"olk1gdlf06eid\"",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "18859",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "path": "/producto/seo-missing-production-final-fixture",
+    "status": 404,
+    "robots": [
+      "noindex",
+      "index, follow"
+    ],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</_next/static/media/3f229d2a159704e7-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/6c596dfcddeca1e9-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/97ddec5cd61a081c-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/02cdd293deece880-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/2a5452852137757f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/bfe8c811ed1df969-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </imgs/iconos/comidas.png>; rel=preload; as=\"image\", </imgs/iconos/drinks.png>; rel=preload; as=\"image\", </imgs/iconos/moda.png>; rel=preload; as=\"image\", </imgs/iconos/tecnologia.png>; rel=preload; as=\"image\", </imgs/iconos/hogar.png>; rel=preload; as=\"image\", </imgs/iconos/belleza.png>; rel=preload; as=\"image\", </imgs/iconos/salud.png>; rel=preload; as=\"image\", </imgs/iconos/deportes.png>; rel=preload; as=\"image\", </imgs/iconos/mascotas.png>; rel=preload; as=\"image\", </imgs/iconos/libros.png>; rel=preload; as=\"image\", </_next/static/css/b5a57e71ddb412e2.css>; rel=preload; as=\"style\", </_next/static/css/9776e023ef03758d.css>; rel=preload; as=\"style\", </_next/static/css/9df3b2f1df5f86d7.css>; rel=preload; as=\"style\", </_next/static/css/80a1e91f11a02642.css>; rel=preload; as=\"style\", </_next/static/css/19374dd8c66a9f4c.css>; rel=preload; as=\"style\", </_next/static/css/07190037809044ed.css>; rel=preload; as=\"style\", </_next/static/css/8b7d179711c59696.css>; rel=preload; as=\"style\", </_next/static/css/b749f11f1e62932a.css>; rel=preload; as=\"style\", </_next/static/css/c957ad7e00227388.css>; rel=preload; as=\"style\", </_next/static/css/f0b3049609c8c2b7.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "Content-Type": "text/html; charset=utf-8",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close",
+      "Transfer-Encoding": "chunked"
+    }
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "path": "/robots.txt",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:11:37 GMT",
+      "ETag": "W/\"6de-1a22eba6542\"",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "Content-Length": "1758",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  },
+  {
+    "agent": "facebookexternalhit/1.1",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "robots": [],
+    "headers": {
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Mon, 30 Nov 2026 23:45:26 GMT",
+      "ETag": "W/\"37d-1a22ed95b70\"",
+      "Content-Type": "application/xml",
+      "Content-Length": "893",
+      "Vary": "Accept-Encoding",
+      "Date": "Mon, 30 Nov 2026 23:49:11 GMT",
+      "Connection": "close"
+    }
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/actions/perfil/getInfoPerfilSlugNegocio.ts",
+    "name": "getInfoPerfilBySlugNegocio"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/actions/productos/getNegocioProductsBySlug.ts",
+    "name": "getNegocioProductsBySlug"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/publicaciones/actions/getPublicaciones.ts",
+    "name": "getPublicacionesNegocio"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/perfil/actions/getConteosSecciones.ts",
+    "name": "getConteosSecciones"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/actions/catalogGroups/preloadProfileCatalog.ts",
+    "name": "preloadProfileCatalogData"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/actions/catalogGroups/getGroupProductsPublic.ts",
+    "name": "getGroupProductsPublic"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/actions/productos/getProductBySlug.ts",
+    "name": "getProductBySlug"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-candidate/runtime-candidate",
+    "relative": "src/resenas/actions/getResenasProductoTestimonio.ts",
+    "name": "getResenasProductoTestimonio"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/actions/perfil/getInfoPerfilSlugNegocio.ts",
+    "name": "getInfoPerfilBySlugNegocio"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/actions/productos/getNegocioProductsBySlug.ts",
+    "name": "getNegocioProductsBySlug"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/publicaciones/actions/getPublicaciones.ts",
+    "name": "getPublicacionesNegocio"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/perfil/actions/getConteosSecciones.ts",
+    "name": "getConteosSecciones"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/actions/catalogGroups/preloadProfileCatalog.ts",
+    "name": "preloadProfileCatalogData"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/actions/catalogGroups/getGroupProductsPublic.ts",
+    "name": "getGroupProductsPublic"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/actions/productos/getProductBySlug.ts",
+    "name": "getProductBySlug"
+  },
+  {
+    "runtime": "/tmp/myckeo-seo-v1-20261130/browser-baseline/runtime-candidate",
+    "relative": "src/resenas/actions/getResenasProductoTestimonio.ts",
+    "name": "getResenasProductoTestimonio"
+  },
+  {
+    "relative": "src/lib/prisma.ts",
+    "scope": "generateStaticParams SELECT fixture; all other database methods unavailable",
+    "productionChanges": false
+  },
+  {
+    "relative": "src/feed/componentes/FeedComponent.tsx",
+    "scope": "frozen FeedRenderer input only for visual comparison; not evidence of homepage SSR",
+    "productionChanges": false
+  },
+  {
+    "relative": "src/app/api/getServiciosBySlug/route.ts and src/app/api/productos/[slug]/route.ts",
+    "scope": "same public frozen read responses in both visual runtimes",
+    "productionChanges": false
+  }
+]

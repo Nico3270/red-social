@@ -10,6 +10,8 @@ import { DetallesProducto } from "@/ui/components/productos/DetallesProducto";
 import { ProductGridProduct } from "@/ui/components/productos/ProductGridProduct";
 import { ResponsiveSlideShow } from "@/ui/components/slideShow/ResponsiveSlideShow";
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { serializeJsonLd } from "@/lib/seo/structured-data";
 import { getResenasProductoTestimonio } from "@/resenas/actions/getResenasProductoTestimonio";
 import FeedResenasProducto from "@/resenas/componentes/FeedResenasProducto";
 import Link from "next/link";
@@ -35,19 +37,17 @@ function getSingleSearchParam(value?: string | string[]): string | null {
   return value ?? null;
 }
 
+async function getProductPageData(slug: string) {
+  const result = await getProductBySlug(slug);
+  if (result.ok && result.product) return { ...result, product: result.product };
+  if (result.message === "Producto no encontrado.") notFound();
+  throw new Error("No se pudo cargar el producto público");
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const result = await getProductBySlug(slug);
+  const result = await getProductPageData(slug);
   const siteUrl = (process.env.SITE_URL || "https://myckeo.com").replace(/\/$/, "");
-
-  if (!result.ok || !result.product) {
-    return {
-      title: "Producto no encontrado | Myckeo",
-      description:
-        "Lo sentimos, el producto solicitado no está disponible. Explora otros productos en nuestra plataforma.",
-      robots: "noindex, nofollow",
-    };
-  }
 
   const { product, nombreNegocio } = result;
   const renderableImages = product.imagenes?.filter(isRenderableImageSource) ?? [];
@@ -102,28 +102,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ProductPage({ params, searchParams }: Props) {
   const { slug } = await params;
   const resolvedSearchParams = await searchParams;
-  const result = await getProductBySlug(slug);
-
-  if (!result.ok) {
-    return (
-      <div className="sm:mt-40 p-4 text-center">
-        <h1 className="text-xl font-semibold text-red-600">
-          Se ha producido un error
-        </h1>
-        <p className="mt-2 text-gray-700">{result.message}</p>
-        <p>Por favor, verifica el slug del producto.</p>
-        <p>Si el problema persiste, contacta al soporte.</p>
-        {result.nombreNegocio && <p>Negocio: {result.nombreNegocio}</p>}
-        {result.telefonoNegocio && <p>Teléfono: {result.telefonoNegocio}</p>}
-      </div>
-    );
-  }
-
+  const result = await getProductPageData(slug);
   const { product, productosSimilares, telefonoNegocio, nombreNegocio } = result;
-
-  if (!product) {
-    return <h1 className="sm:mt-40 text-center">No hay producto</h1>;
-  }
 
   const origin = getSingleSearchParam(resolvedSearchParams.from);
   const originGroupSlug = getSingleSearchParam(resolvedSearchParams.group);
@@ -201,7 +181,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
       {/* 🧾 Datos estructurados para Google */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
 
       {catalogReturnHref && (
