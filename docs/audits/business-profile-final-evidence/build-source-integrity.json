@@ -1,0 +1,9 @@
+{
+  "allSourceFilesIdentical": true,
+  "sourceFileCount": 644,
+  "keyHashes": {
+    "src/hooks/useActiveHorizontalItem.ts": "4cf83a1897223e34c1ba7b4d25b33ab1ca3d3df81f861a11ac91362ccfedd291",
+    "src/perfil/componentes/BusinessGuideSocialTeaser.tsx": "6fdd3ee1e6b66f52740d0e1d6a6da347b16e2c96ab33c09d1fd9b60c79c2794f",
+    "src/ui/components/perfil-usuario-header/PerfilUsuarioHeader.tsx": "c8411e5c6be34812b702bea86da6869774df667938feda1204f528564044e624"
+  }
+}

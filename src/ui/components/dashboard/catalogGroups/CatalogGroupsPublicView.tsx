@@ -7,6 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 import type { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
 import {
   reportOperationalError,
@@ -102,6 +103,8 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
   const [, setLoadingGroups] = useState<Set<string>>(new Set());
   const previousGroupIdRef = useRef<string | null>(null);
   const reportedGroupIdRef = useRef<string | null | undefined>(undefined);
+  const groupRailRef = useActiveHorizontalItem(selectedGroupId);
+  const subgroupRailRef = useActiveHorizontalItem(selectedSubgroupId);
 
   const currentGroupId = useMemo(
     () => selectedSubgroupId ?? selectedGroupId,
@@ -280,7 +283,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
       data-testid="catalog-groups-public-view"
     >
       <section className="space-y-1.5">
-        <div className="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
+        <div ref={groupRailRef} className="flex gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
           {(selectedGroupId || selectedSubgroupId) && (
             <button
               type="button"
@@ -337,7 +340,7 @@ const CatalogGroupsPublicView: React.FC<CatalogGroupsPublicViewProps> = ({
         </div>
 
         {selectedRootGroup && selectedRootGroup.children.length > 0 && (
-          <div className="flex gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/80 p-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
+          <div ref={subgroupRailRef} className="flex gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/80 p-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
             {selectedRootGroup.children.map((subgroup) => {
               const isSubSelected =
                 selectedSubgroupId === subgroup.id &&

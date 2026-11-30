@@ -1,0 +1,57 @@
+[
+  {
+    "worktree": "/home/nico/red-social",
+    "head": "d6b5bd9dcbab70c8f1f9f0470ca0fddc4e606549",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-business-entry-20261125",
+    "head": "058d13329ba6a81414e140a33d08cb50475d009b",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-centered-desktop-final-20261125",
+    "head": "89f2741578ec666fbcdcabb1e1d23126b5609f31",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-centered-feed-20261125",
+    "head": "d98e40984a9574b0aa2ecdcc9ab6d816c476c94c",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-desktop-feed-20261125",
+    "head": "8ce16bc7779f846c386483a7d145369b51d8e461",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v1-20261125",
+    "head": "251f29501891a6896d85dbbb0f4d4d95ab151ded",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-20261126",
+    "head": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-device-qa-20261126",
+    "head": "6dea33f7188bf638bf7dd4b620a6305f9f1353e4",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-mobile-premium-v2-main-integration-20261126",
+    "head": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-public-candidate-20261125",
+    "head": "65f5f14c4f9f0abfa9f48cd58cec0759f1334b2d",
+    "unchanged": true
+  },
+  {
+    "worktree": "/home/nico/worktrees/myckeo-public-main-integration-20261125",
+    "head": "89f2741578ec666fbcdcabb1e1d23126b5609f31",
+    "unchanged": true
+  }
+]

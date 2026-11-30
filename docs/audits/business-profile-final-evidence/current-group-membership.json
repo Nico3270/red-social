@@ -1,0 +1,49 @@
+[
+  {
+    "group": "Platos Fuertes",
+    "id": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+    "status": 200,
+    "productIds": [
+      "d33e6a58-1443-412a-90c0-bf7d68ba24cf",
+      "f870d6c5-7813-46b3-9809-655bb1db605c",
+      "77d14ce8-363e-4816-9484-ed7c6456f98b"
+    ],
+    "unchanged": true
+  },
+  {
+    "group": "Bebidas",
+    "id": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+    "status": 200,
+    "productIds": [
+      "b063a2db-c6aa-4153-8214-34b393a93600",
+      "7c167009-2995-4fa5-8bb7-5004d1eadea5",
+      "07ef6c82-0475-4f74-8248-6ff1d4941d68"
+    ],
+    "unchanged": true
+  },
+  {
+    "group": "Postres",
+    "id": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+    "status": 200,
+    "productIds": [
+      "07ef6c82-0475-4f74-8248-6ff1d4941d68",
+      "5ee0be8d-ed2c-4f90-9afc-628c8c796e28",
+      "a14409b0-3f1a-4a23-aa34-4f5102e9820a",
+      "f849739f-593d-4c13-86e3-d2072b929cd4",
+      "63cdfdd0-a5cf-4da7-932b-1bbb874615f6"
+    ],
+    "unchanged": true
+  },
+  {
+    "group": "Entradas",
+    "id": "eac4933c-ceae-4059-97da-34884799ac38",
+    "status": 200,
+    "productIds": [
+      "43cbdf39-2c15-41b7-a733-5945d04c4615",
+      "31b18ab8-264d-48e0-a4a0-0385ed990eeb",
+      "40dc41e6-c33f-4d9d-bd66-36d86f73ca13",
+      "07ef6c82-0475-4f74-8248-6ff1d4941d68"
+    ],
+    "unchanged": true
+  }
+]

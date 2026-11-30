@@ -18,6 +18,7 @@ import { useDiscoveryCategorySlot } from "@/ui/components/menu-section-bar/Disco
 import { distributeDesktopDiscovery, type DesktopDiscoveryPlan } from "@/feed/desktopDiscovery";
 import desktop from "./desktopDiscovery.module.css";
 import mobile from "./mobileFeed.module.css";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 import { groupFeedByLocation, getFeedItemTier } from "@/feed/geography";
 import productModules from "./feedProductModules.module.css";
 
@@ -279,6 +280,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
   productActionLayout = "separate",
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const tabsRailRef = useActiveHorizontalItem(activeTab);
   const [mounted, setMounted] = useState(false);
   const [isLayoutReady, setIsLayoutReady] = useState(false);
   const isCategoryFeed = discoveryContext === "category";
@@ -860,6 +862,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
       <div data-discovery-navigation={centeredHome || undefined} className={desktop.navigation}>
       {centeredHome && <h2 className={desktop.navigationTitle}>Explorar</h2>}
       <motion.div
+        ref={tabsRailRef}
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.3 }}

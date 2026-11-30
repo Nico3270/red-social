@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "approved",
+    "width": 320,
+    "scrollWidth": 340
+  },
+  {
+    "phase": "final",
+    "width": 320,
+    "scrollWidth": 320
+  }
+]

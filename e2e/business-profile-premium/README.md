@@ -37,3 +37,13 @@ El comparador usa las mismas fotografías públicas y relaciones en ambas versio
 La validación del build se realiza aparte en el worktree funcional con PostgreSQL local desechable, claves temporales y HTTP externo bloqueado; nunca con `.env` de producción. No se ejecuta `smoke:fixtures` ni se repite la matriz SQL histórica.
 
 Los teléfonos y direcciones de los escenarios sintéticos son datos de ejemplo, no destinos para contactar. `PROFILE_REVIEW_PORT` permite validar una copia en otro puerto local.
+
+## Candidata final
+
+`prepare-runtime.cjs --approved` exporta el Premium aprobado `ddb475c` en el puerto 3472, para comparar la navegación antes de la corrección. La referencia publicada sigue siendo 3470 y la candidata 3471. Ejecutar siempre con `PROFILE_REVIEW_DIR` fuera del worktree.
+
+`rails.spec.cjs` cubre 320, 360, 390, 430, 768, 769, 1440 y 1920 px: selección por pulsación, URLs, historial, CTA interno, foco, teclado, resize y movimiento reducido. También comprueba filtros `section` y ambos modos de catálogo con subgrupos sintéticos. La referencia real no tiene subgrupos; las cookies `profile-review-subgroups` y `profile-review-generic` solo seleccionan fixtures en la copia temporal y mantienen ese escenario al cambiar de URL. No existen en la aplicación.
+
+La corrección de Inicio conserva `tab=inicio` al navegar: la URL sin parámetros mantiene su entrada comercial predeterminada. La selección actual se lee desde `useSearchParams`, incluyendo atrás/adelante sin depender de props de servidor cacheadas. El hook de visibilidad solo mueve el scroll horizontal del contenedor, antes de pintar; no cambia foco ni geometría.
+
+El caché local `/test-results/business-profile-premium/` está ignorado y se conserva. Los resultados revisables finales y las capturas se guardan aparte en `docs/audits/business-profile-final-evidence`.

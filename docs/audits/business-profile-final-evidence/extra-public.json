@@ -1,0 +1,17 @@
+{
+  "ogImage": {
+    "url": "https://res.cloudinary.com/dkfsejtx9/image/upload/v1758509405/red-social/qvlzyyjhkarekmunt9qx.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 2251525,
+    "width": 1536,
+    "height": 768
+  },
+  "anonymousRegistration": {
+    "requested": "https://myckeo.com/config/completePerfil?negocio=1",
+    "finalURL": "https://myckeo.com/auth/new-account?tipo=negocio",
+    "status": 200
+  },
+  "physicalSharePreviewVerified": false,
+  "externalMessagesSent": 0
+}

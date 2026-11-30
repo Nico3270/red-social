@@ -1,0 +1,121 @@
+{
+  "result": "MYCKEO_BUSINESS_PROFILE_FINAL_RELEASE_CANDIDATE_READY",
+  "date": "2026-11-30",
+  "decision": "GO for integration into verified production base; no publication performed",
+  "productionSHA": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+  "deployment": "dpl_ECUkgMV6BQEBmuQaj8mVaxSqYb5c",
+  "approvedPremiumSHA": "ddb475c76dce548a3f2e23adaa87349615e0193e",
+  "userCommit": "d6b5bd9dcbab70c8f1f9f0470ca0fddc4e606549",
+  "userCommitBranch": "feat/premium-product-form-navigation",
+  "userCommitPublished": false,
+  "branch": "prototype/business-profile-conversion-premium-v1-20261126",
+  "worktree": "/home/nico/worktrees/myckeo-business-profile-premium-v1-20261126",
+  "finalSHA": "See revision.json in portable ZIP and delivery; committed report cannot embed its own commit SHA",
+  "unitTestsPassed": 84,
+  "browserTestsPassed": 35,
+  "browserTestsFailed": 0,
+  "browserNavigationCases": 21,
+  "feedViewportCases": 8,
+  "widths": [
+    320,
+    360,
+    390,
+    430,
+    768,
+    769,
+    1440,
+    1920
+  ],
+  "lint": "PASS; inherited _body warning",
+  "typecheck": "PASS",
+  "build": "PASS; Next production build, existing generated client, disposable empty PostgreSQL, egress blocked",
+  "buildSourceIntegrity": {
+    "allSourceFilesIdentical": true,
+    "sourceFileCount": 644,
+    "keyHashes": {
+      "src/hooks/useActiveHorizontalItem.ts": "4cf83a1897223e34c1ba7b4d25b33ab1ca3d3df81f861a11ac91362ccfedd291",
+      "src/perfil/componentes/BusinessGuideSocialTeaser.tsx": "6fdd3ee1e6b66f52740d0e1d6a6da347b16e2c96ab33c09d1fd9b60c79c2794f",
+      "src/ui/components/perfil-usuario-header/PerfilUsuarioHeader.tsx": "c8411e5c6be34812b702bea86da6869774df667938feda1204f528564044e624"
+    }
+  },
+  "profileMetadataByteIdenticalToProduction": true,
+  "header390And1440PngByteIdenticalToApproved": true,
+  "desktopFeed1440PixelIdentical": true,
+  "feedCardsTargetsAndGeographyUnchanged": true,
+  "inventory": {
+    "source": "Current public GETs + SSR flight data, 2026-11-30",
+    "total": 19,
+    "fourGroupsUnchanged": true,
+    "inventoryIdsUnchanged": true,
+    "pricesVariantsSectionsUnchanged": true,
+    "outsideGroups": [
+      "Pollo en Salsa Criolla",
+      "Mojarra Frita",
+      "Chuleta de pollo apanada",
+      "Bandeja de carnes mixta especial 1",
+      "Pollo Asado Boyacense",
+      "Salchipapa colombiano"
+    ],
+    "sectionIds": [
+      "s10",
+      "s11",
+      "s12",
+      "s125",
+      "s13",
+      "s19",
+      "s21",
+      "s62",
+      "s66",
+      "s67",
+      "s79",
+      "s8"
+    ],
+    "currentGroupMembershipsAndOrderUnchanged": true
+  },
+  "publications": {
+    "publications": 28,
+    "initialAndContinuationIdsUnchanged": true,
+    "reviewsInInitialSnapshot": [
+      "cmga4f9zn000j43orzy81o6bm",
+      "cmga1sipx000f43or691h0bt0",
+      "cmga1rred000b43orhjfl61hh",
+      "cmga1r21w000743or4x824nsf",
+      "cmga1qf3t000143or68yyssiz",
+      "cmg8xpm16000143n02v9qeaty"
+    ]
+  },
+  "previousApprovedMatricesUnchanged": true,
+  "otherWorktreesPreserved": true,
+  "ownReviewServersStopped": true,
+  "ownPostgresStopped": true,
+  "realOwnerLogin": "NOT TESTED; synthetic session presentation and unchanged server contracts",
+  "physicalDevices": "NOT TESTED",
+  "nativeShareOSSheet": "NOT TESTED; native API branch simulated, manual fallback tested",
+  "remoteDataWrites": false,
+  "pushed": false,
+  "merged": false,
+  "deployed": false,
+  "editorialCorrectionsApplied": false,
+  "seoRewriteApplied": false,
+  "blackCircle": "Not reproduced in clean public browser; exact external origin not established",
+  "pendingIndependent": [
+    "Owner-authorized name, carousel, delivery text and Instagram corrections",
+    "SEO: blocked /_next/ assets and client-only homepage discovery; Search Console inspection",
+    "Physical iOS/Android, actual owner login and OS share sheet acceptance"
+  ],
+  "treeStatus": "Checked after local commit and recorded in revision.json",
+  "browserRunTrace": {
+    "mainMatrixPassed": 34,
+    "mainMatrixFailedBeforeLastFix": 1,
+    "lastFix": "Observe neighbour border boxes, including padding changes",
+    "focusedFinalRerunPassed": 1,
+    "consolidatedFinalScenariosPassed": 35
+  },
+  "comparisonPairs": 32,
+  "offlineGallery": {
+    "imagesLoaded": 66,
+    "articles": 33,
+    "externalRequests": 0,
+    "errors": []
+  }
+}

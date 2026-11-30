@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 e2e/business-profile-premium/rails.spec.cjs:65:1 › resize, desplazamiento manual, teclado, foco y movimiento reducido (14.6s)
+
+  1 passed (15.7s)

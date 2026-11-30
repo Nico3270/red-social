@@ -16,7 +16,7 @@ test.afterAll(() =>
   fs.writeFileSync(
     path.join(
       review,
-      process.env.PROFILE_RESULT_FILE || "functional-results.json",
+      process.env.PROFILE_PARALLEL_RESULTS ? `functional-results-${process.pid}.json` : process.env.PROFILE_RESULT_FILE || "functional-results.json",
     ),
     JSON.stringify(records, null, 2) + "\n",
   ),

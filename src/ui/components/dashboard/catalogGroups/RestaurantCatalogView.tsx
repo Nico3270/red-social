@@ -7,6 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 import type { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
 import {
   reportOperationalError,
@@ -103,6 +104,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
   const [loadingGroups, setLoadingGroups] = useState<Set<string>>(new Set());
   const previousGroupIdRef = useRef<string | null>(null);
   const reportedGroupIdRef = useRef<string | null | undefined>(undefined);
+  const subgroupRailRef = useActiveHorizontalItem(selectedSubgroupId);
 
   const currentGroupId = useMemo(
     () => selectedSubgroupId ?? selectedGroupId,
@@ -315,7 +317,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
         <div className="border-b border-slate-200/80 bg-white/88 backdrop-blur-xl">
           <div className="mx-auto w-full max-w-[1560px] px-4 py-1.5 sm:px-6 lg:px-8 2xl:px-10">
             <div className="rounded-xl border border-slate-200 bg-slate-50/80 p-1">
-              <div className="flex gap-1.5 overflow-x-auto pb-1 md:flex-wrap md:justify-center md:overflow-visible">
+              <div ref={subgroupRailRef} className="flex gap-1.5 overflow-x-auto pb-1 md:flex-wrap md:justify-center md:overflow-visible">
                 {subgroups.map((subgroup) => {
                   const isSelected = selectedSubgroupId === subgroup.id;
 
@@ -323,6 +325,7 @@ const RestaurantCatalogView: React.FC<RestaurantCatalogViewProps> = ({
                     <button
                       key={subgroup.id}
                       type="button"
+                      aria-pressed={isSelected}
                       onClick={() => {
                         if (selectedSubgroupId === subgroup.id) {
                           return;

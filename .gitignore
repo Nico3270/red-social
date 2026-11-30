@@ -14,6 +14,7 @@
 /coverage
 /playwright-report
 /test-results/playwright
+/test-results/business-profile-premium/
 
 # next.js
 /.next/

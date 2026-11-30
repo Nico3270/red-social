@@ -1,0 +1,76 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 769,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "cardsAndCommercialTargetsUnchanged": true,
+      "geographyUnchanged": true,
+      "selectedTabsFullyVisible": true,
+      "overflow": false
+    }
+  ],
+  "desktop1440PixelIdentical": true,
+  "desktopDifferentPixels": 0,
+  "desktopDifferenceBounds": [
+    1440,
+    900,
+    -1,
+    -1
+  ],
+  "header": {
+    "390": {
+      "pngByteIdentical": true
+    },
+    "1440": {
+      "pngByteIdentical": true
+    }
+  }
+}

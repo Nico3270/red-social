@@ -217,7 +217,7 @@ async function settled(p) {
     ]),
   );
 }
-async function open(p, base, query = "", business = slug) {
+async function open(p, base, query = "", business = slug, { waitForMedia = true } = {}) {
   const r = await p.goto(`${base}/perfil/${business}${query}`, {
     waitUntil: "domcontentloaded",
     timeout: 120000,
@@ -237,7 +237,7 @@ async function open(p, base, query = "", business = slug) {
           .querySelector("[data-business-profile]")
           ?.style.getPropertyValue("--business-profile-sticky-offset"),
     );
-  await settled(p);
+  if (waitForMedia) await settled(p);
   await p.addStyleTag({
     content: "nextjs-portal { display: none !important; }",
   });

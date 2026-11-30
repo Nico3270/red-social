@@ -63,7 +63,7 @@ export function BusinessGuideSocialTeaser({ teaser }: Props) {
           {teaser.description}
         </p>
 
-        <div className="mt-2 flex items-center justify-between gap-3">
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
           <span className="text-[11px] font-medium text-slate-500">
             {teaser.meta}
           </span>

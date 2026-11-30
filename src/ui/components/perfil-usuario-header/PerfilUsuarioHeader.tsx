@@ -8,6 +8,7 @@ import React, {
   useState,
 } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 import {
   FaRegNewspaper,
   FaStore,
@@ -154,11 +155,12 @@ export default function PerfilUsuarioHeader({
   informacionNegocio,
   resumenPerfil,
   catalogPreloadData,
-  initialTab,
 }: Props) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  // History can update the URL before cached server props are replaced.
+  const tabFromUrl = searchParams.get("tab") ?? undefined;
   const groupSlugFromUrl = searchParams.get("group") ?? undefined;
   const sectionSlugFromUrl = searchParams.get("section");
   const navigationMode = catalogPreloadData?.navigationMode || "traditional";
@@ -170,7 +172,7 @@ export default function PerfilUsuarioHeader({
     [catalogPreloadData?.catalogGroupsTree],
   );
   const shouldDefaultToProducts = useMemo(() => {
-    if (initialTab) {
+    if (tabFromUrl) {
       return false;
     }
 
@@ -196,7 +198,7 @@ export default function PerfilUsuarioHeader({
     catalogPreloadData?.catalogGroupsTree,
     catalogPreloadData?.hasCatalogGroups,
     catalogPreloadData?.isRestaurantMenuMode,
-    initialTab,
+    tabFromUrl,
     productos.length,
     resumenPerfil?.productos,
     resumenPerfil?.publicaciones,
@@ -205,12 +207,12 @@ export default function PerfilUsuarioHeader({
   ]);
   const requestedTab = useMemo(
     () =>
-      ((initialTab
-        ? urlParamToTab(initialTab)
+      ((tabFromUrl
+        ? urlParamToTab(tabFromUrl)
         : shouldDefaultToProducts
           ? "Productos"
           : activeTabComponent) as ProfileTab) || "Inicio",
-    [activeTabComponent, initialTab, shouldDefaultToProducts],
+    [activeTabComponent, tabFromUrl, shouldDefaultToProducts],
   );
   const requestedGroupIdFromUrl = useMemo(
     () => resolveGroupSlugToIdInTree(groupSlugFromUrl, catalogGroupsTree),
@@ -478,15 +480,17 @@ export default function PerfilUsuarioHeader({
             ? selectedGroupNodeFromNav?.slug
             : undefined;
 
+        const nextUrl = buildProfileUrl(
+          informacionNegocio.slugNegocio,
+          tab,
+          groupSlug,
+          tab === "Productos"
+            ? (resolveSectionIdToSlug(retainedSectionId) ?? undefined)
+            : undefined,
+        );
+        // A bare URL defaults to the menu; preserve an explicit Inicio intent.
         navigateToProfileUrl(
-          buildProfileUrl(
-            informacionNegocio.slugNegocio,
-            tab,
-            groupSlug,
-            tab === "Productos"
-              ? (resolveSectionIdToSlug(retainedSectionId) ?? undefined)
-              : undefined,
-          ),
+          tab === "Inicio" ? `${nextUrl}?tab=inicio` : nextUrl,
           "push",
         );
         trackAnalyticsEvent({
@@ -597,7 +601,7 @@ export default function PerfilUsuarioHeader({
       groupSlug: resolvedGroupNode.slug,
       groupName: resolvedGroupNode.nombre ?? "",
       urlParams: {
-        tab: initialTab ?? "",
+        tab: tabFromUrl ?? "",
         group: groupSlugFromUrl,
       },
     });
@@ -606,7 +610,7 @@ export default function PerfilUsuarioHeader({
     analyticsNavigationMode,
     informacionNegocio?.slugNegocio,
     groupSlugFromUrl,
-    initialTab,
+    tabFromUrl,
     resolvedGroupNode,
   ]);
 
@@ -716,6 +720,7 @@ export default function PerfilUsuarioHeader({
     }
   }, [activeTab, tabs]);
   const profileRef = useRef<HTMLDivElement>(null);
+  const tabsRailRef = useActiveHorizontalItem(activeTab);
   // Observe the existing global header, including its desktop categories. Do not
   // alter shared navigation; the menu rail belongs below its actual fixed edge.
   useEffect(() => {
@@ -769,7 +774,7 @@ export default function PerfilUsuarioHeader({
         />
       )}
       <div className={premium.body}>
-        <nav className={premium.tabs} aria-label="Contenido del negocio">
+        <nav ref={tabsRailRef} className={premium.tabs} aria-label="Contenido del negocio">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.name;
             const label =

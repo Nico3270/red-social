@@ -1,0 +1,46 @@
+[
+  {
+    "name": "db-prepare",
+    "code": 0
+  },
+  {
+    "name": "unit",
+    "code": 0
+  },
+  {
+    "name": "lint",
+    "code": 0
+  },
+  {
+    "name": "build",
+    "code": 0
+  },
+  {
+    "name": "typecheck",
+    "code": 0
+  },
+  {
+    "name": "build",
+    "code": 0
+  },
+  {
+    "name": "typecheck",
+    "code": 0
+  },
+  {
+    "name": "build",
+    "code": 0
+  },
+  {
+    "name": "typecheck",
+    "code": 0
+  },
+  {
+    "name": "build",
+    "code": 0
+  },
+  {
+    "name": "typecheck",
+    "code": 0
+  }
+]

@@ -9,6 +9,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 
 interface GroupNavItem {
   id: string;
@@ -32,6 +33,7 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
   onClearSelection,
   isLoading = false,
 }) => {
+  const railRef = useActiveHorizontalItem(selectedGroupId);
   if (isLoading && groups.length === 0) {
     return (
       <div className="sticky top-0 z-10 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
@@ -57,7 +59,7 @@ export const RestaurantGroupNav: React.FC<RestaurantGroupNavProps> = ({
       aria-busy={isLoading}
     >
       <div className="mx-auto w-full max-w-[1560px] px-4 py-1.5 sm:px-6 lg:px-8 2xl:px-10">
-        <div className="flex gap-1.5 overflow-x-auto pb-1 md:flex-wrap md:justify-center md:overflow-visible">
+        <div ref={railRef} className="flex gap-1.5 overflow-x-auto pb-1 md:flex-wrap md:justify-center md:overflow-visible">
           {onClearSelection && (
             <button
               type="button"

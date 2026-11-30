@@ -1,0 +1,30 @@
+{
+  "source": "Current public GETs + SSR flight data, 2026-11-30",
+  "total": 19,
+  "fourGroupsUnchanged": true,
+  "inventoryIdsUnchanged": true,
+  "pricesVariantsSectionsUnchanged": true,
+  "outsideGroups": [
+    "Pollo en Salsa Criolla",
+    "Mojarra Frita",
+    "Chuleta de pollo apanada",
+    "Bandeja de carnes mixta especial 1",
+    "Pollo Asado Boyacense",
+    "Salchipapa colombiano"
+  ],
+  "sectionIds": [
+    "s10",
+    "s11",
+    "s12",
+    "s125",
+    "s13",
+    "s19",
+    "s21",
+    "s62",
+    "s66",
+    "s67",
+    "s79",
+    "s8"
+  ],
+  "currentGroupMembershipsAndOrderUnchanged": true
+}

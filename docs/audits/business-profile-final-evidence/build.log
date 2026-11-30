@@ -1,0 +1,161 @@
+   ▲ Next.js 15.5.9
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 24.2s
+   Linting and checking validity of types ...
+
+./src/app/activar/ActivationBootstrap.test.tsx
+347:21  Warning: '_body' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+[Upstash Redis] Unable to find environment variable: `UPSTASH_REDIS_REST_URL`
+[Upstash Redis] Unable to find environment variable: `UPSTASH_REDIS_REST_TOKEN`
+[Upstash Redis] The 'url' property is missing or undefined in your Redis config.
+[Upstash Redis] The 'token' property is missing or undefined in your Redis config.
+   Generating static pages (0/62) ...
+   Generating static pages (15/62)
+[Upstash Redis] Unable to find environment variable: `UPSTASH_REDIS_REST_URL`
+[Upstash Redis] Unable to find environment variable: `UPSTASH_REDIS_REST_TOKEN`
+[Upstash Redis] The 'url' property is missing or undefined in your Redis config.
+[Upstash Redis] The 'token' property is missing or undefined in your Redis config.
+   Generating static pages (30/62)
+   Generating static pages (46/62)
+ ✓ Generating static pages (62/62)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                          Size  First Load JS
+┌ ○ /                                               188 B         275 kB
+├ ○ /_not-found                                     405 B         104 kB
+├ ƒ /[categoria]                                    188 B         275 kB
+├ ƒ /[categoria]/[seccion]/[slug]                  2.8 kB         351 kB
+├ ƒ /activar                                      11.5 kB         120 kB
+├ ƒ /address                                      10.6 kB         274 kB
+├ ƒ /address/[slug]                               11.2 kB         275 kB
+├ ○ /admin/eventos                                3.96 kB         187 kB
+├ ƒ /api/account-activation/bootstrap               291 B         104 kB
+├ ƒ /api/asistente                                  291 B         104 kB
+├ ƒ /api/auth/[...nextauth]                         291 B         104 kB
+├ ƒ /api/auth/forgot-password                       291 B         104 kB
+├ ƒ /api/auth/refresh-session                       291 B         104 kB
+├ ƒ /api/auth/register                              291 B         104 kB
+├ ƒ /api/auth/updateScores/[id]                     291 B         104 kB
+├ ƒ /api/brevo/sync                                 291 B         104 kB
+├ ƒ /api/business/description/[phone]               291 B         104 kB
+├ ƒ /api/business/direccion/[phone]                 291 B         104 kB
+├ ƒ /api/business/facebook/[phone]                  291 B         104 kB
+├ ƒ /api/business/fotoperfil/[phone]                291 B         104 kB
+├ ƒ /api/business/fotoportada/[phone]               291 B         104 kB
+├ ƒ /api/business/instagram/[phone]                 291 B         104 kB
+├ ƒ /api/business/nombre/[phone]                    291 B         104 kB
+├ ƒ /api/business/sitioweb/[phone]                  291 B         104 kB
+├ ƒ /api/business/tiktok/[phone]                    291 B         104 kB
+├ ƒ /api/business/twitter/[phone]                   291 B         104 kB
+├ ƒ /api/business/ubicacion/[phone]                 291 B         104 kB
+├ ƒ /api/business/youtube/[phone]                   291 B         104 kB
+├ ƒ /api/cloudinary/delete                          291 B         104 kB
+├ ƒ /api/cloudinary/upload-authorization            291 B         104 kB
+├ ƒ /api/comentarios/[publicacionId]                291 B         104 kB
+├ ƒ /api/deleteOrder/[id]                           291 B         104 kB
+├ ƒ /api/editarOrder/[id]                           291 B         104 kB
+├ ƒ /api/eliminarServicio                           291 B         104 kB
+├ ƒ /api/eliminarTransaccion/[id]                   291 B         104 kB
+├ ƒ /api/getServiciosBySlug                         291 B         104 kB
+├ ƒ /api/getServiciosNegocio                        291 B         104 kB
+├ ƒ /api/internal/onboarding/claim                  291 B         104 kB
+├ ƒ /api/internal/onboarding/provision              291 B         104 kB
+├ ƒ /api/negocio                                    291 B         104 kB
+├ ƒ /api/negocios/[slug]                            291 B         104 kB
+├ ƒ /api/order/[id]                                 291 B         104 kB
+├ ƒ /api/orders                                     291 B         104 kB
+├ ƒ /api/placeholder                                291 B         104 kB
+├ ƒ /api/productos/[slug]                           291 B         104 kB
+├ ƒ /api/productosNegocio                           291 B         104 kB
+├ ƒ /api/productosTransacciones                     291 B         104 kB
+├ ƒ /api/products/create                            291 B         104 kB
+├ ƒ /api/products/list/[phone]                      291 B         104 kB
+├ ƒ /api/products/update/[id]                       291 B         104 kB
+├ ƒ /api/publicaciones/[slug]                       291 B         104 kB
+├ ƒ /api/resenas/[id]                               291 B         104 kB
+├ ƒ /api/resenasPrueba/[id]                         291 B         104 kB
+├ ƒ /api/reservasConfig                             291 B         104 kB
+├ ƒ /api/reservasConfigUser                         291 B         104 kB
+├ ƒ /api/resumenTransaccion/[id]                    291 B         104 kB
+├ ƒ /api/search                                     291 B         104 kB
+├ ƒ /api/summary/[publicacionId]                    291 B         104 kB
+├ ƒ /api/transacciones                              291 B         104 kB
+├ ƒ /api/transaccionesExcel                         291 B         104 kB
+├ ƒ /api/usuario/email/[phone]                      291 B         104 kB
+├ ƒ /api/usuario/fecha-nacimiento/[phone]           291 B         104 kB
+├ ƒ /api/usuario/fotoperfil/[phone]                 291 B         104 kB
+├ ƒ /api/usuario/genero/[phone]                     291 B         104 kB
+├ ƒ /api/usuario/nombre/[phone]                     291 B         104 kB
+├ ƒ /auth/forgot-password                         2.17 kB         170 kB
+├ ƒ /auth/login                                    3.7 kB         135 kB
+├ ƒ /auth/new-account                               52 kB         293 kB
+├ ƒ /auth/reset-password/[token]                  3.79 kB         173 kB
+├ ƒ /carro                                          431 B         173 kB
+├ ○ /carrusel                                     10.7 kB         253 kB
+├ ƒ /category/[slug]                                188 B         275 kB
+├ ƒ /checkout                                     7.35 kB         233 kB
+├ ƒ /checkout/[slug]                              6.99 kB         233 kB
+├ ƒ /config/completePerfil                          291 B         104 kB
+├ ○ /contacto                                       291 B         104 kB
+├ ƒ /crear_negocio/[id]                             11 kB         210 kB
+├ ƒ /dashboard                                    12.8 kB         219 kB
+├ ƒ /dashboard/carrusel                           5.18 kB         277 kB
+├ ƒ /dashboard/crear-publicacion                  12.6 kB         309 kB
+├ ƒ /dashboard/editar-perfil                      58.9 kB         366 kB
+├ ƒ /dashboard/editar-usuario                     13.9 kB         146 kB
+├ ƒ /dashboard/encuestas                          2.25 kB         163 kB
+├ ƒ /dashboard/encuestas/crear                    2.25 kB         163 kB
+├ ƒ /dashboard/orders                               25 kB         295 kB
+├ ƒ /dashboard/orders/address                     12.7 kB         207 kB
+├ ƒ /dashboard/orders/checkout                    8.95 kB         210 kB
+├ ƒ /dashboard/orders/crear                       5.77 kB         203 kB
+├ ƒ /dashboard/organizacion-catalogo              12.6 kB         136 kB
+├ ƒ /dashboard/perfil                               291 B         104 kB
+├ ƒ /dashboard/productos                          8.35 kB         219 kB
+├ ƒ /dashboard/productos/modificar_producto/[id]  8.25 kB         289 kB
+├ ƒ /dashboard/productos/nuevo_producto             13 kB         298 kB
+├ ƒ /dashboard/qr                                 53.9 kB         199 kB
+├ ƒ /dashboard/reservas                           17.1 kB         242 kB
+├ ƒ /dashboard/reservas/crear                     2.79 kB         135 kB
+├ ƒ /dashboard/servicios                          5.32 kB         345 kB
+├ ƒ /dashboard/servicios/crear                      245 B         340 kB
+├ ƒ /dashboard/transacciones                       4.4 kB         156 kB
+├ ƒ /dashboard/transaccioneslista                  165 kB         485 kB
+├ ○ /empty                                          182 B         112 kB
+├ ƒ /encuestas/[slug]                             8.83 kB         189 kB
+├ ƒ /favoritos                                    4.55 kB         172 kB
+├ ○ /inicio                                         291 B         104 kB
+├ ƒ /myckeoAdmin                                    179 B         107 kB
+├ ƒ /myckeoAdmin/crearProductos                   21.7 kB         204 kB
+├ ƒ /myckeoAdmin/editar/[slug]                    14.2 kB         195 kB
+├ ƒ /myckeoAdmin/negocios                         6.26 kB         113 kB
+├ ƒ /myckeoAdmin/organizar/[slug]                 13.8 kB         126 kB
+├ ƒ /myckeoAdmin/productos/[slug]                 4.65 kB         131 kB
+├ ƒ /not_authorized                                 182 B         112 kB
+├ ƒ /perfil                                         199 B         343 kB
+├ ● /perfil/[slug]                                  199 B         343 kB
+├ ○ /pitch                                         154 kB         334 kB
+├ ○ /politica-cookies                               179 B         107 kB
+├ ○ /politica-privacidad                            179 B         107 kB
+├ ○ /politica-publicidad                            179 B         107 kB
+├ ƒ /producto/[slug]                              14.1 kB         363 kB
+├ ƒ /reservas/[slug]                              6.54 kB         209 kB
+├ ƒ /reservas/eliminar/[id]                         291 B         104 kB
+├ ƒ /reservas/gestionar                           2.53 kB         121 kB
+├ ƒ /reservas/gestionar/[token]                     291 B         104 kB
+├ ƒ /seccion/[slug]                                 291 B         104 kB
+└ ○ /terminos-servicio                              179 B         107 kB
++ First Load JS shared by all                      104 kB
+  ├ chunks/6777-9508430fb5a18f7e.js               46.2 kB
+  ├ chunks/ea753055-50562d8a66d577ac.js           54.2 kB
+  └ other shared chunks (total)                   3.27 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand

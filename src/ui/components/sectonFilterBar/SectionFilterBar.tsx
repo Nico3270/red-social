@@ -13,6 +13,7 @@ import { initialData } from "@/seed/seed";
 import { ProductGridProduct } from "../productos/ProductGridProduct";
 import useSWRInfinite from "swr/infinite";
 import Image from "next/image";
+import { useActiveHorizontalItem } from "@/hooks/useActiveHorizontalItem";
 import type { ProductGuideExploreContext } from "@/perfil/guide/business-guide.types";
 import type { EventSource, NavigationMode } from "@/analytics/events";
 import { resolveSectionIdToSlug } from "@/perfil/helpers/catalog-section-url";
@@ -60,8 +61,9 @@ export const ProductGridWithSectionFilter = ({
 }: Props) => {
   const [filtersOpen, setFiltersOpen] = useState(Boolean(initialSectionId));
   const [selectedSectionId, setSelectedSectionId] = useState<string | null>(
-    null,
+    initialSectionId,
   );
+  const sectionRailRef = useActiveHorizontalItem(selectedSectionId);
   const [, setActiveGuideContext] = useState<ProductGuideExploreContext | null>(
     guideContext,
   );
@@ -293,9 +295,10 @@ export const ProductGridWithSectionFilter = ({
   };
 
   const sectionControls = (
-    <div className="mb-2 flex justify-start gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/80 p-1 pb-1.5 sm:flex-wrap sm:justify-center sm:overflow-visible lg:gap-2 lg:px-1.5 lg:py-2">
+    <div ref={sectionRailRef} data-profile-section-rail className="mb-2 flex justify-start gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/80 p-1 pb-1.5 sm:flex-wrap sm:justify-center sm:overflow-visible lg:gap-2 lg:px-1.5 lg:py-2">
       <button
         type="button"
+        aria-pressed={!selectedSectionId}
         onClick={clearSectionSelection}
         className={clsx(
           "inline-flex h-8 min-w-max shrink-0 items-center justify-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors sm:h-9 sm:text-sm lg:h-10 lg:gap-2 lg:px-4 lg:text-[14px]",

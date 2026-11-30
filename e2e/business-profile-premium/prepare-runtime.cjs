@@ -7,9 +7,11 @@ const root = path.resolve(__dirname, "../.."),
   review =
     process.env.PROFILE_REVIEW_DIR ||
     path.join(root, "test-results/business-profile-premium");
-const phase = process.argv.includes("--reference") ? "reference" : "candidate";
+const phase = process.argv.includes("--reference")
+  ? "reference"
+  : process.argv.includes("--approved") ? "approved" : "candidate";
 const runtime = path.join(review, `runtime-${phase}`),
-  port = Number(process.env.PROFILE_REVIEW_PORT || (phase === "reference" ? 3470 : 3471));
+  port = Number(process.env.PROFILE_REVIEW_PORT || (phase === "reference" ? 3470 : phase === "approved" ? 3472 : 3471));
 fs.mkdirSync(runtime, { recursive: true });
 const archiveFile = path.join(review, `source-${phase}.tar`);
 const archive = cp.spawnSync(
@@ -33,6 +35,13 @@ if (phase === "candidate")
   fs.cpSync(path.join(root, "src"), path.join(runtime, "src"), {
     recursive: true,
   });
+if (phase === "approved") {
+  const approved = cp.spawnSync("git", ["archive", "--output=" + archiveFile, "ddb475c76dce548a3f2e23adaa87349615e0193e", "src"], { cwd: root });
+  if (approved.status !== 0) throw new Error("Cannot export approved Premium baseline");
+  const result = cp.spawnSync("tar", ["-xf", archiveFile, "-C", runtime]);
+  fs.unlinkSync(archiveFile);
+  if (result.status !== 0) throw new Error("Cannot extract approved baseline");
+}
 if (!fs.existsSync(path.join(runtime, "node_modules")))
   fs.symlinkSync(
     path.join(root, "node_modules"),
@@ -60,6 +69,15 @@ const shoe = samples.find((x) => /bot[ií]n|sandalia|tenis|zapato|calzado/i.test
 const fashion = samples.find((x) => /blazer|camisa|blusa|vestido|ropa/i.test(x.title));
 if (!shoe || !fashion) throw new Error("Frozen shoe and fashion photographs are required for coherent synthetic scenarios");
 const clone = (value) => structuredClone(value);
+// Test-only synthetic subgroups. The real reference has four roots and no children.
+const subgroupTree = clone(restaurant.catalogPreloadData.catalogGroupsTree);
+const subgroupRoot = subgroupTree.at(-1);
+subgroupRoot.children = Array.from({ length: 7 }, (_, index) => ({
+  ...subgroupRoot, id: `synthetic-subgroup-${index}`, slug: `subgrupo-${index}`,
+  nombre: `Subgrupo sintético ${index + 1}`, parentId: subgroupRoot.id, order: index, children: [],
+}));
+for (const group of subgroupRoot.children) groupData[group.id] = clone(groupData[subgroupRoot.id]);
+fs.writeFileSync(path.join(runtime, "profile-subgroups.json"), JSON.stringify(subgroupTree));
 function synthetic(name, slug) {
   const data = clone(restaurant);
   Object.assign(data.informacionNegocio, {
@@ -261,12 +279,17 @@ if (!profilePageClass)
 fs.writeFileSync(
   routePath,
   `import PerfilUsuarioHeader from "@/ui/components/perfil-usuario-header/PerfilUsuarioHeader";
+import { cookies } from "next/headers";
 import fixture from "../../../../../profile-fixtures.json";
+import subgroupTree from "../../../../../profile-subgroups.json";
 import type { ComponentProps } from "react";
-export default async function Page({params, searchParams}: {params: Promise<{slug: string}>; searchParams: Promise<{tab?: string; group?: string; section?: string; reviewGeneric?: string}>}) {
+export default async function Page({params, searchParams}: {params: Promise<{slug: string}>; searchParams: Promise<{tab?: string; group?: string; section?: string; reviewGeneric?: string; reviewSubgroups?: string}>}) {
  const {slug}=await params; const query=await searchParams; const data=(fixture.scenarios as Record<string, unknown>)[slug] || fixture.scenarios[${JSON.stringify(restaurant.informacionNegocio.slugNegocio)}];
  const profileData = data as ComponentProps<typeof PerfilUsuarioHeader>;
- const renderedData = query.reviewGeneric ? {...profileData, catalogPreloadData: {...profileData.catalogPreloadData!, isRestaurantMenuMode: false}} : profileData;
+ const reviewCookies = await cookies();
+ const generic = query.reviewGeneric || reviewCookies.get("profile-review-generic")?.value === "1";
+ const subgroups = query.reviewSubgroups || reviewCookies.get("profile-review-subgroups")?.value === "1";
+ const renderedData = {...profileData, catalogPreloadData: {...profileData.catalogPreloadData!, ...(generic ? {isRestaurantMenuMode: false} : {}), ...(subgroups ? {catalogGroupsTree: subgroupTree} : {})}};
  return <div className=${JSON.stringify(profilePageClass)}><PerfilUsuarioHeader {...renderedData} initialTab={query.tab} initialGroupSlug={query.group} initialSectionSlug={query.section}/></div>;
 }
 `,

@@ -1,0 +1,68 @@
+
+Running 35 tests using 2 workers
+
+  ✓   2 e2e/business-profile-premium/flows.spec.cjs:52:1 › identidad y acciones configuradas, sin menu redundante (16.3s)
+  ✓   3 e2e/business-profile-premium/flows.spec.cjs:97:1 › entrada desde Inicio y guia existentes (9.6s)
+  ✓   1 e2e/business-profile-premium/generic.spec.cjs:3:1 › catalogo agrupado general: simulacion de presentacion, relaciones originales (27.4s)
+  ✓   5 e2e/business-profile-premium/generic.spec.cjs:8:1 › continuacion del catalogo: todos los productos y ultimo control accesibles (21.7s)
+  ✓   4 e2e/business-profile-premium/flows.spec.cjs:110:1 › todos los grupos destacan su inventario y conservan el catalogo (29.2s)
+  ✓   7 e2e/business-profile-premium/flows.spec.cjs:146:1 › filtros, retorno de pestaña y back/forward retienen seleccion (29.1s)
+  ✓   8 e2e/business-profile-premium/flows.spec.cjs:185:1 › Compartir: API nativa, copiar, cancelacion y fallback manual (22.7s)
+  ✓   6 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 320: pulsación, estado interno, historial y tres recorridos (1.2m)
+  ✓   9 e2e/business-profile-premium/flows.spec.cjs:265:1 › variantes, precio, WhatsApp, favoritos y carrito locales (21.5s)
+  ✓  11 e2e/business-profile-premium/flows.spec.cjs:306:1 › negocio escaso sin prueba social o capacidades inventadas (6.6s)
+  ✓  12 e2e/business-profile-premium/flows.spec.cjs:330:1 › tienda y profesional sinteticos mantienen prioridades distintas (31.9s)
+  ✓  13 e2e/business-profile-premium/flows.spec.cjs:364:1 › propietario simulado: editar y compartir sin acciones de visitante (9.8s)
+  ✓  10 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 320: pestañas y grupos con 19 productos (1.6m)
+  ✓  14 e2e/business-profile-premium/flows.spec.cjs:396:1 › rail sticky, foco, dimensiones y responsive en seis anchos (1.5m)
+  ✓  16 e2e/business-profile-premium/flows.spec.cjs:426:1 › error de servicios es distinto de vacio y reintento funcional (8.4s)
+  ✓  15 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 360: pulsación, estado interno, historial y tres recorridos (1.1m)
+  ✓  17 e2e/business-profile-premium/flows.spec.cjs:455:1 › imagen de portada fallida conserva espacio y fallback (16.0s)
+  ✓  18 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 360: pestañas y grupos con 19 productos (1.4m)
+  ✓  19 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 390: pulsación, estado interno, historial y tres recorridos (40.3s)
+  ✓  20 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 390: pestañas y grupos con 19 productos (1.0m)
+  ✓  21 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 430: pulsación, estado interno, historial y tres recorridos (34.8s)
+  ✓  22 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 430: pestañas y grupos con 19 productos (1.3m)
+  ✓  23 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 768: pulsación, estado interno, historial y tres recorridos (54.2s)
+  ✓  24 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 768: pestañas y grupos con 19 productos (1.1m)
+  ✓  25 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 769: pulsación, estado interno, historial y tres recorridos (1.0m)
+  ✓  26 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 769: pestañas y grupos con 19 productos (1.0m)
+  ✓  27 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 1440: pulsación, estado interno, historial y tres recorridos (36.7s)
+  ✓  28 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 1440: pestañas y grupos con 19 productos (1.3m)
+  ✓  29 e2e/business-profile-premium/rails.spec.cjs:29:2 › pestañas 1920: pulsación, estado interno, historial y tres recorridos (47.1s)
+  ✓  30 e2e/business-profile-premium/rails.spec.cjs:50:2 › enlaces profundos 1920: pestañas y grupos con 19 productos (52.7s)
+  ✘  31 e2e/business-profile-premium/rails.spec.cjs:65:1 › resize, desplazamiento manual, teclado, foco y movimiento reducido (35.3s)
+  ✓  32 e2e/business-profile-premium/rails.spec.cjs:87:39 › subgrupos sintéticos y section 320 (32.6s)
+  ✓  33 e2e/business-profile-premium/rails.spec.cjs:87:39 › subgrupos sintéticos y section 390 (23.3s)
+  ✓  34 e2e/business-profile-premium/rails.spec.cjs:87:39 › subgrupos sintéticos y section 769 (22.2s)
+  ✓  35 e2e/business-profile-premium/rails.spec.cjs:87:39 › subgrupos sintéticos y section 1920 (17.0s)
+
+
+  1) e2e/business-profile-premium/rails.spec.cjs:65:1 › resize, desplazamiento manual, teclado, foco y movimiento reducido
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+    Call Log:
+    - Timeout 30000ms exceeded while waiting on the predicate
+
+      14 | });}
+      15 | async function visible(rail){
+    > 16 |  await expect.poll(async()=>{const m=await bounds(rail);return !!m.selected&&m.itemLeft>=m.left-1&&m.itemRight<=m.right+1;}).toBe(true);
+         |  ^
+      17 |  const m=await bounds(rail);expect(m.overflow).toBe(false);return m;
+      18 | }
+      19 | async function active(p,label){const b=nav(p).getByRole('button',{name:label,exact:true});await expect(b).toHaveAttribute('aria-pressed','true');return visible(nav(p));}
+        at visible (/home/nico/worktrees/myckeo-business-profile-premium-v1-20261126/e2e/business-profile-premium/rails.spec.cjs:16:2)
+        at /home/nico/worktrees/myckeo-business-profile-premium-v1-20261126/e2e/business-profile-premium/rails.spec.cjs:75:89
+        at run (/home/nico/worktrees/myckeo-business-profile-premium-v1-20261126/e2e/business-profile-premium/rails.spec.cjs:23:20)
+
+    Error Context: ../../../../tmp/myckeo-final-20261130/playwright-release-final/rails-resize-desplazamient-e6e3e--foco-y-movimiento-reducido/error-context.md
+
+    Error Context: ../../../../tmp/myckeo-final-20261130/playwright-release-final/rails-resize-desplazamient-e6e3e--foco-y-movimiento-reducido/error-context.md
+
+  1 failed
+    e2e/business-profile-premium/rails.spec.cjs:65:1 › resize, desplazamiento manual, teclado, foco y movimiento reducido
+  34 passed (19.5m)

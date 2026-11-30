@@ -1,0 +1,62 @@
+{
+  "informacionNegocio": {
+    "nombreNegocio": "Pariila Internacional Tunja",
+    "slugNegocio": "parrilla-internacional-tunja-tunja-r3jq",
+    "instagram": "myckeo-principal",
+    "ciudadNegocio": "Tunja",
+    "departamentoNegocio": "Boyacá",
+    "configReservation": true,
+    "configEncuestas": true
+  },
+  "catalogPreloadData": {
+    "navigationMode": "catalogGroups",
+    "hasCatalogGroups": true,
+    "isRestaurantMenuMode": true,
+    "catalogGroupsTree": [
+      {
+        "id": "3ac4dba0-904f-4ce7-adf4-128b550f5bd6",
+        "nombre": "Platos Fuertes",
+        "slug": "platos-fuertes",
+        "parentId": null,
+        "order": 0,
+        "isActive": true,
+        "description": "Platos premium del restaurante",
+        "children": [],
+        "productCount": 3
+      },
+      {
+        "id": "bdfe2bf8-ba8c-40fb-aa76-f41a4b5589d4",
+        "nombre": "Bebidas",
+        "slug": "bebidas",
+        "parentId": null,
+        "order": 1,
+        "isActive": true,
+        "description": "Bebidas ofrecidas por el restaurante",
+        "children": [],
+        "productCount": 3
+      },
+      {
+        "id": "6bdb19c1-65da-42ec-a82f-9e55c3bbf6f3",
+        "nombre": "Postres",
+        "slug": "postres-cat3",
+        "parentId": null,
+        "order": 2,
+        "isActive": true,
+        "description": "Exquisitos postres",
+        "children": [],
+        "productCount": 5
+      },
+      {
+        "id": "eac4933c-ceae-4059-97da-34884799ac38",
+        "nombre": "Entradas",
+        "slug": "entradas-l4av",
+        "parentId": null,
+        "order": 3,
+        "isActive": true,
+        "description": "Deliciosas entradas",
+        "children": [],
+        "productCount": 4
+      }
+    ]
+  }
+}

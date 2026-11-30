@@ -1,0 +1,14 @@
+{
+  "initialCandidate": "ddb475c76dce548a3f2e23adaa87349615e0193e",
+  "localMain": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+  "remoteMain": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+  "productionDeployment": "dpl_ECUkgMV6BQEBmuQaj8mVaxSqYb5c",
+  "userCommit": "d6b5bd9dcbab70c8f1f9f0470ca0fddc4e606549",
+  "userCommitBranch": "feat/premium-product-form-navigation",
+  "userCommitWorktree": "/home/nico/red-social",
+  "userCommitRemotePushConfirmedByReflog": "2026-11-27 16:13:10 -0500",
+  "otherWorktreesPreserved": true,
+  "mainChangesAtStart": 0,
+  "candidateAheadOfMainAtStart": 1,
+  "finalSHA": "recorded in ZIP revision.json and delivery"
+}
