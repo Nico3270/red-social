@@ -55,6 +55,11 @@ interface FeedRendererProps {
   isLoadingNext: boolean;
   /** Only used by the centered completion indicator; pending/error sources are not exhausted. */
   isFeedSettled?: boolean;
+  isInitialLoading?: boolean;
+  hasSourceError?: boolean;
+  socialState?: "loading" | "available" | "empty" | "error";
+  onRetry?: () => void;
+  traversalScope?: string;
   sentinelRef: React.RefCallback<HTMLDivElement>;
   activeTab: FeedTab;
   onTabChange: (tab: FeedTab) => void;
@@ -269,6 +274,11 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
   hasMore,
   isLoadingNext,
   isFeedSettled = false,
+  isInitialLoading = false,
+  hasSourceError = false,
+  socialState = "available",
+  onRetry,
+  traversalScope,
   sentinelRef,
   activeTab,
   onTabChange,
@@ -299,37 +309,25 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
       // Múltiples estrategias para forzar relayout
       window.dispatchEvent(new Event("resize"));
 
-      // Forzar recálculo de dimensiones del contenedor
-      if (masonryWrapperRef.current) {
-        const wrapper = masonryWrapperRef.current;
-        const currentDisplay = wrapper.style.display;
-        wrapper.style.display = 'none';
-        void wrapper.offsetHeight; // Forzar reflow sin expresión no usada
-        wrapper.style.display = currentDisplay || '';
-      }
-
       // Segundo resize después de un breve delay
       setTimeout(() => window.dispatchEvent(new Event("resize")), 100);
     }, delay);
   }, []);
 
   const [wideDesktop, setWideDesktop] = useState(false);
-  const [centeredDesktop, setCenteredDesktop] = useState(false);
   const [mobileViewport, setMobileViewport] = useState(false);
   const categorySlotRef = useDiscoveryCategorySlot();
   useEffect(() => {
     const media = window.matchMedia("(min-width: 1280px)");
-    const centered = window.matchMedia("(min-width: 1440px)");
     const compact = window.matchMedia("(max-width: 768px)");
-    const update = () => { setWideDesktop(media.matches); setCenteredDesktop(centered.matches); setMobileViewport(compact.matches); };
+    const update = () => { setWideDesktop(media.matches); setMobileViewport(compact.matches); };
     update();
     media.addEventListener("change", update);
-    centered.addEventListener("change", update);
     compact.addEventListener("change", update);
-    return () => { media.removeEventListener("change", update); centered.removeEventListener("change", update); compact.removeEventListener("change", update); };
+    return () => { media.removeEventListener("change", update); compact.removeEventListener("change", update); };
   }, []);
-  const desktopHome = wideDesktop && discoveryContext === "home" && activeTab === "Para ti";
-  const centeredHome = desktopHome && centeredDesktop;
+  const desktopHome = discoveryContext === "home" && activeTab === "Para ti";
+  const centeredHome = wideDesktop && discoveryContext === "home";
 
   const itemsPorTab = useMemo(() => {
     const filtrados = items.filter(item => {
@@ -361,28 +359,29 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
       });
     }
 
-    if (process.env.NODE_ENV === "development") {
-      console.log(`📊 FeedRenderer filteredItems (${activeTab}, cat: ${selectedCategory || 'all'}): ${filtered.length} items, orden preservado DB`);
-    }
 
     return filtered;
   }, [itemsPorTab, activeTab, selectedCategory]);
 
-  const desktopScope = JSON.stringify([ciudad, departamento, discoveryContext, activeTab]);
+  const desktopScope = JSON.stringify([ciudad, departamento, discoveryContext, activeTab, traversalScope]);
+  // A local empty-source notice remains truthful when later geographic tiers
+  // open, and keeping its box avoids moving already exposed cards on arrival.
+  const emptySocialNotice = useRef({ scope: desktopScope, show: false });
+  if (emptySocialNotice.current.scope !== desktopScope) emptySocialNotice.current = { scope: desktopScope, show: false };
+  if (!isInitialLoading && socialState === "empty") emptySocialNotice.current.show = true;
   const previousDesktop = useRef<{ scope: string; plans: Map<number, DesktopDiscoveryPlan> }>({ scope: "", plans: new Map() });
   const desktopGroups = useMemo(() => {
-    if (!desktopHome) return [];
+    if (!desktopHome || isInitialLoading) return [];
     return groupFeedByLocation(filteredItems, { ciudad, departamento }).map(group => {
       const tier = getFeedItemTier(group[0], { ciudad, departamento });
       const previous = previousDesktop.current.scope === desktopScope ? previousDesktop.current.plans.get(tier) : undefined;
       return { tier, plan: distributeDesktopDiscovery(group, previous) };
     });
-  }, [desktopHome, desktopScope, filteredItems, ciudad, departamento]);
+  }, [desktopHome, desktopScope, filteredItems, ciudad, departamento, isInitialLoading]);
   useEffect(() => {
     previousDesktop.current = { scope: desktopScope, plans: new Map(desktopGroups.map(group => [group.tier, group.plan])) };
   }, [desktopGroups, desktopScope]);
 
-  const itemsHash = useMemo(() => filteredItems.map(item => `${item.type}-${item.id}`).join(','), [filteredItems]);
   const cadenceSections = useMemo<CadenceSection[]>(() => {
     if (activeTab !== "Para ti") return [];
 
@@ -548,10 +547,8 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
 
   // Cleanup de timeouts
   useEffect(() => {
-    const resizeTimeout = resizeTimeoutRef.current;
-
     return () => {
-      if (resizeTimeout) clearTimeout(resizeTimeout);
+      if (resizeTimeoutRef.current) clearTimeout(resizeTimeoutRef.current);
     };
   }, []);
 
@@ -598,6 +595,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
   }, [itemsPorTab, todasCategorias, activeTab]);
 
   const breakpointCols = useMemo(() => {
+    if (centeredHome && activeTab === "Publicaciones") return 2;
     if (activeTab === "Productos" || activeTab === "Negocios") {
       return PRODUCTOS_NEGOCIOS_BREAKPOINTS;
     }
@@ -607,7 +605,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
     }
 
     return PUBLICACIONES_SERVICIOS_BREAKPOINTS;
-  }, [activeTab, isCategoryFeed]);
+  }, [activeTab, isCategoryFeed, centeredHome]);
 
   const renderCardContent = (item: FeedItem, desktopPresentation = false) => {
     if (!item) return null;
@@ -627,25 +625,25 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
           : tier === 1 ? `Más ciudades de ${departamento || "tu departamento"}` : "Otras ciudades del país";
         return (
           <section key={tier} data-desktop-tier={tier} aria-label={label} className={desktop.tier}>
-            <h2 className={desktop.tierTitle}>{label}</h2>
+            {tier > 0 && <h2 className={desktop.tierTitle}>{label}</h2>}
             <div className={`${desktop.columns} ${side.length ? "" : desktop.single}`}>
               <div className={desktop.main}>
                 {main.map(block => (
-                  <div key={`${block.items[0].type}-${block.items[0].id}`} className={block.kind === "commerce" ? desktop.commerce : undefined}>
-                    {centeredHome && block.kind === "commerce" && <h3 className={desktop.commerceLabel}>Productos, negocios y servicios</h3>}
+                  <div key={`${block.items[0].type}-${block.items[0].id}`} className={block.kind === "commerce" ? desktop.commerce : desktop.publication}>
+
                     {block.items.map(item => (
                       <div key={`${item.type}-${item.id}`} data-feed-item-key={`${item.type}-${item.id}`} className={desktop.item}>
-                        {renderCardContent(item, true)}
+                        {renderCardContent(item, wideDesktop)}
                       </div>
                     ))}
                   </div>
                 ))}
               </div>
               {side.length > 0 && (
-                <aside className={desktop.side} aria-label={`Productos y negocios · ${label}`}>
+                <aside className={desktop.side} aria-label={`Para descubrir · ${label}`}><h2 className={desktop.sideTitle}>Para descubrir</h2>
                   {side.map(item => (
                     <div key={`${item.type}-${item.id}`} data-feed-item-key={`${item.type}-${item.id}`} className={desktop.item}>
-                      {renderCardContent(item, true)}
+                      {renderCardContent(item, wideDesktop)}
                     </div>
                   ))}
                 </aside>
@@ -778,7 +776,6 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
   };
 
   const renderDiscoveryIntro = () => {
-    if (!isCategoryFeed && activeTab !== "Para ti") return null;
 
     return (
       <div className="mb-2 flex min-w-0 flex-wrap items-center gap-2 px-1">
@@ -792,9 +789,8 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
           />
         )}
         <h1 className="min-w-0 text-base font-semibold text-slate-900 [overflow-wrap:anywhere]">
-          {isCategoryFeed ? categoriaNombre || "Explora esta categoría" : "Descubre cerca de ti"}
+          {isCategoryFeed ? categoriaNombre || "Explora esta categoría" : ciudad ? `Descubre en ${ciudad}` : "Descubre en Myckeo"}
         </h1>
-        {ciudad && <span className="text-xs text-slate-500 [overflow-wrap:anywhere]">{ciudad}</span>}
         {isCategoryFeed && (
           <Link href="/" className="inline-flex min-h-11 items-center text-sm font-medium text-sky-700">
             Volver a explorar
@@ -847,7 +843,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
                   }}
                 />
               </div>
-              <span className="text-xs font-medium text-center line-clamp-1">{cat.nombre}</span>
+              <span className="text-xs font-medium text-center whitespace-normal">{cat.nombre}</span>
             </button>
           );
         })}
@@ -856,7 +852,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
   };
 
   return (
-    <div data-mobile-feed={mobileViewport || undefined} data-centered-discovery={centeredHome || undefined} data-desktop-discovery={desktopHome || undefined} className={`${mobile.scope} min-h-screen w-full bg-gray-50 px-1 py-2 sm:px-2 sm:py-4 lg:px-6 xl:px-12 ${desktopHome ? desktop.scope : ""}`}>
+    <div data-mobile-feed={mobileViewport || undefined} data-centered-discovery={centeredHome || undefined} data-desktop-discovery={desktopHome || undefined} className={`${mobile.scope} min-h-screen w-full bg-gray-50 px-1 py-2 sm:px-2 sm:py-4 lg:px-6 xl:px-12 ${discoveryContext === "home" ? desktop.scope : ""}`}>
       <div className={desktop.intro}>{renderDiscoveryIntro()}</div>
 
       <div data-discovery-navigation={centeredHome || undefined} className={desktop.navigation}>
@@ -878,9 +874,10 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
                   ${activeTab === tab.label
                 ? "text-sky-700 bg-sky-50 font-semibold"
                 : "text-gray-700 hover:text-gray-900 hover:bg-slate-100"
-              } 
+              }
                   focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-opacity-50`}
             aria-label={`Cambiar a pestaña ${tab.label}`}
+            data-active={activeTab === tab.label}
             aria-pressed={activeTab === tab.label}
           >
             {tab.icon}
@@ -894,6 +891,8 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
 
       <div className={desktop.feedContent}>
       {renderCategoryFilter()}
+      {hasSourceError && <div className={desktop.sourceNotice} role="alert">No pudimos cargar {socialState === "error" ? "las publicaciones" : "parte del contenido"}. <button type="button" onClick={onRetry}>Volver a intentar</button></div>}
+      {activeTab === "Para ti" && !isInitialLoading && emptySocialNotice.current.show && <p className={desktop.sourceNotice}>No hay publicaciones disponibles en {ciudad || "este ámbito"}. Puedes seguir descubriendo su oferta.</p>}
 
       <motion.div
         key={`${activeTab}-${selectedCategory}`}
@@ -902,11 +901,13 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
         transition={{ duration: 0.2, ease: "easeInOut" }}
         style={{ minHeight: isLayoutReady ? 'auto' : '400px' }}
       >
-        {!mounted ? (
+        {isInitialLoading ? (
+          <div role="status" className={desktop.loading}>Cargando contenido de tu ciudad…</div>
+        ) : !mounted ? (
           <div className="text-center py-4 text-gray-400">Cargando…</div>
         ) : mobileViewport && filteredItems.length === 0 && !isLoadingNext && !isFeedSettled ? (
           <div className={mobile.incomplete} data-feed-unresolved role="note">El feed aún no está disponible. Puedes explorar otra pestaña o cambiar de ciudad.</div>
-        ) : filteredItems.length === 0 && !isLoadingNext ? (
+        ) : filteredItems.length === 0 && !isLoadingNext && !hasSourceError ? (
           <div className={`${mobile.empty} flex flex-col items-center justify-center py-8`}>
             <p className="text-center text-gray-800 font-bold mb-4 text-lg sm:text-2xl">
               {activeTab === "Para ti"
@@ -926,9 +927,9 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
               height={500}
               className="max-w-xs md:max-w-md lg:max-w-lg w-full h-auto object-contain mb-4"
               loading="lazy"
-      
+
             />
-            
+
           </div>
         ) : (
           <>
@@ -938,7 +939,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
               <div ref={masonryWrapperRef} className="w-full">
                 {groupFeedByLocation(filteredItems, { ciudad, departamento }).map((group, tierIndex) => (
                 <Masonry
-                  key={`${tierIndex}-${activeTab}-${itemsHash}-${isLayoutReady ? 'ready' : 'loading'}`}
+                  key={`${tierIndex}-${activeTab}`}
                   breakpointCols={breakpointCols}
                   className="masonry-container flex w-auto -ml-0 lg:-ml-2"
                   columnClassName="masonry-column pl-0 md:px-2 bg-clip-padding"
@@ -969,7 +970,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
         </div>
       )}
 
-      {!hasMore && !isLoadingNext && filteredItems.length > 0 && (!(centeredHome || mobileViewport) || isFeedSettled) && (
+      {!hasSourceError && !hasMore && !isLoadingNext && filteredItems.length > 0 && (!(centeredHome || mobileViewport) || isFeedSettled) && (
         mobileViewport ? (
           <div role="status" data-mobile-feed-complete className={mobile.complete}>Estás al día. Sigue explorando productos y negocios</div>
         ) : centeredHome ? (
@@ -985,7 +986,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
             height={300}
             className="max-w-xs md:max-w-md lg:max-w-lg w-full h-auto object-contain mb-4"
             loading="lazy"
-       
+
           />
           <p className="text-center text-gray-500 font-light">
             No hay más {activeTab.toLowerCase()}.

@@ -1,6 +1,11 @@
 // src/store/preferences/preferences-store.ts
-import { create, StateCreator } from 'zustand';
-import { persist } from 'zustand/middleware';
+import { create, StateCreator } from "zustand";
+import { persist } from "zustand/middleware";
+import {
+  migratePreferences,
+  recordExposure,
+  type SeenExposure,
+} from "@/feed/seenHistory";
 
 interface PreferencesState {
   ciudad: string;
@@ -8,22 +13,26 @@ interface PreferencesState {
   preferencias: string[];
   secciones: string[];
   seenIds: string[];
-  userLat: number | null;     // ← Acepta null
-  userLong: number | null;    // ← Acepta null
+  seenHistory: SeenExposure[];
+  legacySeenIds: string[];
+  userLat: number | null; // ← Acepta null
+  userLong: number | null; // ← Acepta null
   addSeenId: (id: string) => void;
   resetSeenIds: () => void;
   setUbicacion: (ciudad: string, departamento: string) => void;
   setPreferencias: (preferencias: string[]) => void;
   setSecciones: (secciones: string[]) => void;
-  setGeo: (lat: number | null, lon: number | null) => void;  // ← Acepta null
+  setGeo: (lat: number | null, lon: number | null) => void; // ← Acepta null
 }
 
 const preferencesCreator: StateCreator<PreferencesState> = (set) => ({
-  ciudad: '',
-  departamento: '',
+  ciudad: "",
+  departamento: "",
   preferencias: [],
   secciones: [],
   seenIds: [],
+  seenHistory: [],
+  legacySeenIds: [],
   userLat: null,
   userLong: null,
 
@@ -35,25 +44,32 @@ const preferencesCreator: StateCreator<PreferencesState> = (set) => ({
 
   addSeenId: (id) =>
     set((state) => {
-      if (state.seenIds.includes(id)) return state;
-      const nextSeenIds = [...state.seenIds, id];
-      return { seenIds: nextSeenIds.slice(-500) };
+      const history = recordExposure(state.seenHistory, id);
+      return {
+        seenHistory: history,
+        seenIds: history.map((entry) => entry.id),
+      };
     }),
 
-  resetSeenIds: () => set({ seenIds: [] }),
+  resetSeenIds: () => set({ seenIds: [], seenHistory: [], legacySeenIds: [] }),
 });
 
 export const usePreferencesStore = create<PreferencesState>()(
   persist(preferencesCreator, {
-    name: 'preferences-storage',
+    name: "preferences-storage",
+    version: 1,
+    migrate: (value) =>
+      migratePreferences(value) as unknown as PreferencesState,
     partialize: (state) => ({
       ciudad: state.ciudad,
       departamento: state.departamento,
       preferencias: state.preferencias,
       secciones: state.secciones,
       seenIds: state.seenIds,
+      seenHistory: state.seenHistory,
+      legacySeenIds: state.legacySeenIds,
       userLat: state.userLat,
       userLong: state.userLong,
     }),
-  })
+  }),
 );
