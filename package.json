@@ -40,10 +40,11 @@
     "smoke:install": "pnpm exec playwright install chromium",
     "smoke:fixtures": "pnpm exec tsx e2e/smoke/generate-fixtures.ts",
     "smoke": "node scripts/run-public-smoke.mjs",
-    "smoke:ci": "pnpm run env:check:smoke && pnpm run smoke:db:prepare && pnpm run smoke:fixtures && CI=true pnpm run smoke",
-    "smoke:headed": "pnpm exec playwright test --config=playwright.config.ts --headed",
+    "smoke:ci": "pnpm run env:check:smoke && pnpm run smoke:db:prepare && pnpm run smoke:fixtures && pnpm run smoke:fixtures && pnpm run smoke:build && CI=true pnpm run smoke && pnpm run smoke:fixtures",
+    "smoke:headed": "node scripts/run-public-smoke.mjs --headed",
     "smoke:db:prepare": "node scripts/prepare-smoke-database.mjs",
-    "smoke:security": "node --test scripts/smoke-database-safety.test.mjs"
+    "smoke:security": "node --test scripts/smoke-database-safety.test.mjs",
+    "smoke:build": "node scripts/build-smoke-app.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

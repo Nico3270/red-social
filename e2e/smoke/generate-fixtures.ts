@@ -55,6 +55,7 @@ interface CatalogGroupsProfileFixture {
   businessName: string;
   fixtureSource: Exclude<CatalogGroupsProfileStatus, "missing">;
   fallbackTarget: GroupTargetFixture;
+  secondaryTarget: GroupTargetFixture;
   ungroupedSampleProduct?: ProductFixture | null;
 }
 
@@ -236,6 +237,20 @@ async function buildCatalogGroupsFixture(
     );
   }
 
+  const secondaryGroup = rootGroup.children.find(
+    (group) => group.id !== targetGroup.id,
+  );
+  if (!secondaryGroup)
+    throw new Error(
+      "SMOKE_FIXTURES_INCOMPLETE: second navigable group required.",
+    );
+  const secondaryRows = await getGroupProductsPublic(secondaryGroup.id, slug);
+  const secondaryProduct = secondaryRows.products?.[0]?.product;
+  if (!secondaryRows.ok || !secondaryProduct)
+    throw new Error(
+      "SMOKE_FIXTURES_INCOMPLETE: second group requires a visible product.",
+    );
+
   const ungroupedProducts = await getUngroupedProductsPublic(slug);
   const ungroupedSampleProduct =
     ungroupedProducts.ok && ungroupedProducts.products?.length
@@ -252,6 +267,16 @@ async function buildCatalogGroupsFixture(
       name: targetGroup.nombre,
       rootName: rootGroup.nombre,
       sampleProduct: toProductFixture(sampleProduct),
+    },
+    secondaryTarget: {
+      id: secondaryGroup.id,
+      slug: secondaryGroup.slug,
+      name: secondaryGroup.nombre,
+      rootName: rootGroup.nombre,
+      sampleProduct: toProductFixture({
+        ...secondaryProduct,
+        telefonoContacto: secondaryProduct.negocio?.telefonoContacto,
+      }),
     },
     ungroupedSampleProduct,
   };
@@ -284,7 +309,7 @@ async function main(): Promise<void> {
   }
 
   const fixtures: SmokeFixturesFile = {
-    fixtureVersion: 3,
+    fixtureVersion: 4,
     isolation: {
       runId: process.env.SMOKE_RUN_ID!,
       attempt: process.env.SMOKE_RUN_ATTEMPT!,

@@ -9,6 +9,7 @@ const { host, port, baseURL } = assertSmokeApplicationEnvironment();
 
 export default defineConfig({
   testDir: "./e2e/smoke",
+  globalSetup: "./e2e/smoke/global-setup.ts",
   testMatch: ["**/*.spec.ts"],
   testIgnore: ["**/.generated/**", "**/lib/**", "**/generate-fixtures.ts"],
   fullyParallel: false,
@@ -33,7 +34,7 @@ export default defineConfig({
     video: "retain-on-failure",
   },
   webServer: {
-    command: `pnpm exec next dev --hostname ${host} --port ${port}`,
+    command: `pnpm exec next start --hostname ${host} --port ${port}`,
     url: baseURL,
     reuseExistingServer: false,
     timeout: 180_000,

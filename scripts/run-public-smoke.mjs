@@ -1,5 +1,7 @@
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
+import { assertSmokeReport } from "./smoke-results.mjs";
+import { smokeProcessEnvironment } from "./smoke-process-env.mjs";
 import {
   assertSmokeDatabaseEnvironment,
   assertSmokeApplicationEnvironment,
@@ -17,23 +19,15 @@ try {
       "--config=playwright.config.ts",
       ...process.argv.slice(2),
     ],
-    { stdio: "inherit", env: process.env },
+    { stdio: "inherit", env: smokeProcessEnvironment() },
   );
   if (result.status !== 0) process.exitCode = result.status || 1;
   else {
-    const { stats } = JSON.parse(
+    const report = JSON.parse(
       readFileSync("test-results/playwright/results.json", "utf8"),
     );
-    if (
-      !stats ||
-      stats.expected < 1 ||
-      stats.skipped !== 0 ||
-      stats.unexpected !== 0
-    ) {
-      throw new Error(
-        "SMOKE_COVERAGE_INCOMPLETE: missing, failed or skipped tests cannot pass public smoke.",
-      );
-    }
+    assertSmokeReport(report, process.env.SMOKE_EXPECTED_TESTS ?? "14");
+    const { stats } = report;
     console.log(
       `[smoke] passed=${stats.expected}, failed=${stats.unexpected}, skipped=${stats.skipped}, flaky=${stats.flaky}`,
     );

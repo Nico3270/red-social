@@ -31,8 +31,12 @@ docker exec "$container" psql -U smoke_ci -d "$database" -v ON_ERROR_STOP=1 \
 pnpm install --frozen-lockfile
 pnpm run prisma:generate
 pnpm run smoke:security
+node --test scripts/smoke-fixture-state.test.mjs scripts/smoke-results.test.mjs scripts/smoke-process-env.test.mjs
 pnpm run smoke:db:prepare
 pnpm run smoke:fixtures
+pnpm run smoke:fixtures
 pnpm run typecheck
+pnpm run smoke:build
 pnpm exec playwright install chromium
 pnpm run smoke "$@"
+pnpm run smoke:fixtures

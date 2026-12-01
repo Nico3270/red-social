@@ -1,0 +1,1181 @@
+{
+  "status": "MYCKEO_PUBLIC_SMOKE_CI_FULL_GREEN_READY_FOR_REVIEW",
+  "baseCommit": "c75901532f1821226009596803d1ea46943cf937",
+  "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+  "worktree": "/home/nico/worktrees/myckeo-public-smoke-ci-20261130",
+  "baselineArchive": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline",
+  "baselineStats": {
+    "startTime": "2026-12-01T17:44:48.518Z",
+    "duration": 259882.45299999998,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  },
+  "sixFailures": [
+    {
+      "name": "renderiza la guía, muestra resultados y puede llevar a Productos",
+      "file": "business-guide.spec.ts",
+      "line": 5,
+      "urlHistory": [
+        "http://127.0.0.1:3217/perfil/smoke-traditional"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-traditional",
+        "businessName": "Negocio de ensayo traditional",
+        "product": {
+          "slug": "smoke-product-traditional-0",
+          "name": "Producto Smoke traditional 0",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "goto",
+          "title": null,
+          "params": {
+            "url": "/perfil/smoke-traditional",
+            "timeout": 0,
+            "waitUntil": "load"
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"business-guide-section\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"business-guide-entry\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"business-guide-preset-0\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: business-guide.spec.ts >> Guía pública del perfil >> renderiza la guía, muestra resultados y puede llevar a Productos\n- Location: e2e/smoke/business-guide.spec.ts:5:7\n\n# Error details\n\n```\nError: expect(locator).toBeVisible() failed\n\nLocator: getByTestId('business-guide-preset-0')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByTestId('business-guide-preset-0')\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/trace.zip"
+      },
+      "classificationEvidence": "Primary catalog CTA is direct; curated presets are secondary and require opening the shortcut panel.",
+      "classification": "B",
+      "publishedSource": "BusinessGuideSection.tsx:255; BusinessGuideEntry.tsx:340,350",
+      "correction": "Primary CTA and history, then open shortcuts, choose popular preset, assert real recommendation and navigate to inventory.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "business-guide.spec.ts",
+            "line": 10
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "business-guide.spec.ts",
+            "line": 10
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "business-guide.spec.ts",
+            "line": 10
+          }
+        ]
+      }
+    },
+    {
+      "name": "permite pasar de un grupo al catálogo completo y volver sin errores de auth ni reinicios",
+      "file": "catalog-groups.spec.ts",
+      "line": 76,
+      "urlHistory": [
+        "http://127.0.0.1:3217/perfil/smoke-catalog-groups-no-restaurante?tab=productos&group=principal"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-catalog-groups-no-restaurante",
+        "businessName": "Negocio de ensayo catalog",
+        "fixtureSource": "bootstrapped",
+        "fallbackTarget": {
+          "id": "smoke-group-catalog-0",
+          "slug": "principal",
+          "name": "Temporada actual",
+          "rootName": "Colecciones",
+          "sampleProduct": {
+            "slug": "smoke-product-catalog-0",
+            "name": "Producto Smoke catalog 0",
+            "hasWhatsApp": true,
+            "hasVariants": false,
+            "isOutOfStock": false
+          }
+        },
+        "ungroupedSampleProduct": {
+          "slug": "smoke-product-catalog-2",
+          "name": "Producto Smoke catalog 2",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [
+        {
+          "level": "warning",
+          "message": "Image with src \"/imgs/placeholder_productos.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "goto",
+          "title": null,
+          "params": {
+            "url": "/perfil/smoke-catalog-groups-no-restaurante?tab=productos&group=principal",
+            "timeout": 0,
+            "waitUntil": "load"
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"catalog-groups-public-view\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:role=heading[name=\"Producto Smoke catalog 0\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "click",
+          "title": null,
+          "params": {
+            "selector": "internal:role=button[name=\"Ver todo\"s]",
+            "strict": true,
+            "timeout": 0
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: catalog-groups.spec.ts >> Deep links de CatalogGroups >> permite pasar de un grupo al catálogo completo y volver sin errores de auth ni reinicios\n- Location: e2e/smoke/catalog-groups.spec.ts:76:7\n\n# Error details\n\n```\nTest timeout of 45000ms exceeded.\n```\n\n```\nError: locator.click: Test timeout of 45000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Ver todo', exact: true })\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/trace.zip"
+      },
+      "classificationEvidence": "Todo clears group selection; group buttons retain the full catalog and prioritize the selected group.",
+      "classification": "B",
+      "publishedSource": "CatalogGroupsPublicView.tsx:294; SectionFilterBar.tsx:366",
+      "correction": "Use Todo, assert URL, pressed states, secondary group ordering, ungrouped visibility, reload, detail return and browser history.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "catalog-groups.spec.ts",
+            "line": 58
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "catalog-groups.spec.ts",
+            "line": 58
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "catalog-groups.spec.ts",
+            "line": 58
+          }
+        ]
+      }
+    },
+    {
+      "name": "muestra CTAs y permite abrir el flujo básico de carrito",
+      "file": "product-detail.spec.ts",
+      "line": 5,
+      "urlHistory": [
+        "http://127.0.0.1:3217/producto/smoke-product-traditional-0"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-traditional",
+        "businessName": "Negocio de ensayo traditional",
+        "product": {
+          "slug": "smoke-product-traditional-0",
+          "name": "Producto Smoke traditional 0",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "expect",
+          "title": "Expect \"toHaveAttribute\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"product-detail-whatsapp\"s]",
+            "expression": "to.have.attribute.value",
+            "expressionArg": "href",
+            "expectedText": [
+              {
+                "regexSource": "wa\\.me",
+                "regexFlags": ""
+              }
+            ],
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"product-detail-cart-trigger\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeEnabled\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"product-detail-cart-trigger\"s]",
+            "expression": "to.be.enabled",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "click",
+          "title": null,
+          "params": {
+            "selector": "internal:testid=[data-testid=\"product-detail-cart-trigger\"s]",
+            "strict": true,
+            "timeout": 0
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"product-detail-cart-modal\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: product-detail.spec.ts >> Detalle de producto público >> muestra CTAs y permite abrir el flujo básico de carrito\n- Location: e2e/smoke/product-detail.spec.ts:5:7\n\n# Error details\n\n```\nError: expect(locator).toBeVisible() failed\n\nLocator: getByTestId('product-detail-cart-modal')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByTestId('product-detail-cart-modal')\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/trace.zip"
+      },
+      "classificationEvidence": "Simple in-stock products are added directly; only variant detail selection uses a modal.",
+      "classification": "B",
+      "publishedSource": "DetallesProducto.tsx:200",
+      "correction": "Assert direct addition of one correctly priced line, no dialog, synthetic WhatsApp href and persistence after reload.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "product-detail.spec.ts",
+            "line": 7
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "product-detail.spec.ts",
+            "line": 7
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "product-detail.spec.ts",
+            "line": 7
+          }
+        ]
+      }
+    },
+    {
+      "name": "mantiene navegación premium pero usa la experiencia base del catálogo",
+      "file": "restaurant-premium.spec.ts",
+      "line": 28,
+      "urlHistory": [
+        "http://127.0.0.1:3217/perfil/smoke-restaurant"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-restaurant",
+        "businessName": "Negocio de ensayo restaurant",
+        "fixtureSource": "bootstrapped",
+        "fallbackTarget": {
+          "id": "smoke-group-restaurant-0",
+          "slug": "principal",
+          "name": "Platos",
+          "rootName": "Menú",
+          "sampleProduct": {
+            "slug": "smoke-product-restaurant-0",
+            "name": "Producto Smoke restaurant 0",
+            "hasWhatsApp": true,
+            "hasVariants": true,
+            "isOutOfStock": false
+          }
+        },
+        "ungroupedSampleProduct": {
+          "slug": "smoke-product-restaurant-2",
+          "name": "Producto Smoke restaurant 2",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [
+        {
+          "level": "warning",
+          "message": "Image with src \"/imgs/placeholder_productos.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "goto",
+          "title": null,
+          "params": {
+            "url": "/perfil/smoke-restaurant",
+            "timeout": 0,
+            "waitUntil": "load"
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:role=heading[name=\"Negocio de ensayo restaurant\"i]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "click",
+          "title": null,
+          "params": {
+            "selector": "internal:role=button[name=\"Productos\"s]",
+            "strict": true,
+            "timeout": 0
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: restaurant-premium.spec.ts >> Perfil restaurante premium >> mantiene navegación premium pero usa la experiencia base del catálogo\n- Location: e2e/smoke/restaurant-premium.spec.ts:28:7\n\n# Error details\n\n```\nTest timeout of 45000ms exceeded.\n```\n\n```\nError: locator.click: Test timeout of 45000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Productos', exact: true })\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/trace.zip"
+      },
+      "classificationEvidence": "Restaurant tab is Menú; group-based profiles default to inventory. Single active variants in cards are preselected for direct add.",
+      "classification": "B",
+      "publishedSource": "PerfilUsuarioHeader.tsx:192,783; ProductCard.tsx:163,595",
+      "correction": "Verify menu default, explicit Inicio to Menú transition, group selection, real contact URL and selected-variant cart payload.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 11
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 11
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 11
+          }
+        ]
+      }
+    },
+    {
+      "name": "puede volver del grupo al catálogo completo y regresar sin errores de auth",
+      "file": "restaurant-premium.spec.ts",
+      "line": 92,
+      "urlHistory": [
+        "http://127.0.0.1:3217/perfil/smoke-restaurant?tab=productos&group=principal"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-restaurant",
+        "businessName": "Negocio de ensayo restaurant",
+        "fixtureSource": "bootstrapped",
+        "fallbackTarget": {
+          "id": "smoke-group-restaurant-0",
+          "slug": "principal",
+          "name": "Platos",
+          "rootName": "Menú",
+          "sampleProduct": {
+            "slug": "smoke-product-restaurant-0",
+            "name": "Producto Smoke restaurant 0",
+            "hasWhatsApp": true,
+            "hasVariants": true,
+            "isOutOfStock": false
+          }
+        },
+        "ungroupedSampleProduct": {
+          "slug": "smoke-product-restaurant-2",
+          "name": "Producto Smoke restaurant 2",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [
+        {
+          "level": "warning",
+          "message": "Image with src \"/imgs/placeholder_productos.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "goto",
+          "title": null,
+          "params": {
+            "url": "/perfil/smoke-restaurant?tab=productos&group=principal",
+            "timeout": 0,
+            "waitUntil": "load"
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:testid=[data-testid=\"restaurant-catalog-view\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:role=heading[name=\"Producto Smoke restaurant 0\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toBeVisible\"",
+          "params": {
+            "selector": "internal:role=button[name=\"Ver todo el catálogo\"s]",
+            "expression": "to.be.visible",
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: restaurant-premium.spec.ts >> Perfil restaurante premium >> puede volver del grupo al catálogo completo y regresar sin errores de auth\n- Location: e2e/smoke/restaurant-premium.spec.ts:92:7\n\n# Error details\n\n```\nError: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Ver todo el catálogo', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByRole('button', { name: 'Ver todo el catálogo', exact: true })\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/trace.zip"
+      },
+      "classificationEvidence": "RestaurantGroupNav uses Todo to clear the group while retaining all inventory.",
+      "classification": "B",
+      "publishedSource": "RestaurantGroupNav.tsx:71; RestaurantCatalogView.tsx:290",
+      "correction": "Use the menu navigation Todo and verify URL/state, subgroup selection/order, ungrouped inventory, reload/detail/history.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 111
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 111
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "restaurant-premium.spec.ts",
+            "line": 111
+          }
+        ]
+      }
+    },
+    {
+      "name": "conserva la sección activa al volver desde el detalle",
+      "file": "traditional-profile.spec.ts",
+      "line": 25,
+      "urlHistory": [
+        "http://127.0.0.1:3217/perfil/smoke-traditional",
+        "http://127.0.0.1:3217/perfil/smoke-traditional?tab=productos"
+      ],
+      "session": [
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        },
+        {
+          "url": "http://127.0.0.1:3217/api/auth/session",
+          "status": 200,
+          "body": "null"
+        }
+      ],
+      "fixture": {
+        "slug": "smoke-traditional",
+        "businessName": "Negocio de ensayo traditional",
+        "product": {
+          "slug": "smoke-product-traditional-0",
+          "name": "Producto Smoke traditional 0",
+          "hasWhatsApp": true,
+          "hasVariants": false,
+          "isOutOfStock": false
+        }
+      },
+      "consoleWarningsAndErrors": [
+        {
+          "level": "warning",
+          "message": "Image with src \"/imgs/placeholder_productos.png\" has \"fill\" and parent element with invalid \"position\". Provided \"static\" should be one of absolute,fixed,relative."
+        }
+      ],
+      "networkFailures": [],
+      "lastActionsAndAssertions": [
+        {
+          "method": "goto",
+          "title": null,
+          "params": {
+            "url": "/perfil/smoke-traditional",
+            "timeout": 0,
+            "waitUntil": "load"
+          }
+        },
+        {
+          "method": "click",
+          "title": null,
+          "params": {
+            "selector": "internal:role=button[name=\"Productos\"s]",
+            "strict": true,
+            "timeout": 0
+          }
+        },
+        {
+          "method": "expect",
+          "title": "Expect \"toHaveURL\"",
+          "params": {
+            "expression": "to.have.url",
+            "expectedText": [
+              {
+                "regexSource": "\\/perfil\\/smoke-traditional\\?tab=productos",
+                "regexFlags": ""
+              }
+            ],
+            "expectedValue": {
+              "value": {
+                "v": "undefined"
+              },
+              "handles": []
+            },
+            "isNot": false,
+            "timeout": 10000
+          }
+        },
+        {
+          "method": "textContent",
+          "title": null,
+          "params": {
+            "selector": "[data-testid^=\"catalog-section-chip-\"] >> nth=0",
+            "strict": true,
+            "timeout": 0
+          }
+        },
+        {
+          "method": "click",
+          "title": null,
+          "params": {
+            "selector": "[data-testid^=\"catalog-section-chip-\"] >> nth=0",
+            "strict": true,
+            "timeout": 0
+          }
+        }
+      ],
+      "observedError": "# Instructions\n\n- Following Playwright test failed.\n- Explain why, be concise, respect Playwright best practices.\n- Provide a snippet of code with the fix, if possible.\n\n# Test info\n\n- Name: traditional-profile.spec.ts >> Perfil tradicional público >> conserva la sección activa al volver desde el detalle\n- Location: e2e/smoke/traditional-profile.spec.ts:25:7\n\n# Error details\n\n```\nTest timeout of 45000ms exceeded.\n```\n\n```\nError: locator.click: Test timeout of 45000ms exceeded.\nCall log:\n  - waiting for locator('[data-testid^=\"catalog-section-chip-\"]').first()\n    - locator resolved to <button aria-pressed=\"false\" data-testid=\"catalog-section-chip-camisas\" class=\"inline-flex h-8 min-w-max shrink-0 items-center justify-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors sm:h-9 sm:text-sm lg:h-10 lg:gap-2 lg:px-4 lg:text-[14px] border-transparent bg-transparent text-slate-500 hover:border-slate-200 hover:bg-white hover:text-slate-900\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    84 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n\n```\n\n",
+      "attachments": {
+        "screenshot": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/test-failed-1.png",
+        "video": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/video.webm",
+        "error-context": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/error-context.md",
+        "trace": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/baseline/test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/trace.zip"
+      },
+      "classificationEvidence": "Tipo de producto is a collapsed native details panel; Camisas is a valid but initially hidden section control.",
+      "classification": "B",
+      "publishedSource": "SectionFilterBar.tsx:380",
+      "correction": "Open the real panel, select Camisas, assert pressed state, section URL and contextual detail/return URLs with back/forward.",
+      "publishedAppCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "contractChangeCommit": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "after": {
+        "individual": "passed",
+        "completeRuns": [
+          {
+            "run": 1,
+            "status": "passed",
+            "file": "traditional-profile.spec.ts",
+            "line": 24
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "file": "traditional-profile.spec.ts",
+            "line": 24
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "file": "traditional-profile.spec.ts",
+            "line": 24
+          }
+        ]
+      }
+    }
+  ],
+  "branch": "fix/public-smoke-ci-isolation-20261130",
+  "validation": {
+    "retries": 0,
+    "individualCases": [
+      {
+        "name": "production-individual-1-guide",
+        "exit": 0,
+        "archiveExit": 0
+      },
+      {
+        "name": "production-individual-2-catalog",
+        "exit": 0,
+        "archiveExit": 0
+      },
+      {
+        "name": "production-individual-3-product",
+        "exit": 0,
+        "archiveExit": 0
+      },
+      {
+        "name": "production-individual-4-restaurant",
+        "exit": 0,
+        "archiveExit": 0
+      },
+      {
+        "name": "production-individual-5-menu",
+        "exit": 0,
+        "archiveExit": 0
+      },
+      {
+        "name": "production-individual-6-section",
+        "exit": 0,
+        "archiveExit": 0
+      }
+    ],
+    "completeRuns": [
+      {
+        "name": "production-full-1",
+        "directory": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/production-full-1",
+        "stats": {
+          "startTime": "2026-12-01T19:03:47.317Z",
+          "duration": 170845.487,
+          "expected": 14,
+          "skipped": 0,
+          "unexpected": 0,
+          "flaky": 0
+        },
+        "coldNext": true,
+        "identity": {
+          "database": "myckeo_smoke_1796151227139772_1",
+          "role": "smoke_ci",
+          "version": "16.16 (Debian 16.16-1.pgdg13+1)",
+          "marker": "myckeo-public-smoke:1796151227139772:1"
+        },
+        "postgres": {
+          "image": "postgres:16",
+          "tmpfs": {
+            "/var/lib/postgresql/data": "rw"
+          },
+          "mounts": [],
+          "ports": {
+            "5432/tcp": [
+              {
+                "HostIp": "127.0.0.1",
+                "HostPort": "59688"
+              }
+            ]
+          }
+        },
+        "fingerprints": [
+          [
+            "created",
+            "c11b5fc987900762fe624bac75cd8519ac0389669e64895cf962a93934420aaf"
+          ],
+          [
+            "reused",
+            "c11b5fc987900762fe624bac75cd8519ac0389669e64895cf962a93934420aaf"
+          ],
+          [
+            "reused",
+            "c11b5fc987900762fe624bac75cd8519ac0389669e64895cf962a93934420aaf"
+          ]
+        ],
+        "contentDigest": "9b696832ccdc186151ee374038148bd920afb700effb83360c4f8777086e956a",
+        "counts": {
+          "AccountClaim": 0,
+          "BusinessAvailability": 0,
+          "CatalogGroup": 6,
+          "CatalogGroupProduct": 4,
+          "Category": 2,
+          "Contactos": 0,
+          "DeliveryData": 0,
+          "Encuesta": 0,
+          "EncuestaPregunta": 0,
+          "Follow": 0,
+          "Image": 7,
+          "Interaccion": 0,
+          "Media": 0,
+          "Negocio": 3,
+          "NegocioCategory": 3,
+          "NegocioSection": 3,
+          "Order": 0,
+          "OrderItem": 0,
+          "OrderStatusHistory": 0,
+          "PasswordResetToken": 0,
+          "Pregunta": 0,
+          "Product": 7,
+          "ProductAttribute": 0,
+          "ProductImageGeneration": 0,
+          "ProductSection": 7,
+          "ProductVariant": 1,
+          "ProductVariantOption": 1,
+          "Publicacion": 0,
+          "PublicacionProducto": 0,
+          "Resena": 0,
+          "Reservation": 0,
+          "ReservationCapability": 0,
+          "ReservationOperation": 0,
+          "Respuesta": 0,
+          "Section": 3,
+          "Servicio": 0,
+          "Transaction": 0,
+          "Usuario": 3
+        },
+        "cleanup": {
+          "remainingContainers": [],
+          "appClosed": true
+        }
+      },
+      {
+        "name": "production-full-2",
+        "directory": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/production-full-2",
+        "stats": {
+          "startTime": "2026-12-01T19:16:56.519Z",
+          "duration": 132692.041,
+          "expected": 14,
+          "skipped": 0,
+          "unexpected": 0,
+          "flaky": 0
+        },
+        "coldNext": true,
+        "identity": {
+          "database": "myckeo_smoke_1796152005146741_1",
+          "role": "smoke_ci",
+          "version": "16.16 (Debian 16.16-1.pgdg13+1)",
+          "marker": "myckeo-public-smoke:1796152005146741:1"
+        },
+        "postgres": {
+          "image": "postgres:16",
+          "tmpfs": {
+            "/var/lib/postgresql/data": "rw"
+          },
+          "mounts": [],
+          "ports": {
+            "5432/tcp": [
+              {
+                "HostIp": "127.0.0.1",
+                "HostPort": "51322"
+              }
+            ]
+          }
+        },
+        "fingerprints": [
+          [
+            "created",
+            "ddfaad5bd2f02a87d5ba28b90787293b979bbfaf40779a64a197beb94250b1f9"
+          ],
+          [
+            "reused",
+            "ddfaad5bd2f02a87d5ba28b90787293b979bbfaf40779a64a197beb94250b1f9"
+          ],
+          [
+            "reused",
+            "ddfaad5bd2f02a87d5ba28b90787293b979bbfaf40779a64a197beb94250b1f9"
+          ]
+        ],
+        "contentDigest": "9b696832ccdc186151ee374038148bd920afb700effb83360c4f8777086e956a",
+        "counts": {
+          "AccountClaim": 0,
+          "BusinessAvailability": 0,
+          "CatalogGroup": 6,
+          "CatalogGroupProduct": 4,
+          "Category": 2,
+          "Contactos": 0,
+          "DeliveryData": 0,
+          "Encuesta": 0,
+          "EncuestaPregunta": 0,
+          "Follow": 0,
+          "Image": 7,
+          "Interaccion": 0,
+          "Media": 0,
+          "Negocio": 3,
+          "NegocioCategory": 3,
+          "NegocioSection": 3,
+          "Order": 0,
+          "OrderItem": 0,
+          "OrderStatusHistory": 0,
+          "PasswordResetToken": 0,
+          "Pregunta": 0,
+          "Product": 7,
+          "ProductAttribute": 0,
+          "ProductImageGeneration": 0,
+          "ProductSection": 7,
+          "ProductVariant": 1,
+          "ProductVariantOption": 1,
+          "Publicacion": 0,
+          "PublicacionProducto": 0,
+          "Resena": 0,
+          "Reservation": 0,
+          "ReservationCapability": 0,
+          "ReservationOperation": 0,
+          "Respuesta": 0,
+          "Section": 3,
+          "Servicio": 0,
+          "Transaction": 0,
+          "Usuario": 3
+        },
+        "cleanup": {
+          "remainingContainers": [],
+          "appClosed": true
+        }
+      },
+      {
+        "name": "production-full-3",
+        "directory": "/home/nico/myckeo-evidence/public-smoke-recovery-20261201/production-full-3",
+        "stats": {
+          "startTime": "2026-12-01T19:27:38.172Z",
+          "duration": 131289.74000000002,
+          "expected": 14,
+          "skipped": 0,
+          "unexpected": 0,
+          "flaky": 0
+        },
+        "coldNext": true,
+        "identity": {
+          "database": "myckeo_smoke_1796152755153589_1",
+          "role": "smoke_ci",
+          "version": "16.16 (Debian 16.16-1.pgdg13+1)",
+          "marker": "myckeo-public-smoke:1796152755153589:1"
+        },
+        "postgres": {
+          "image": "postgres:16",
+          "tmpfs": {
+            "/var/lib/postgresql/data": "rw"
+          },
+          "mounts": [],
+          "ports": {
+            "5432/tcp": [
+              {
+                "HostIp": "127.0.0.1",
+                "HostPort": "51954"
+              }
+            ]
+          }
+        },
+        "fingerprints": [
+          [
+            "created",
+            "51edb4826f2462e80d60d72cf513012b14b1dca51addd0bb9f81870b1ac09966"
+          ],
+          [
+            "reused",
+            "51edb4826f2462e80d60d72cf513012b14b1dca51addd0bb9f81870b1ac09966"
+          ],
+          [
+            "reused",
+            "51edb4826f2462e80d60d72cf513012b14b1dca51addd0bb9f81870b1ac09966"
+          ]
+        ],
+        "contentDigest": "9b696832ccdc186151ee374038148bd920afb700effb83360c4f8777086e956a",
+        "counts": {
+          "AccountClaim": 0,
+          "BusinessAvailability": 0,
+          "CatalogGroup": 6,
+          "CatalogGroupProduct": 4,
+          "Category": 2,
+          "Contactos": 0,
+          "DeliveryData": 0,
+          "Encuesta": 0,
+          "EncuestaPregunta": 0,
+          "Follow": 0,
+          "Image": 7,
+          "Interaccion": 0,
+          "Media": 0,
+          "Negocio": 3,
+          "NegocioCategory": 3,
+          "NegocioSection": 3,
+          "Order": 0,
+          "OrderItem": 0,
+          "OrderStatusHistory": 0,
+          "PasswordResetToken": 0,
+          "Pregunta": 0,
+          "Product": 7,
+          "ProductAttribute": 0,
+          "ProductImageGeneration": 0,
+          "ProductSection": 7,
+          "ProductVariant": 1,
+          "ProductVariantOption": 1,
+          "Publicacion": 0,
+          "PublicacionProducto": 0,
+          "Resena": 0,
+          "Reservation": 0,
+          "ReservationCapability": 0,
+          "ReservationOperation": 0,
+          "Respuesta": 0,
+          "Section": 3,
+          "Servicio": 0,
+          "Transaction": 0,
+          "Usuario": 3
+        },
+        "cleanup": {
+          "remainingContainers": [],
+          "appClosed": true
+        }
+      }
+    ],
+    "verifiedCaseCount": 42,
+    "securityPassed": 16,
+    "additionalRegressionsPassed": 14,
+    "entrypointRejections": 4,
+    "githubWorkflowRun": null,
+    "applicationSourceChanged": false,
+    "schemaChanged": false,
+    "migrationReplayValidated": false,
+    "decision": "GO local review/integration; real GitHub validation pending"
+  },
+  "additionalEnvironmentFinding": {
+    "classification": "C",
+    "before": {
+      "passed": 13,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "server": "next dev"
+    },
+    "correction": "verified isolated next build + next start; explicit anonymous session readiness; assertions and per-test limits preserved",
+    "afterCompleteRuns": 3,
+    "afterPassed": 42,
+    "afterFailed": 0
+  }
+}

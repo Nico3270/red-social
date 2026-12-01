@@ -47,6 +47,7 @@ jobs:
       SMOKE_HOST: 127.0.0.1
       SMOKE_PORT: "3100"
       SMOKE_BOOTSTRAP_FIXTURES: "1"
+      SMOKE_EXPECTED_TESTS: "14"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -83,20 +84,31 @@ jobs:
       - name: Test database rejection safeguards
         run: pnpm run smoke:security
 
+      - name: Test fixture reuse, results and process environment safeguards
+        run: node --test scripts/smoke-fixture-state.test.mjs scripts/smoke-results.test.mjs scripts/smoke-process-env.test.mjs
+
       - name: Verify identity and prepare isolated schema
         run: pnpm run smoke:db:prepare
 
-      - name: Generate complete synthetic fixtures
-        run: pnpm run smoke:fixtures
+      - name: Generate and verify idempotent synthetic fixtures
+        run: |
+          pnpm run smoke:fixtures
+          pnpm run smoke:fixtures
 
       - name: Typecheck
         run: pnpm run typecheck
+
+      - name: Build isolated public application
+        run: pnpm run smoke:build
 
       - name: Install Playwright browsers
         run: pnpm exec playwright install --with-deps chromium
 
       - name: Run smoke suite
         run: pnpm run smoke
+
+      - name: Verify no database state contamination
+        run: pnpm run smoke:fixtures
 
       - name: Upload Playwright artifacts
         if: always()
@@ -109,8 +121,9 @@ jobs:
             playwright-report
             test-results/playwright
             e2e/smoke/.generated/fixtures.json
+            e2e/smoke/.generated/bootstrap-state.json
+            e2e/smoke/.generated/startup.json
           include-hidden-files: true
-
 
       # GitHub's native service teardown removes postgres and its tmpfs when the
       # job ends, including failure/cancellation. No shared or persistent volumes.

@@ -1,3 +1,5 @@
+import { dismissConsent } from "./lib/public-flow";
+import { reloadPublicPage } from "./lib/session-observer";
 import { expect, test } from "./lib/public-test";
 import { smokeFixtures } from "./lib/fixtures";
 
@@ -41,9 +43,7 @@ for (const variant of [false, true]) {
       : smokeFixtures.traditionalProfile.product;
     await page.goto(`/producto/${product.slug}`);
     // Dismiss the real consent UI before using a modal near the viewport bottom.
-    await page
-      .getByRole("button", { name: "Decline cookies", exact: true })
-      .click();
+    await dismissConsent(page);
     await page.getByTestId("product-detail-cart-trigger").click();
     if (variant) {
       const dialog = page.getByRole("dialog");
@@ -72,7 +72,7 @@ for (const variant of [false, true]) {
     expect(lines[0].productVariantId).toBe(
       variant ? "smoke-variant-restaurant" : null,
     );
-    await page.reload();
+    await reloadPublicPage(page);
     expect(
       await page.evaluate(() => localStorage.getItem("carro_negocios")),
     ).toBe(stored);

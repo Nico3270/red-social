@@ -34,7 +34,8 @@ export interface TraditionalSmokeProfileFixture extends SmokeProfileFixture {
 export interface CatalogGroupsSmokeProfileFixture extends SmokeProfileFixture {
   fixtureSource: Exclude<SmokeCatalogGroupsProfileStatus, "missing">;
   fallbackTarget: SmokeGroupTargetFixture;
-  ungroupedSampleProduct?: SmokeProductFixture | null;
+  secondaryTarget: SmokeGroupTargetFixture;
+  ungroupedSampleProduct: SmokeProductFixture;
 }
 
 export interface SmokeFixtures {
@@ -45,7 +46,7 @@ export interface SmokeFixtures {
   catalogGroupsProfileStatus: SmokeCatalogGroupsProfileStatus;
   catalogGroupsProfileReason?: string;
   traditionalProfile: TraditionalSmokeProfileFixture;
-  catalogGroupsProfile?: CatalogGroupsSmokeProfileFixture | null;
+  catalogGroupsProfile: CatalogGroupsSmokeProfileFixture;
   restaurantProfile: CatalogGroupsSmokeProfileFixture;
 }
 
@@ -66,6 +67,9 @@ try {
 }
 export const smokeFixtures = fixturesData;
 if (
+  smokeFixtures.fixtureVersion !== 4 ||
+  !smokeFixtures.catalogGroupsProfile?.secondaryTarget?.sampleProduct ||
+  !smokeFixtures.restaurantProfile?.secondaryTarget?.sampleProduct ||
   smokeFixtures.isolation?.runId !== process.env.SMOKE_RUN_ID ||
   smokeFixtures.isolation?.attempt !== process.env.SMOKE_RUN_ATTEMPT ||
   !smokeFixtures.catalogGroupsProfile?.ungroupedSampleProduct ||
@@ -77,19 +81,8 @@ if (
   );
 }
 
-export function getCatalogGroupsProfileFixture(): CatalogGroupsSmokeProfileFixture | null {
-  return smokeFixtures.catalogGroupsProfile ?? null;
-}
-
-export function getCatalogGroupsProfileSkipReason(): string | null {
-  if (smokeFixtures.catalogGroupsProfile) {
-    return null;
-  }
-
-  return (
-    smokeFixtures.catalogGroupsProfileReason ??
-    "No hay fixture de CatalogGroups no-restaurante disponible para esta base."
-  );
+export function getCatalogGroupsProfileFixture(): CatalogGroupsSmokeProfileFixture {
+  return smokeFixtures.catalogGroupsProfile;
 }
 
 export function getTraditionalProfileUrl(slug: string, search = ""): string {
