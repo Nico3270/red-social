@@ -27,9 +27,11 @@ test.describe("Perfil restaurante premium", () => {
     const inicio = page
       .getByRole("navigation", { name: "Contenido del negocio" })
       .getByRole("button", { name: "Inicio", exact: true });
-    // Group-based profiles open inventory by default. Explicit Inicio is distinct.
-    await expect(menu).toHaveAttribute("aria-pressed", "true");
-    await inicio.click();
+    // General entry opens mixed Inicio; commercial intent keeps its destination.
+    await expect(inicio).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator("[data-profile-home]")).toBeVisible();
+    await expect(menu).toHaveAttribute("aria-pressed", "false");
+    await page.goto(getTraditionalProfileUrl(fixture.slug, "?tab=inicio"));
     await expectProfileUrl(page, fixture.slug, { tab: "inicio" });
     await expect(inicio).toHaveAttribute("aria-pressed", "true");
     await menu.click();

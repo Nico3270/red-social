@@ -13,6 +13,9 @@ test.describe("Guía pública del perfil", () => {
     const fixture = smokeFixtures.traditionalProfile;
     await page.goto(getTraditionalProfileUrl(fixture.slug));
     await dismissConsent(page);
+    const help = page.locator("[data-profile-home] details");
+    await expect(help).not.toHaveAttribute("open", "");
+    await help.locator("summary").click();
     await expect(page.getByTestId("business-guide-section")).toBeVisible();
     const entry = page.getByTestId("business-guide-entry");
     await expect(entry).toBeVisible();
@@ -33,6 +36,7 @@ test.describe("Guía pública del perfil", () => {
     await expect(
       page.getByRole("button", { name: "Inicio", exact: true }),
     ).toHaveAttribute("aria-pressed", "true");
+    await help.locator("summary").click();
     await expect(entry).toBeVisible();
 
     // Curated recommendations remain a separate, user-opened secondary flow.

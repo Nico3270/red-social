@@ -19,6 +19,18 @@ test.describe("Perfil tradicional público", () => {
     await expectProfileUrl(page, fixture.slug, { tab: "productos" });
     await expect(tab).toHaveAttribute("aria-pressed", "true");
     await expect(productCard(page, fixture.product.slug)).toBeVisible();
+    const favorite = productCard(page, fixture.product.slug).getByRole(
+      "button",
+      {
+        name: `Guardar ${fixture.product.name} en favoritos`,
+        exact: true,
+      },
+    );
+    await expect(favorite).toHaveAttribute("aria-pressed", "false");
+    await favorite.click();
+    await expect(favorite).toHaveAttribute("aria-pressed", "true");
+    await page.reload();
+    await expect(favorite).toHaveAttribute("aria-pressed", "true");
   });
 
   test("conserva la sección activa al volver desde el detalle", async ({
