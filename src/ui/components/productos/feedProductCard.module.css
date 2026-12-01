@@ -943,3 +943,12 @@
   .feed .cart:not(:disabled):active::before { background: #942640; }
   .feed .whatsapp:active::before { background: #155e41; }
 }
+
+/* Leave a readable business identity beside its own social controls. */
+@media (min-width: 769px) {
+ .header { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px; }
+ .businessName { white-space: normal; overflow-wrap: anywhere; font-size: 13px; line-height: 18px; }
+ .businessLabel { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+ .headerActions { gap: 2px; }
+ .desktopCompact .desktopAvatar { display: none; }
+}
