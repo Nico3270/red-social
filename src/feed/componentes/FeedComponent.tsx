@@ -433,15 +433,16 @@ export default function FeedComponent({
     servicesQuery,
     businessesQuery,
   ];
+  const eligibleItems = getItemsForTab(activeTab);
   const initialReady =
     activeTab === "Para ti"
-      ? isInitialCompositionReady(sourceQueries)
+      ? isInitialCompositionReady(sourceQueries, eligibleItems.length > 0)
       : !queries[activeTab].isPending;
   const composition = useRef({ scope: historyScope, committed: false });
   if (composition.current.scope !== historyScope)
     composition.current = { scope: historyScope, committed: false };
   if (initialReady) composition.current.committed = true;
-  const items = composition.current.committed ? getItemsForTab(activeTab) : [];
+  const items = composition.current.committed ? eligibleItems : [];
   useFeedExposure(feedRoot, historyScope, items, addSeenId);
   const hasMore =
     activeTab === "Para ti"

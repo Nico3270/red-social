@@ -626,7 +626,7 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
         return (
           <section key={tier} data-desktop-tier={tier} aria-label={label} className={desktop.tier}>
             {tier > 0 && <h2 className={desktop.tierTitle}>{label}</h2>}
-            <div className={`${desktop.columns} ${side.length ? "" : desktop.single}`}>
+            <div className={desktop.columns}>
               <div className={desktop.main}>
                 {main.map(block => (
                   <div key={`${block.items[0].type}-${block.items[0].id}`} className={block.kind === "commerce" ? desktop.commerce : desktop.publication}>
@@ -891,7 +891,6 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
 
       <div className={desktop.feedContent}>
       {renderCategoryFilter()}
-      {hasSourceError && <div className={desktop.sourceNotice} role="alert">No pudimos cargar {socialState === "error" ? "las publicaciones" : "parte del contenido"}. <button type="button" onClick={onRetry}>Volver a intentar</button></div>}
       {activeTab === "Para ti" && !isInitialLoading && emptySocialNotice.current.show && <p className={desktop.sourceNotice}>No hay publicaciones disponibles en {ciudad || "este ámbito"}. Puedes seguir descubriendo su oferta.</p>}
 
       <motion.div
@@ -963,6 +962,9 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
           </>
         )}
       </motion.div>
+
+      {/* Append late errors below existing cards to preserve exposed positions. */}
+      {hasSourceError && <div className={desktop.sourceNotice} role="alert">No pudimos cargar {socialState === "error" ? "las publicaciones" : "parte del contenido"}. <button type="button" onClick={onRetry}>Volver a intentar</button></div>}
 
       {isLoadingNext && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mt-4">

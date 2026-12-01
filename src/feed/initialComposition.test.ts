@@ -51,3 +51,52 @@ test("continuation preserves commercial and social cards when a social retry arr
   expect(next.main[1].items[0].id).toBe("slow-publication");
   expect(previous.main).toHaveLength(1);
 });
+
+test("ready social content is not blocked by pending secondary sources", () => {
+  expect(
+    isInitialCompositionReady(
+      [
+        { isPending: false },
+        { isPending: false },
+        { isPending: true },
+        { isPending: true },
+      ],
+      true,
+    ),
+  ).toBe(true);
+});
+test("fast products still wait for publications even when locally eligible", () => {
+  expect(
+    isInitialCompositionReady(
+      [
+        { isPending: true },
+        { isPending: false },
+        { isPending: true },
+        { isPending: true },
+      ],
+      true,
+    ),
+  ).toBe(false);
+});
+test("an empty social response can release local commerce without waiting for services", () => {
+  expect(
+    isInitialCompositionReady(
+      [{ isPending: false }, { isPending: false }, { isPending: true }],
+      true,
+    ),
+  ).toBe(true);
+  expect(
+    isInitialCompositionReady(
+      [{ isPending: false }, { isPending: true }],
+      false,
+    ),
+  ).toBe(false);
+});
+test("a true empty state waits for resolution of all sources", () => {
+  expect(
+    isInitialCompositionReady(
+      [{ isPending: false }, { isPending: false }],
+      false,
+    ),
+  ).toBe(true);
+});

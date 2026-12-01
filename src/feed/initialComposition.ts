@@ -1,6 +1,7 @@
 export const FEED_SOURCE_TIMEOUT_MS = 12000;
 /** Query promises may settle independently; commit the initial composition once
- * every source has either data or an explicit failure. A hung action is bounded. */
+ * social source has settled and eligible local data exists. Secondary sources
+ * must not hold useful content; only a true empty state waits for all sources. */
 export async function withFeedDeadline<T>(
   request: Promise<T>,
   timeout = FEED_SOURCE_TIMEOUT_MS,
@@ -25,6 +26,10 @@ export async function withFeedDeadline<T>(
 }
 export function isInitialCompositionReady(
   sources: Array<{ isPending: boolean }>,
+  hasEligibleItems = false,
 ) {
-  return sources.every((source) => !source.isPending);
+  // Callers put publications first. Never seed commerce ahead of an unresolved
+  // social response; geographic eligibility is decided before this boundary.
+  if (sources[0]?.isPending) return false;
+  return hasEligibleItems || sources.every((source) => !source.isPending);
 }
