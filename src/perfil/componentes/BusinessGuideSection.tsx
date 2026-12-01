@@ -234,7 +234,7 @@ export function BusinessGuideSection({
       return;
     }
 
-    trackGuideShortcut("route:recent", "Ver lo mas reciente", "route");
+    trackGuideShortcut("route:recent", "Ver publicaciones", "route");
     onViewPublications();
   }, [onViewPublications, trackGuideShortcut]);
 
@@ -294,7 +294,7 @@ export function BusinessGuideSection({
 
     return {
       id: "primary:social",
-      label: "Ver lo mas reciente",
+      label: "Ver publicaciones",
       description: "Conoce el movimiento y las novedades del negocio",
       icon: "social",
       onActivate: handleViewRecent,
@@ -488,11 +488,11 @@ export function BusinessGuideSection({
     if (hasSocialPresence && primaryCta.id !== "primary:social") {
       items.push({
         id: "route:recent",
-        label: "Ver lo mas reciente",
+        label: "Ver publicaciones",
         description:
           publicationCount > 1
             ? `${publicationCount} publicaciones activas del negocio`
-            : "La ultima novedad publicada por el negocio",
+            : "Publicaciones compartidas por el negocio",
         icon: "social",
         tone: "social",
         onActivate: handleViewRecent,
@@ -593,7 +593,7 @@ export function BusinessGuideSection({
       description: truncateText(description, 112),
       meta:
         publicationCount > 1
-          ? `${publicationCount} publicaciones recientes`
+          ? `${publicationCount} publicaciones del negocio`
           : publicationTypeLabels[recentPublication.tipo],
       imageSrc: getPublicationImageSrc(recentPublication),
       actionLabel: "Ver publicaciones",

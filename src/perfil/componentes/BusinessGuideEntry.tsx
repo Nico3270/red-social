@@ -281,47 +281,19 @@ const getPresetPriority = (
 
 const buildGuideCopy = ({
   vertical,
-  hasSocialTeaser,
-  isCommercialPanelOpen,
-  hasCommercialRoute,
 }: {
   vertical: BusinessGuideVertical;
   hasSocialTeaser: boolean;
   isCommercialPanelOpen: boolean;
   hasCommercialRoute: boolean;
 }) => {
-  if (vertical === "restaurant") {
-    return {
-      eyebrow: "Inicio del negocio",
-      title: "¿Que buscas hoy?",
-      subtitle: hasSocialTeaser
-        ? "Puedes entrar directo al menu, ver una novedad reciente o escribir al negocio sin pasar por una capa intermedia."
-        : "Te ayudamos a empezar por el menu real, una accion directa o una ruta util sin saturarte de opciones.",
-      panelTitle: "Atajos para elegir mas rapido",
-      panelSubtitle:
-        "El menu principal ya vive en Productos. Aqui dejamos solo accesos utiles para entrar con mas precision.",
-      helper: hasCommercialRoute
-        ? isCommercialPanelOpen
-          ? "El acceso principal ya va directo a Productos; estos atajos quedan como apoyo rapido."
-          : "El menu principal te lleva directo a Productos y estos atajos quedan como apoyo secundario."
-        : "Mantenemos esta entrada ligera para que Inicio respire mejor.",
-    };
-  }
-
   return {
-    eyebrow: "Inicio del negocio",
-    title: "¿Que buscas hoy?",
-    subtitle: hasSocialTeaser
-      ? "Puedes explorar el catalogo real, ver lo mas reciente o entrar por una accion directa segun lo que necesites."
-      : "Agrupamos solo las decisiones mas utiles para que Inicio se sienta claro, cercano y facil de usar.",
-    panelTitle: vertical === "generic" ? "Atajos para empezar mejor" : "Atajos del catalogo",
-    panelSubtitle:
-      "El acceso principal ya lleva al catalogo real. Esta capa queda solo como ayuda para elegir rutas mas precisas.",
-    helper: hasCommercialRoute
-      ? isCommercialPanelOpen
-        ? "El CTA principal ya abre Productos y estos accesos quedan como apoyo contextual."
-        : "La capa guiada queda como apoyo opcional, no como una segunda experiencia de menu."
-      : "Esta vista prioriza una entrada clara y una senal viva del negocio.",
+    eyebrow: "Explorar",
+    title: vertical === "restaurant" ? "Encuentra tu próximo plato" : "Encuentra lo que necesitas",
+    subtitle: "Elige una opción para explorar la oferta del negocio.",
+    panelTitle: "Opciones para explorar",
+    panelSubtitle: "Filtra por tus preferencias o consulta la oferta completa.",
+    helper: "Consulta los detalles de cada opción antes de elegir.",
   };
 };
 
@@ -424,11 +396,7 @@ export function BusinessGuideEntry({
                 </span>
 
                 <div className="flex items-center gap-2">
-                  {isPrimaryChoice && (
-                    <span className="rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-sky-100">
-                      Principal
-                    </span>
-                  )}
+
                   <FaArrowRight
                     className={clsx(
                       "mt-0.5 shrink-0 text-[11px] transition",

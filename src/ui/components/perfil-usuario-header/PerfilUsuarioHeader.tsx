@@ -1,4 +1,5 @@
 "use client";
+import { resolveProfileEntry } from "@/perfil/helpers/profile-entry";
 
 import React, {
   useCallback,
@@ -46,7 +47,6 @@ import {
   getFirstValidGroup,
   isValidGroup,
   resolveGroupSlugToIdInTree,
-  urlParamToTab,
 } from "@/perfil/helpers/catalog-group-url";
 import {
   resolveSectionSlugToId,
@@ -151,7 +151,6 @@ type ProfileTab =
 export default function PerfilUsuarioHeader({
   productos = [],
   publicaciones = [],
-  activeTabComponent,
   informacionNegocio,
   resumenPerfil,
   catalogPreloadData,
@@ -171,48 +170,9 @@ export default function PerfilUsuarioHeader({
       (catalogPreloadData?.catalogGroupsTree ?? []) as CatalogGroupTreeNode[],
     [catalogPreloadData?.catalogGroupsTree],
   );
-  const shouldDefaultToProducts = useMemo(() => {
-    if (tabFromUrl) {
-      return false;
-    }
-
-    const productCount = resumenPerfil?.productos ?? productos.length ?? 0;
-    const publicationCount = resumenPerfil?.publicaciones ?? 0;
-    const serviceCount = resumenPerfil?.servicios ?? 0;
-    const reviewCount = resumenPerfil?.reseñas ?? 0;
-    const maxNonProductCount = Math.max(
-      publicationCount,
-      serviceCount,
-      reviewCount,
-    );
-    const hasCatalogGroups = Boolean(
-      catalogPreloadData?.hasCatalogGroups &&
-        (catalogPreloadData?.catalogGroupsTree?.length ?? 0) > 0,
-    );
-    const hasRestaurantMenu = Boolean(catalogPreloadData?.isRestaurantMenuMode);
-    const hasStrongTraditionalCatalog =
-      productCount >= 12 && productCount >= Math.max(1, maxNonProductCount) * 2;
-
-    return hasRestaurantMenu || hasCatalogGroups || hasStrongTraditionalCatalog;
-  }, [
-    catalogPreloadData?.catalogGroupsTree,
-    catalogPreloadData?.hasCatalogGroups,
-    catalogPreloadData?.isRestaurantMenuMode,
-    tabFromUrl,
-    productos.length,
-    resumenPerfil?.productos,
-    resumenPerfil?.publicaciones,
-    resumenPerfil?.reseñas,
-    resumenPerfil?.servicios,
-  ]);
   const requestedTab = useMemo(
-    () =>
-      ((tabFromUrl
-        ? urlParamToTab(tabFromUrl)
-        : shouldDefaultToProducts
-          ? "Productos"
-          : activeTabComponent) as ProfileTab) || "Inicio",
-    [activeTabComponent, tabFromUrl, shouldDefaultToProducts],
+    () => resolveProfileEntry(tabFromUrl, groupSlugFromUrl, sectionSlugFromUrl),
+    [tabFromUrl, groupSlugFromUrl, sectionSlugFromUrl],
   );
   const requestedGroupIdFromUrl = useMemo(
     () => resolveGroupSlugToIdInTree(groupSlugFromUrl, catalogGroupsTree),
@@ -488,7 +448,7 @@ export default function PerfilUsuarioHeader({
             ? (resolveSectionIdToSlug(retainedSectionId) ?? undefined)
             : undefined,
         );
-        // A bare URL defaults to the menu; preserve an explicit Inicio intent.
+        // Keep the selected Inicio intent explicit in navigation history.
         navigateToProfileUrl(
           tab === "Inicio" ? `${nextUrl}?tab=inicio` : nextUrl,
           "push",

@@ -177,7 +177,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
   };
 
   return (
-    <div className="sm:mt-40 p-2">
+    <div className="p-2">
       {/* 🧾 Datos estructurados para Google */}
       <script
         type="application/ld+json"

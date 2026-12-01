@@ -6,6 +6,7 @@ import { useSession } from "next-auth/react";
 import { useRouter, usePathname } from "next/navigation";
 import CookieConsent from "react-cookie-consent";
 import Link from "next/link";
+import { MotionConfig } from "framer-motion";
 import React, { useState, useEffect } from "react";
 import mobile from "@/ui/components/topMenuMobile/mobileExperience.module.css";
 
@@ -56,6 +57,7 @@ export default function CatalogoLayout({ children }: { children: React.ReactNode
   }, []);
 
   return (
+    <MotionConfig reducedMotion="user">
     <DiscoveryCategoriesProvider>
     <div className={`${mobile.shell} bg-white min-h-screen flex flex-col relative`}>
       <div className={mobile.menuHost} data-mobile-profile={pathname?.startsWith("/perfil/") || undefined}>{isMobile ? <TopMenuMobile /> : <TopMenu />}</div>
@@ -128,5 +130,6 @@ export default function CatalogoLayout({ children }: { children: React.ReactNode
       </footer>
     </div>
     </DiscoveryCategoriesProvider>
+    </MotionConfig>
   );
 }
