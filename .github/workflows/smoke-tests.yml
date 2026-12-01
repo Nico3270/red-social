@@ -85,7 +85,7 @@ jobs:
         run: pnpm run smoke:security
 
       - name: Test fixture reuse, results and process environment safeguards
-        run: node --test scripts/smoke-fixture-state.test.mjs scripts/smoke-results.test.mjs scripts/smoke-process-env.test.mjs
+        run: node --test scripts/smoke-fixture-state.test.mjs scripts/smoke-results.test.mjs scripts/smoke-process-env.test.mjs scripts/check-smoke-app-stopped.test.mjs
 
       - name: Verify identity and prepare isolated schema
         run: pnpm run smoke:db:prepare
@@ -105,7 +105,12 @@ jobs:
         run: pnpm exec playwright install --with-deps chromium
 
       - name: Run smoke suite
+        id: smoke
         run: pnpm run smoke
+
+      - name: Verify local application stopped
+        if: always() && (steps.smoke.outcome == 'success' || steps.smoke.outcome == 'failure')
+        run: node scripts/check-smoke-app-stopped.mjs
 
       - name: Verify no database state contamination
         run: pnpm run smoke:fixtures
