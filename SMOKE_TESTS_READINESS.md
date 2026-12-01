@@ -1,108 +1,81 @@
-# Smoke Tests Readiness
+# Public smoke: CI aislada
 
-## Objetivo
+La suite utiliza exclusivamente PostgreSQL 16 temporal, con credenciales sintéticas y una base por ejecución. No configurar secretos `DATABASE_URL` ni `SMOKE_DATABASE_URL` para este workflow. Eliminar el bloqueo de entorno permite descubrir los fallos de producto/contrato pendientes; no implica que la suite esté verde.
 
-Esta base mantiene smoke tests reales sobre rutas públicas críticas con Playwright y fixtures generadas contra la base activa.
+## Arquitectura y protección
 
-## Cómo se generan las fixtures
+`.github/workflows/smoke-tests.yml` atiende `pull_request`, `push` a `main` y `workflow_dispatch`, en un runner hospedado `ubuntu-24.04`. Usa Node 20.20.0, pnpm 10.19.0 y las versiones del lockfile: Prisma/client 6.18.0, Next.js 15.5.9 y Playwright 1.59.1.
 
-- El perfil tradicional se resuelve desde un negocio real con producto disponible y sin CatalogGroups activos.
-- El perfil restaurante se resuelve desde un negocio real con CatalogGroups y modo restaurante.
-- El perfil CatalogGroups no-restaurante se resuelve en este orden:
-	1. negocio real ya existente en la base
-	2. fixture estable bootstrap si se activa SMOKE_BOOTSTRAP_FIXTURES=1
-	3. omisión explícita y documentada si ninguna de las dos opciones existe
+1. GitHub crea un servicio `postgres:16`, con almacenamiento `tmpfs` y puerto publicado únicamente en `127.0.0.1`.
+2. La base se llama `myckeo_smoke_<run_id>_<run_attempt>`. El usuario y la contraseña son sintéticos y exclusivos de pruebas.
+3. Antes de instalar dependencias se verifica la configuración de la URL, la imagen del servicio, la identidad SQL y PostgreSQL 16. Se marca **únicamente** esa base recién creada mediante un comentario de base de datos ligado a la ejecución.
+4. Se instalan dependencias con `--frozen-lockfile` y se genera explícitamente el cliente Prisma.
+5. Las pruebas de seguridad comprueban los rechazos y la supresión de conexiones/credenciales en mensajes de error.
+6. Antes de preparar el esquema, el programa verifica vía Prisma `current_database`, `current_user`, versión 16 y comentario de identidad. Exige que `public` no contenga tablas. Aplica `prisma db push --skip-generate`, sin reset ni aceptación de pérdida de datos.
+7. El bootstrap vuelve a verificar la identidad, exige datos vacíos y crea las fixtures en una transacción.
+8. Se ejecuta `typecheck`, se instala Chromium y Playwright inicia un servidor Next propio. No se reutilizan servidores; se rechaza `SMOKE_BASE_URL` incluso fuera de CI.
+9. Las pruebas bloquean solicitudes del navegador fuera del origen local. WhatsApp se valida por su enlace, sin abrirlo ni enviar mensajes. Los carritos son locales.
+10. Un fallo real conserva el código de salida distinto de cero. El wrapper también rechaza informes vacíos o con pruebas omitidas. No hay `continue-on-error`.
+11. `if: always()` publica HTML, JSON, capturas, vídeos, trazas y el manifiesto sintético. Después, el mecanismo nativo del runner hospedado elimina el servicio y su `tmpfs` al terminar el job, también en fallo o cancelación; no hay volúmenes persistentes.
 
-La salida generada en e2e/smoke/.generated/fixtures.json ahora deja dos pistas útiles:
+El job tiene `contents: read`, checkout sin credenciales persistidas, ningún secreto de aplicación y ningún `pull_request_target`. Un PR de fork ejecuta código únicamente en el runner y servicio desechables. La protección evita conexiones accidentales: no pretende impedir que código arbitrario de un PR modifique su propia base temporal.
 
-- catalogGroupsProfileStatus: existing, bootstrapped o missing
-- catalogGroupsProfileReason: motivo exacto del estado anterior
+Los programas smoke no cargan archivos `.env`. La URL debe ser explícita y coincidir exactamente con loopback, puerto, usuario, contraseña, base y query `?schema=public`; se rechazan parámetros de red adicionales. No hay fallback desde ni hacia `SMOKE_DATABASE_URL`. El servidor Next se ejecuta desde un checkout limpio sin archivos de entorno locales.
 
-## Cobertura actual
+## Compatibilidad real del esquema
 
-- Perfil público tradicional sin CatalogGroups.
-- Guía pública del perfil con render, selección de preset y navegación básica hacia Productos.
-- Detalle de producto público con WhatsApp y flujo básico de carrito.
-- Perfil público con CatalogGroups no-restaurante y deep link válido.
-- Fallback de grupo inválido hacia un grupo visible válido.
-- Perfil restaurante premium con navegación de menú y CTA principal del item sample.
-- Deep link válido del grupo inicial en restaurante premium.
+El datasource usa el conector PostgreSQL estándar de Prisma. Las rutas públicas verificadas usan `PrismaClient`; no requieren una conexión Neon real ni extensiones Neon.
 
-Estado validado más reciente:
+**El historial de migraciones no se puede reproducir completo sobre una base vacía.** Se ejecutó `prisma migrate deploy` exclusivamente en el primer contenedor temporal. Encontró 54 migraciones y abortó con `P3018` / PostgreSQL `P0001` en `20260815163831_normalize_legacy_business_profile_completion`: exige exactamente cuatro usuarios comerciales, pero encontró cero. Esa migración contiene nombres de negocios y una normalización de datos histórica. No se insertaron réplicas de esos negocios, no se alteraron migraciones ni se modificó `schema.prisma`.
 
-- `pnpm run smoke:ci`: OK
-- suite actual: `7/7` casos smoke en verde
-- la guía pública ya queda cubierta por `e2e/smoke/business-guide.spec.ts`
+El contenedor de ese diagnóstico se eliminó. Para smoke se aplica el **esquema actual** sobre una base nueva, vacía y verificada, usando `db push`. Esta suite verifica la aplicación sobre ese esquema, **no certifica el replay de migraciones ni un despliegue de base de datos**. No se debe trasladar este procedimiento a una base real o compartida.
 
-## Scripts
+## Fixtures mínimas
 
-- pnpm smoke:install
-- pnpm smoke:fixtures
-- pnpm smoke:ci
-- pnpm smoke
-- pnpm smoke:headed
-- pnpm env:check:smoke
+`e2e/smoke/seed-isolated.ts` crea, de forma transaccional:
 
-`pnpm smoke:ci` fuerza `CI=true` al ejecutar Playwright para usar 1 worker y retries, evitando falsos fallos locales por concurrencia excesiva contra la base activa.
+| Recurso | Contenido |
+| --- | --- |
+| Usuarios y negocios | Tres propietarios y tres negocios sintéticos: tradicional, restaurante y CatalogGroups no-restaurante |
+| Taxonomía | Dos categorías y tres secciones del registro estático `src/seed/seed.ts`; solo se importan esos valores, no se ejecutan los seeds de la aplicación |
+| Tradicional | Producto disponible, relación con sección reconocida y contacto sintético |
+| Restaurante | Raíz y dos subgrupos, productos asociados, producto sin grupo, una variante activa con stock y opción Tamaño |
+| No-restaurante | Raíz y dos subgrupos, productos asociados y producto activo sin grupo |
+| Totales | 7 productos, 7 imágenes locales, 6 CatalogGroups, 4 asociaciones grupo/producto, 1 variante y 1 opción |
+| Contacto | `12025550123`, número ficticio del bloque NANP 555-01xx; emails `example.invalid`, contraseña de login deshabilitada |
 
-## Flujo local recomendado
+El marcador de entorno es la **identidad de la base**. Los negocios tienen `isTestData=false` y usuarios completos porque la política pública oculta filas marcadas; esto solo ocurre dentro de PostgreSQL temporal verificado. No cambia la política de visibilidad de Myckeo.
 
-1. Ejecutar pnpm smoke:install una vez por máquina o contenedor.
-2. Ejecutar pnpm env:check:smoke.
-3. Ejecutar pnpm smoke:fixtures para refrescar slugs reales desde la base activa.
-4. Ejecutar pnpm smoke.
+Los IDs de sección deben coincidir con `initialData.secciones`: el filtro y el resolvedor de deep links consultan ese registro estático. IDs arbitrarios producen fixtures incompletas aunque las relaciones SQL existan. Los nombres de negocio no son subcadenas de nombres de producto, para evitar ambigüedades de los localizadores existentes.
 
-Si la base local no tiene un negocio real con CatalogGroups no-restaurante y quieres forzar cobertura completa, ejecuta:
+El generador usa las consultas públicas reales para construir el manifiesto e identifica su `runId` y `attempt`. El lector rechaza manifiestos incompletos o de otra ejecución. `.generated/fixtures.json` se genera en cada ejecución y se excluye de Git. No se reutilizan negocios reales, imágenes remotas ni contactos comerciales.
 
-SMOKE_BOOTSTRAP_FIXTURES=1 pnpm smoke:fixtures
-pnpm smoke
+## Reproducción local segura
 
-Ese bootstrap crea o reutiliza un fixture estable y namespaced para smoke. No toca el schema y queda encapsulado dentro del generador.
+Usar un worktree nuevo sin `.env*`, Docker y Node 20.20.0. Con pnpm 10.19.0 disponible:
 
-## Variables soportadas
+```bash
+SMOKE_PORT=3217 bash scripts/run-isolated-smoke.sh
+```
 
-- SMOKE_BASE_URL: usa una app ya levantada y evita que Playwright inicie Next localmente.
-- SMOKE_HOST: host del servidor local cuando Playwright levanta la app.
-- SMOKE_PORT: puerto del servidor local cuando Playwright levanta la app.
-- SMOKE_BOOTSTRAP_FIXTURES: cuando vale 1 o true, provisiona el fixture estable no-restaurante si no existe uno real.
+El script crea una base nueva con puerto de PostgreSQL dinámico en loopback, instala dependencias, genera cliente/esquema/fixtures, ejecuta las pruebas de seguridad, `typecheck` y Playwright, y elimina su contenedor mediante `trap` incluso si una prueba falla. No cambia ni detiene otros contenedores o servidores. Si falta alguna biblioteca del sistema para Chromium, instalar las dependencias de Playwright en el entorno de pruebas; GitHub usa `playwright install --with-deps chromium`.
 
-## CI
+Para comprobaciones focalizadas sobre otra base nueva:
 
-El workflow de GitHub Actions vive en [.github/workflows/smoke-tests.yml](.github/workflows/smoke-tests.yml) y hace lo siguiente:
+```bash
+SMOKE_PORT=3217 bash scripts/run-isolated-smoke.sh e2e/smoke/isolation-contract.spec.ts
+```
 
-1. valida variables con `pnpm run env:check:smoke`
-2. instala dependencias con pnpm
-3. instala Chromium con dependencias del sistema mediante Playwright
-4. genera fixtures
-5. ejecuta la suite smoke
-6. publica playwright-report y test-results/playwright como artefactos
+`pnpm smoke:ci` exige que ya exista una base temporal marcada y vacía: prepara esquema, fixtures y suite. Para uso local completo se recomienda el script anterior, que también gestiona el ciclo de vida del contenedor.
 
-La CI activa SMOKE_BOOTSTRAP_FIXTURES=1 para no depender de que la base ya tenga cargado un negocio no-restaurante con CatalogGroups.
+No apuntar estos programas a una aplicación o base compartidas. No resolver errores proporcionando secretos reales. Las conexiones no autorizadas deben seguir fallando.
 
-Secretos mínimos esperados en CI:
+## Evidencia y decisión
 
-- SMOKE_DATABASE_URL o DATABASE_URL
+La última ejecución de GitHub inspeccionada es [46565188951](https://github.com/Nico3270/red-social/actions/runs/46565188951), sobre `8c99f978fff86454f47e6b93c3113e7efb8c6f8e`: falló en `Validate smoke environment`, con `DATABASE_URL` vacío; instalación, fixtures y Playwright fueron omitidos. Los cinco runs más recientes consultados también estaban en fallo.
 
-El workflow también inyecta valores dummy para Google/NextAuth, suficientes para arrancar la app durante los smoke tests sin abrir flujos de autenticación.
+La evidencia local final, resultados por caso, fallos independientes y decisión de integración se registran en [PUBLIC_SMOKE_CI_ISOLATION_REVIEW.md](docs/PUBLIC_SMOKE_CI_ISOLATION_REVIEW.md).
 
-## Qué hacer si falla el caso no-restaurante
+No se ha publicado esta rama ni se ha ejecutado este workflow corregido en GitHub. Ningún resultado local equivale a afirmar GitHub Actions verde.
 
-1. Revisa e2e/smoke/.generated/fixtures.json y valida catalogGroupsProfileStatus y catalogGroupsProfileReason.
-2. Si el estado es missing en local, vuelve a generar con SMOKE_BOOTSTRAP_FIXTURES=1.
-3. Si el estado es bootstrapped pero el test sigue fallando, inspecciona el negocio smoke-catalog-groups-no-restaurante y sus grupos/productos.
-4. Si el estado es existing y falla, el problema ya no es ausencia de fixture sino regresión real del flujo público.
-
-## Limitaciones actuales
-
-La suite sigue enfocada en superficie pública crítica. No cubre autenticación, dashboard/admin, reservas, encuestas ni checkout completo.
-
-## Nivel de protección
-
-La base queda lista para piloto sobre lo más sensible del perfil público: carga de perfil, entrada a productos, detalle, CTA de contacto, CTA de carrito y resiliencia de deep links tanto para modo restaurante como para CatalogGroups no-restaurante.
-
-Para la operación real del piloto y la preparación de negocios específicos, complementar con:
-
-- [docs/PILOT_RUNBOOK.md](docs/PILOT_RUNBOOK.md)
-- [docs/PILOT_BUSINESS_ONBOARDING_CHECKLIST.md](docs/PILOT_BUSINESS_ONBOARDING_CHECKLIST.md)
-- [docs/PILOT_EXECUTION_PLAN.md](docs/PILOT_EXECUTION_PLAN.md)
-- [docs/PILOT_METRICS_AND_FEEDBACK.md](docs/PILOT_METRICS_AND_FEEDBACK.md)
+Referencias técnicas: [servicios y puertos en GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax), [ciclo de vida de servicios](https://docs.github.com/en/actions/tutorials/use-containerized-services/use-docker-service-containers), [Prisma 6: esquema mediante db push](https://docs.prisma.io/docs/orm/v6/prisma-migrate/workflows/prototyping-your-schema).

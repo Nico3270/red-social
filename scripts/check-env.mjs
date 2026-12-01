@@ -1,9 +1,19 @@
 #!/usr/bin/env node
 import { loadLocalEnv } from "./load-local-env.mjs";
 
-loadLocalEnv();
-
 const mode = process.argv[2] || "app";
+if (mode !== "smoke") loadLocalEnv();
+if (mode === "smoke") {
+  const { assertSmokeDatabaseEnvironment } = await import(
+    "./smoke-database-safety.mjs"
+  );
+  try {
+    assertSmokeDatabaseEnvironment();
+  } catch (error) {
+    console.error(error.message);
+    process.exit(1);
+  }
+}
 
 const RESERVATION_MANAGEMENT_SECRET_CHECK = {
   label: "Reservation management secret",
@@ -65,7 +75,8 @@ const CHECKS = {
       label: "DATABASE_URL",
       vars: ["DATABASE_URL"],
       required: true,
-      description: "Base activa para generar fixtures y correr smoke reales.",
+      description:
+        "Conexion sintetica explicita al PostgreSQL temporal verificado.",
     },
     {
       label: "Smoke base URL o host/port",
@@ -86,7 +97,7 @@ const CHECKS = {
       vars: ["SMOKE_BOOTSTRAP_FIXTURES"],
       required: false,
       description:
-        "Recomendado para cobertura completa cuando falta negocio no-restaurante real.",
+        "SMOKE_BOOTSTRAP_FIXTURES=1 genera todos los perfiles sinteticos en una base temporal vacia.",
     },
   ],
   deploy: [

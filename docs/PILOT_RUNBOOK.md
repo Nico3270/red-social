@@ -23,7 +23,7 @@ Ejecutar antes de abrir o reabrir un piloto:
 1. `pnpm run env:check:pilot`
 2. `pnpm run typecheck`
 3. `pnpm run build:with-sitemap`
-4. `pnpm run smoke:ci` si el entorno tiene Playwright y base disponible
+4. En un worktree limpio sin `.env*`, `bash scripts/run-isolated-smoke.sh`; usa exclusivamente PostgreSQL temporal. Ver [Public smoke aislada](../SMOKE_TESTS_READINESS.md).
 
 Si el despliegue es nuevo o cambio el dominio del entorno:
 
@@ -34,12 +34,12 @@ Si el despliegue es nuevo o cambio el dominio del entorno:
 
 ## Variables criticas
 
-- `DATABASE_URL`: obligatoria para perfil publico, fixtures smoke y sitemap dinamico.
+- `DATABASE_URL`: obligatoria para perfil publico y sitemap dinamico. Las fixtures smoke usan otra base temporal con credenciales sinteticas; nunca reutilizar la conexion del piloto.
 - `SITE_URL`: obligatoria para deploy y piloto.
 - `AUTH_SECRET` o `NEXTAUTH_SECRET`: obligatoria para sesiones estables.
 - `AUTH_URL` o `NEXTAUTH_URL`: obligatoria en despliegues y pilotos reales.
 - `GOOGLE_CLIENT_ID` y `GOOGLE_CLIENT_SECRET`: solo si el piloto usa login con Google.
-- `SMOKE_BOOTSTRAP_FIXTURES`: recomendada para cobertura smoke completa cuando falta negocio no-restaurante real.
+- `SMOKE_BOOTSTRAP_FIXTURES`: el script aislado la activa solo para crear datos sinteticos en PostgreSQL temporal verificado; no usar contra la base del piloto.
 
 ## Señales operativas a vigilar
 

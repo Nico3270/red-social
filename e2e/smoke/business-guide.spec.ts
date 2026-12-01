@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./lib/public-test";
 import { getTraditionalProfileUrl, smokeFixtures } from "./lib/fixtures";
 
 test.describe("Guía pública del perfil", () => {

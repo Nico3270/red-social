@@ -3,55 +3,97 @@ name: Smoke Tests
 on:
   pull_request:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   smoke:
     name: Public smoke
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: myckeo_smoke_${{ github.run_id }}_${{ github.run_attempt }}
+          POSTGRES_USER: smoke_ci
+          POSTGRES_PASSWORD: smoke_ci_only
+        ports:
+          - 127.0.0.1:5432:5432
+        options: >-
+          --tmpfs /var/lib/postgresql/data:rw
+          --health-cmd "pg_isready -U smoke_ci -d postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
     env:
       CI: "true"
-      DATABASE_URL: ${{ secrets.SMOKE_DATABASE_URL || secrets.DATABASE_URL }}
+      # Synthetic credentials only. Never consume repository/environment DB secrets.
+      DATABASE_URL: postgresql://smoke_ci:smoke_ci_only@127.0.0.1:5432/myckeo_smoke_${{ github.run_id }}_${{ github.run_attempt }}?schema=public
+      SMOKE_DB_ISOLATED: "1"
+      SMOKE_RUN_ID: ${{ github.run_id }}
+      SMOKE_RUN_ATTEMPT: ${{ github.run_attempt }}
+      SMOKE_DB_PORT: "5432"
       NEXTAUTH_URL: http://127.0.0.1:3100
       AUTH_URL: http://127.0.0.1:3100
       AUTH_SECRET: smoke-tests-auth-secret
       NEXTAUTH_SECRET: smoke-tests-auth-secret
       GOOGLE_CLIENT_ID: smoke-google-client-id
       GOOGLE_CLIENT_SECRET: smoke-google-client-secret
+      NEXT_TELEMETRY_DISABLED: "1"
       SMOKE_HOST: 127.0.0.1
-      SMOKE_PORT: 3100
+      SMOKE_PORT: "3100"
       SMOKE_BOOTSTRAP_FIXTURES: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
-          # Match the pnpm-workspace.yaml build allowlist used locally.
           version: 10.19.0
           run_install: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 20.20.0
           cache: pnpm
 
-      - name: Validate smoke environment
-        run: pnpm run env:check:smoke
+      - name: Mark freshly provisioned test database
+        env:
+          POSTGRES_CONTAINER: ${{ job.services.postgres.id }}
+        run: |
+          node scripts/check-env.mjs smoke
+          test "$(docker inspect --format '{{.Config.Image}}' "$POSTGRES_CONTAINER")" = "postgres:16"
+          docker exec "$POSTGRES_CONTAINER" psql -U smoke_ci -d "myckeo_smoke_${SMOKE_RUN_ID}_${SMOKE_RUN_ATTEMPT}" -v ON_ERROR_STOP=1 -c "SELECT 1 / ((current_user = 'smoke_ci' AND current_database() = 'myckeo_smoke_${SMOKE_RUN_ID}_${SMOKE_RUN_ATTEMPT}' AND current_setting('server_version_num')::int / 10000 = 16)::int);"
+          docker exec "$POSTGRES_CONTAINER" psql -U smoke_ci -d "myckeo_smoke_${SMOKE_RUN_ID}_${SMOKE_RUN_ATTEMPT}" -v ON_ERROR_STOP=1 -c "COMMENT ON DATABASE myckeo_smoke_${SMOKE_RUN_ID}_${SMOKE_RUN_ATTEMPT} IS 'myckeo-public-smoke:${SMOKE_RUN_ID}:${SMOKE_RUN_ATTEMPT}';"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Generate Prisma client
+        run: pnpm run prisma:generate
+
+      - name: Test database rejection safeguards
+        run: pnpm run smoke:security
+
+      - name: Verify identity and prepare isolated schema
+        run: pnpm run smoke:db:prepare
+
+      - name: Generate complete synthetic fixtures
+        run: pnpm run smoke:fixtures
+
+      - name: Typecheck
+        run: pnpm run typecheck
+
       - name: Install Playwright browsers
         run: pnpm exec playwright install --with-deps chromium
-
-      - name: Generate smoke fixtures
-        run: pnpm run smoke:fixtures
 
       - name: Run smoke suite
         run: pnpm run smoke
@@ -60,8 +102,15 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-smoke-artifacts
-          if-no-files-found: ignore
+          name: playwright-smoke-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 7
+          if-no-files-found: warn
           path: |
             playwright-report
             test-results/playwright
+            e2e/smoke/.generated/fixtures.json
+          include-hidden-files: true
+
+
+      # GitHub's native service teardown removes postgres and its tmpfs when the
+      # job ends, including failure/cancellation. No shared or persistent volumes.

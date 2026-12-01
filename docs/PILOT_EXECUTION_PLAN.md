@@ -10,8 +10,7 @@ Estado tecnico validado antes de esta fase:
 
 - `pnpm run typecheck`: OK
 - `pnpm run build`: OK
-- `pnpm run smoke:ci`: OK
-- cobertura smoke publica actual: 7/7
+- Public smoke: el registro historico de 7/7 pertenece a aquella fase; no valida la suite actual. Consultar [Public smoke aislada](../SMOKE_TESTS_READINESS.md) y su informe de revision.
 - guia del perfil cubierta por smoke
 - warnings de geolocalizacion externa endurecidos como ruido transitorio no critico
 
@@ -111,7 +110,7 @@ Si hubiera que priorizar una sola para aprender mas rapido, la mejor primera opc
 - [ ] `pnpm run env:check:pilot`
 - [ ] `pnpm run typecheck`
 - [ ] `pnpm run build:with-sitemap`
-- [ ] `pnpm run smoke:ci`
+- [ ] `bash scripts/run-isolated-smoke.sh` desde un worktree limpio, sin `.env*`; base temporal exclusiva de pruebas.
 - [ ] `SITE_URL` apunta al dominio real del piloto
 - [ ] `AUTH_URL` o `NEXTAUTH_URL` apunta al mismo entorno publico
 - [ ] `AUTH_SECRET` o `NEXTAUTH_SECRET` configurada

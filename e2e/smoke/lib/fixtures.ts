@@ -1,6 +1,10 @@
-import fixturesData from "../.generated/fixtures.json";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 
-export type SmokeCatalogGroupsProfileStatus = "existing" | "bootstrapped" | "missing";
+export type SmokeCatalogGroupsProfileStatus =
+  | "existing"
+  | "bootstrapped"
+  | "missing";
 
 export interface SmokeProductFixture {
   slug: string;
@@ -34,6 +38,7 @@ export interface CatalogGroupsSmokeProfileFixture extends SmokeProfileFixture {
 }
 
 export interface SmokeFixtures {
+  isolation: { runId: string; attempt: string };
   fixtureVersion: number;
   generatedAt: string;
   invalidGroupSlug: string;
@@ -44,7 +49,33 @@ export interface SmokeFixtures {
   restaurantProfile: CatalogGroupsSmokeProfileFixture;
 }
 
-export const smokeFixtures = fixturesData as SmokeFixtures;
+// Runtime loading keeps ordinary app builds/typecheck independent of a generated
+// smoke manifest. Only Playwright requires that bootstrap has already produced it.
+let fixturesData: SmokeFixtures;
+try {
+  fixturesData = JSON.parse(
+    readFileSync(
+      path.resolve(process.cwd(), "e2e/smoke/.generated/fixtures.json"),
+      "utf8",
+    ),
+  ) as SmokeFixtures;
+} catch {
+  throw new Error(
+    "SMOKE_FIXTURES_MISSING: run the isolated fixture bootstrap before Playwright.",
+  );
+}
+export const smokeFixtures = fixturesData;
+if (
+  smokeFixtures.isolation?.runId !== process.env.SMOKE_RUN_ID ||
+  smokeFixtures.isolation?.attempt !== process.env.SMOKE_RUN_ATTEMPT ||
+  !smokeFixtures.catalogGroupsProfile?.ungroupedSampleProduct ||
+  !smokeFixtures.restaurantProfile.ungroupedSampleProduct ||
+  !smokeFixtures.traditionalProfile.product.hasWhatsApp
+) {
+  throw new Error(
+    "SMOKE_FIXTURES_INCOMPLETE: generate complete fixtures for this isolated execution.",
+  );
+}
 
 export function getCatalogGroupsProfileFixture(): CatalogGroupsSmokeProfileFixture | null {
   return smokeFixtures.catalogGroupsProfile ?? null;

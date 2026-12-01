@@ -39,9 +39,11 @@
     "test:watch": "jest --watch",
     "smoke:install": "pnpm exec playwright install chromium",
     "smoke:fixtures": "pnpm exec tsx e2e/smoke/generate-fixtures.ts",
-    "smoke": "pnpm exec playwright test --config=playwright.config.ts",
-    "smoke:ci": "pnpm run env:check:smoke && pnpm run smoke:fixtures && CI=true pnpm run smoke",
-    "smoke:headed": "pnpm exec playwright test --config=playwright.config.ts --headed"
+    "smoke": "node scripts/run-public-smoke.mjs",
+    "smoke:ci": "pnpm run env:check:smoke && pnpm run smoke:db:prepare && pnpm run smoke:fixtures && CI=true pnpm run smoke",
+    "smoke:headed": "pnpm exec playwright test --config=playwright.config.ts --headed",
+    "smoke:db:prepare": "node scripts/prepare-smoke-database.mjs",
+    "smoke:security": "node --test scripts/smoke-database-safety.test.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
@@ -145,5 +147,6 @@
     "ts-node": "^10.9.2",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
-  }
+  },
+  "packageManager": "pnpm@10.19.0"
 }

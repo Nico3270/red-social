@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./lib/public-test";
 import { getTraditionalProfileUrl, smokeFixtures } from "./lib/fixtures";
 
 const PROFILE_FLOW_FAILURE_PATTERN =

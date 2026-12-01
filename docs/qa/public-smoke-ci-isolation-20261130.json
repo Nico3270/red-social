@@ -1,0 +1,379 @@
+{
+  "baseCommit": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+  "branch": "fix/public-smoke-ci-isolation-20261130",
+  "githubWorkflowExecuted": false,
+  "postgres": {
+    "containerInspection": "f8c8429819fb0cda48aa0074ec6ccbf45850b4747ab69a6fabd757b3280d683a image=postgres:16 bindings={\"5432/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"58350\"}]} tmpfs={\"/var/lib/postgresql/data\":\"rw\"} mounts=[]",
+    "identity": {
+      "database": "myckeo_smoke_1796147071107809_1",
+      "role": "smoke_ci",
+      "version": "16.16 (Debian 16.16-1.pgdg13+1)",
+      "marker": "myckeo-public-smoke:1796147071107809:1",
+      "users": 3,
+      "businesses": 3,
+      "products": 7,
+      "images": 7,
+      "groups": 6,
+      "variants": 1,
+      "categories": 2,
+      "sections": 3,
+      "orders": 0
+    }
+  },
+  "latestObservedGithubRun": {
+    "id": 46565188951,
+    "conclusion": "failure",
+    "failedStep": "Validate smoke environment",
+    "databaseUrlPresent": false
+  },
+  "productionAccessed": false,
+  "security": {
+    "tests": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "remoteUrlRejectedBeforeQuery": true,
+    "missingUrlControlled": true,
+    "credentialsRedacted": true,
+    "realCliRejectionsTested": true
+  },
+  "validation": {
+    "actionlint": "1.7.12 passed",
+    "bashSyntax": "passed",
+    "typecheck": "passed",
+    "prismaClient": "6.18.0",
+    "prismaCli": "6.18.0",
+    "next": "15.5.9",
+    "playwright": "1.59.1",
+    "node": "20.20.0",
+    "pnpm": "10.19.0",
+    "schemaChanged": false,
+    "typecheckWithoutGeneratedManifest": "passed",
+    "nativeReportsIntactAfterPostchecks": true
+  },
+  "otherWorktreesAudit": [
+    {
+      "path": "/home/nico/red-social",
+      "head": "d6b5bd9dcbab70c8f1f9f0470ca0fddc4e606549",
+      "branch": "refs/heads/feat/premium-product-form-navigation",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-business-entry-20261125",
+      "head": "058d13329ba6a81414e140a33d08cb50475d009b",
+      "branch": "refs/heads/feat/public-business-entry",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-business-profile-premium-main-integration-20261130",
+      "head": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "branch": "refs/heads/integration/business-profile-premium-final-20261130",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-business-profile-premium-v1-20261126",
+      "head": "2c8aa1e93b77dcd29dc5bdfe70120b9369834558",
+      "branch": "refs/heads/prototype/business-profile-conversion-premium-v1-20261126",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-centered-desktop-final-20261125",
+      "head": "89f2741578ec666fbcdcabb1e1d23126b5609f31",
+      "branch": "refs/heads/feat/centered-desktop-feed-final-20261125",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-centered-feed-20261125",
+      "head": "d98e40984a9574b0aa2ecdcc9ab6d816c476c94c",
+      "branch": "refs/heads/prototype/centered-feed-navigation-20261125",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-desktop-feed-20261125",
+      "head": "8ce16bc7779f846c386483a7d145369b51d8e461",
+      "branch": "refs/heads/prototype/desktop-feed-20261125",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-mobile-premium-v1-20261125",
+      "head": "251f29501891a6896d85dbbb0f4d4d95ab151ded",
+      "branch": "refs/heads/prototype/mobile-premium-v1-20261125",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-mobile-premium-v2-20261126",
+      "head": "e0409fecf08dc1eda80190df3c1839d0d8233559",
+      "branch": "refs/heads/prototype/mobile-premium-v2-brand-20261126",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-mobile-premium-v2-device-qa-20261126",
+      "head": "6dea33f7188bf638bf7dd4b620a6305f9f1353e4",
+      "branch": "refs/heads/qa/mobile-premium-v2-device-20261126",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-mobile-premium-v2-main-integration-20261126",
+      "head": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "branch": "refs/heads/main",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-public-candidate-20261125",
+      "head": "65f5f14c4f9f0abfa9f48cd58cec0759f1334b2d",
+      "branch": "refs/heads/candidate/public-ui-postgres-20261125",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-public-main-integration-20261125",
+      "head": "89f2741578ec666fbcdcabb1e1d23126b5609f31",
+      "branch": "refs/heads/archive/public-main-before-mobile-v2-20261126",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-seo-technical-readiness-v1-20261130",
+      "head": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "branch": "refs/heads/fix/seo-technical-readiness-v1-20261130",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    },
+    {
+      "path": "/home/nico/worktrees/myckeo-seo-v1-main-integration-20261130",
+      "head": "8c99f978fff86454f47e6b93c3113e7efb8c6f8e",
+      "branch": "refs/heads/integration/seo-v1-release-preflight-20261130",
+      "changes": 0,
+      "readOnlyAudit": true,
+      "statusCode": 0
+    }
+  ],
+  "previousFullRunWithTwoRetries": {
+    "stats": {
+      "startTime": "2026-12-01T16:32:41.881Z",
+      "duration": 900794.31,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 8,
+      "flaky": 0
+    },
+    "note": "Two added cart tests still used the visible cookie label rather than its accessible name; corrected before final validation. Original assertions unchanged."
+  },
+  "finalValidationCommand": "SMOKE_PORT=3217 bash scripts/run-isolated-smoke.sh --retries=0",
+  "githubRetries": 2,
+  "finalLocalRetries": 0,
+  "playwright": {
+    "stats": {
+      "startTime": "2026-12-01T17:44:48.518Z",
+      "duration": 259882.45299999998,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 6,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "file": "business-guide.spec.ts",
+        "line": 5,
+        "title": "renderiza la guía, muestra resultados y puede llevar a Productos",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByTestId('business-guide-preset-0')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByTestId('business-guide-preset-0')\n",
+        "attachments": [
+          "test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/test-failed-1.png",
+          "test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/video.webm",
+          "test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/error-context.md",
+          "test-results/playwright/business-guide-Guía-públic-6540d--y-puede-llevar-a-Productos-chromium/trace.zip"
+        ]
+      },
+      {
+        "file": "catalog-groups.spec.ts",
+        "line": 33,
+        "title": "resuelve deep link válido en un perfil CatalogGroups no-restaurante",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "catalog-groups.spec.ts",
+        "line": 55,
+        "title": "mantiene visibles productos activos sin grupo dentro del catálogo base",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "catalog-groups.spec.ts",
+        "line": 76,
+        "title": "permite pasar de un grupo al catálogo completo y volver sin errores de auth ni reinicios",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Test timeout of 45000ms exceeded.",
+        "attachments": [
+          "test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/test-failed-1.png",
+          "test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/video.webm",
+          "test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/error-context.md",
+          "test-results/playwright/catalog-groups-Deep-links--1ac16-rrores-de-auth-ni-reinicios-chromium/trace.zip"
+        ]
+      },
+      {
+        "file": "catalog-groups.spec.ts",
+        "line": 129,
+        "title": "hace fallback a un grupo válido cuando el slug es inválido",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "isolation-contract.spec.ts",
+        "line": 4,
+        "title": "recursos locales, sesión pública y contacto sintético sin envío",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "isolation-contract.spec.ts",
+        "line": 36,
+        "title": "carrito local persistido sin variantes",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "isolation-contract.spec.ts",
+        "line": 36,
+        "title": "carrito local persistido con variante",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "product-detail.spec.ts",
+        "line": 5,
+        "title": "muestra CTAs y permite abrir el flujo básico de carrito",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByTestId('product-detail-cart-modal')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByTestId('product-detail-cart-modal')\n",
+        "attachments": [
+          "test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/test-failed-1.png",
+          "test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/video.webm",
+          "test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/error-context.md",
+          "test-results/playwright/product-detail-Detalle-de--cb12e--el-flujo-básico-de-carrito-chromium/trace.zip"
+        ]
+      },
+      {
+        "file": "restaurant-premium.spec.ts",
+        "line": 28,
+        "title": "mantiene navegación premium pero usa la experiencia base del catálogo",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Test timeout of 45000ms exceeded.",
+        "attachments": [
+          "test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/test-failed-1.png",
+          "test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/video.webm",
+          "test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/error-context.md",
+          "test-results/playwright/restaurant-premium-Perfil--c95b5-periencia-base-del-catálogo-chromium/trace.zip"
+        ]
+      },
+      {
+        "file": "restaurant-premium.spec.ts",
+        "line": 73,
+        "title": "respeta el deep link válido del grupo inicial",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "restaurant-premium.spec.ts",
+        "line": 92,
+        "title": "puede volver del grupo al catálogo completo y regresar sin errores de auth",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Ver todo el catálogo', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByRole('button', { name: 'Ver todo el catálogo', exact: true })\n",
+        "attachments": [
+          "test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/test-failed-1.png",
+          "test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/video.webm",
+          "test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/error-context.md",
+          "test-results/playwright/restaurant-premium-Perfil--e795f-egresar-sin-errores-de-auth-chromium/trace.zip"
+        ]
+      },
+      {
+        "file": "traditional-profile.spec.ts",
+        "line": 12,
+        "title": "carga el perfil y abre la pestaña de productos",
+        "status": "expected",
+        "attempts": 1,
+        "error": "",
+        "attachments": []
+      },
+      {
+        "file": "traditional-profile.spec.ts",
+        "line": 25,
+        "title": "conserva la sección activa al volver desde el detalle",
+        "status": "unexpected",
+        "attempts": 1,
+        "error": "Test timeout of 45000ms exceeded.",
+        "attachments": [
+          "test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/test-failed-1.png",
+          "test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/video.webm",
+          "test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/error-context.md",
+          "test-results/playwright/traditional-profile-Perfil-29040--al-volver-desde-el-detalle-chromium/trace.zip"
+        ]
+      }
+    ],
+    "exitCode": 1,
+    "originalAssertionsPreserved": true
+  },
+  "deliveryStatus": "MYCKEO_PUBLIC_SMOKE_CI_ISOLATED_READY_FOR_REVIEW",
+  "integrationDecision": "NO-GO",
+  "artifactHashes": {
+    "playwright-report/index.html": "027c841cfe4b4923ab48b12cd441587780fa329342b0f99806f25823e655ae23",
+    "test-results/playwright/results.json": "ed51f291d53700f3e9956ab4e835e8d8115af1e9bd5b2a2535cdb0d7a65c4721"
+  },
+  "artifactCounts": {
+    ".zip": 6,
+    ".png": 6,
+    ".webm": 6
+  },
+  "cleanup": {
+    "testContainersRemaining": 0,
+    "appPort": 3217,
+    "appStopped": true,
+    "connectionRefusedExitCode": 7,
+    "postgresDataPersistence": "tmpfs destroyed with disposable containers",
+    "otherWorktreesModified": false
+  }
+}

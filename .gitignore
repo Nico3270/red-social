@@ -45,3 +45,6 @@ magisurprise-68052492ca1b.json
 
 # Generated from eligible public records by every application build.
 /public/sitemap.xml
+
+# Synthetic smoke manifest is generated per disposable database run.
+/e2e/smoke/.generated/
