@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef, useId } from "react";
+import { useDialogFocus } from "@/hooks/useDialogFocus";
 import { usePathname } from "next/navigation";
 import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { SideBar } from "../side-bar/SideBar";
@@ -13,7 +14,17 @@ import { CrearModal } from "./Crear";
 import { useSession } from "next-auth/react";
 import { usePreferencesStore } from "@/store/preferences/preferences-store";
 import { motion, AnimatePresence } from "framer-motion";
-import { Alert, Box, Button, CircularProgress, FormControl, InputLabel, MenuItem, Select, Typography } from "@mui/material";
+import {
+  Alert,
+  Box,
+  Button,
+  CircularProgress,
+  FormControl,
+  InputLabel,
+  MenuItem,
+  Select,
+  Typography,
+} from "@mui/material";
 import colombia from "@/config/colombia.json";
 import { updateUserPreferences } from "@/preferences/actions/updateUserPreferences";
 import { titleFont } from "@/config/fonts";
@@ -28,19 +39,42 @@ interface ColombiaDepartment {
   ciudades: string[];
 }
 
-const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = ({ isOpen, onClose }) => {
+const UpdateLocationModal: React.FC<{
+  isOpen: boolean;
+  onClose: () => void;
+}> = ({ isOpen, onClose }) => {
   const { data: session } = useSession();
-  const { ciudad, departamento, setUbicacion, setGeo } = usePreferencesStore(); // ← setGeo agregado
-  const [selectedDepartamento, setSelectedDepartamento] = useState(departamento);
+  const { ciudad, departamento, preferencias, setUbicacion, setGeo } =
+    usePreferencesStore(); // ← setGeo agregado
+  const dialogRoot = useRef<HTMLDivElement>(null);
+  const dialogTitle = useId();
+  const departmentLabel = useId();
+  const cityLabel = useId();
+  useDialogFocus(isOpen, dialogRoot, onClose);
+  useEffect(() => {
+    if (isOpen) {
+      setSelectedDepartamento(departamento);
+      setSelectedCity(ciudad);
+      setShowThankYou(false);
+      setAlert(null);
+    }
+  }, [isOpen, ciudad, departamento]);
+  const [selectedDepartamento, setSelectedDepartamento] =
+    useState(departamento);
   const [selectedCity, setSelectedCity] = useState(ciudad);
   const [cities, setCities] = useState<string[]>([]);
-  const [alert, setAlert] = useState<{ type: 'success' | 'error'; message: string } | null>(null);
+  const [alert, setAlert] = useState<{
+    type: "success" | "error";
+    message: string;
+  } | null>(null);
   const [isSaving, setIsSaving] = useState(false);
   const [showThankYou, setShowThankYou] = useState(false);
 
   useEffect(() => {
     if (selectedDepartamento) {
-      const deptData = (colombia as ColombiaDepartment[]).find((dept) => dept.departamento === selectedDepartamento);
+      const deptData = (colombia as ColombiaDepartment[]).find(
+        (dept) => dept.departamento === selectedDepartamento,
+      );
       setCities(deptData ? deptData.ciudades : []);
     } else {
       setCities([]);
@@ -49,7 +83,10 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
 
   const handleSave = async () => {
     if (!selectedCity || !selectedDepartamento) {
-      setAlert({ type: 'error', message: 'Completa todos los campos requeridos.' });
+      setAlert({
+        type: "error",
+        message: "Completa todos los campos requeridos.",
+      });
       return;
     }
 
@@ -65,10 +102,10 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
       const response = await updateUserPreferences({
         ciudad: selectedCity,
         departamento: selectedDepartamento,
-        preferencias: [],
+        preferencias,
       });
       if (!response.ok) {
-        setAlert({ type: 'error', message: response.message });
+        setAlert({ type: "error", message: response.message });
         setIsSaving(false);
         return;
       }
@@ -83,6 +120,10 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
     <AnimatePresence>
       {isOpen && (
         <motion.div
+          ref={dialogRoot}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby={dialogTitle}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -94,13 +135,33 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            transition={{ type: 'spring', damping: 25, stiffness: 400, duration: 0.3 }}
+            transition={{
+              type: "spring",
+              damping: 25,
+              stiffness: 400,
+              duration: 0.3,
+            }}
             className="relative w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden p-6 md:p-8 max-h-[80vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
-            <button onClick={onClose} className="absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+            <button
+              aria-label="Cerrar ubicación"
+              onClick={onClose}
+              className="min-h-11 min-w-11 absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                className="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={1.5}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             </button>
 
@@ -113,11 +174,19 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
                   transition={{ duration: 0.3 }}
                   className="text-center space-y-4"
                 >
-                  <Typography variant="h5" sx={{ fontWeight: 'medium', color: 'text.primary' }}>
+                  <Typography
+                    id={dialogTitle}
+                    variant="h5"
+                    sx={{ fontWeight: "medium", color: "text.primary" }}
+                  >
                     ¡Gracias!
                   </Typography>
-                  <Typography variant="body1" sx={{ color: 'text.secondary', lineHeight: 1.6 }}>
-                    Tu ubicación ha sido actualizada. ¡Disfruta explorando la plataforma!
+                  <Typography
+                    variant="body1"
+                    sx={{ color: "text.secondary", lineHeight: 1.6 }}
+                  >
+                    Tu ubicación ha sido actualizada. ¡Disfruta explorando la
+                    plataforma!
                   </Typography>
                 </motion.div>
               ) : (
@@ -129,19 +198,41 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
                   transition={{ duration: 0.3 }}
                   className="space-y-6"
                 >
-                  <Typography variant="h6" sx={{ fontWeight: 'medium', mb: 2, textAlign: 'center', color: 'text.primary' }}>
+                  <Typography
+                    id={dialogTitle}
+                    variant="h6"
+                    sx={{
+                      fontWeight: "medium",
+                      mb: 2,
+                      textAlign: "center",
+                      color: "text.primary",
+                    }}
+                  >
                     Actualizar Ubicación
                   </Typography>
 
-                  {alert && <Alert severity={alert.type} sx={{ mb: 2, borderRadius: '12px' }}>{alert.message}</Alert>}
+                  {alert && (
+                    <Alert
+                      severity={alert.type}
+                      sx={{ mb: 2, borderRadius: "12px" }}
+                    >
+                      {alert.message}
+                    </Alert>
+                  )}
 
                   <FormControl fullWidth variant="outlined" sx={{ mb: 2 }}>
-                    <InputLabel shrink>Departamento</InputLabel>
+                    <InputLabel id={departmentLabel} shrink>
+                      Departamento
+                    </InputLabel>
                     <Select
+                      labelId={departmentLabel}
                       value={selectedDepartamento}
-                      onChange={(e) => setSelectedDepartamento(e.target.value as string)}
+                      onChange={(e) => {
+                        setSelectedDepartamento(e.target.value as string);
+                        setSelectedCity("");
+                      }}
                       label="Departamento"
-                      sx={{ borderRadius: '12px' }}
+                      sx={{ borderRadius: "12px" }}
                     >
                       <MenuItem value="">Selecciona</MenuItem>
                       {(colombia as ColombiaDepartment[]).map((dept) => (
@@ -152,13 +243,23 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
                     </Select>
                   </FormControl>
 
-                  <FormControl fullWidth variant="outlined" disabled={!selectedDepartamento} sx={{ mb: 2 }}>
-                    <InputLabel shrink>Ciudad</InputLabel>
+                  <FormControl
+                    fullWidth
+                    variant="outlined"
+                    disabled={!selectedDepartamento}
+                    sx={{ mb: 2 }}
+                  >
+                    <InputLabel id={cityLabel} shrink>
+                      Ciudad
+                    </InputLabel>
                     <Select
+                      labelId={cityLabel}
                       value={selectedCity}
-                      onChange={(e) => setSelectedCity(e.target.value as string)}
+                      onChange={(e) =>
+                        setSelectedCity(e.target.value as string)
+                      }
                       label="Ciudad"
-                      sx={{ borderRadius: '12px' }}
+                      sx={{ borderRadius: "12px" }}
                     >
                       <MenuItem value="">Selecciona</MenuItem>
                       {cities.map((city, idx) => (
@@ -174,15 +275,32 @@ const UpdateLocationModal: React.FC<{ isOpen: boolean; onClose: () => void }> = 
                     fullWidth
                     onClick={handleSave}
                     disabled={isSaving}
-                    sx={{ mt: 4, borderRadius: '12px', py: 1.5, bgcolor: 'primary.main', textTransform: 'none', fontWeight: 'medium' }}
+                    sx={{
+                      mt: 4,
+                      borderRadius: "12px",
+                      py: 1.5,
+                      bgcolor: "primary.main",
+                      textTransform: "none",
+                      fontWeight: "medium",
+                    }}
                   >
                     {isSaving ? (
-                      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        <CircularProgress size={24} color="inherit" sx={{ mr: 1 }} />
+                      <Box
+                        sx={{
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                      >
+                        <CircularProgress
+                          size={24}
+                          color="inherit"
+                          sx={{ mr: 1 }}
+                        />
                         Actualizando...
                       </Box>
                     ) : (
-                      'Actualizar Ubicación'
+                      "Actualizar Ubicación"
                     )}
                   </Button>
                 </motion.div>
@@ -227,65 +345,63 @@ export const TopMenu = () => {
 
   return (
     <>
-    <header
-      className={`${pathname === "/" ? styles.prototypeHeader : ""} top-0 w-full border-b bg-white shadow-sm ${
-        isDiscoveryPage ? "sticky z-40" : "fixed z-50"
-      }`}
-    >
-      <div className={styles.prototypeMain}>
-      <div
-        className={`${styles.desktopRow} ${isDiscoveryPage ? styles.discovery : ""}`}
+      <header
+        className={`${styles.prototypeHeader} top-0 w-full border-b bg-white shadow-sm sticky z-40`}
       >
-        {/* Logo a la izquierda */}
-        <Link href="/" className={styles.brand}>
-          <Image
-            src="/imgs/Logo Final (1).png"
-            alt="Logo Myckeo"
-            width={44}
-            height={44}
-            className="rounded-full"
-            priority
-          />
-          <span
-            className={`text-2xl font-bold text-gray-900 tracking-tight relative ${titleFont.className}`}
-            style={{ textShadow: "1px 1px 2px rgba(0,0,0,0.15)" }}
+        <div className={styles.prototypeMain}>
+          <div
+            className={`${styles.desktopRow} ${isDiscoveryPage ? styles.discovery : ""}`}
           >
-            Myckeo
-          </span>
-        </Link>
+            {/* Logo a la izquierda */}
+            <Link href="/" className={styles.brand}>
+              <Image
+                src="/imgs/Logo Final (1).png"
+                alt="Logo Myckeo"
+                width={44}
+                height={44}
+                className="rounded-full"
+                priority
+              />
+              <span
+                className={`text-2xl font-bold text-gray-900 tracking-tight relative ${titleFont.className}`}
+                style={{ textShadow: "1px 1px 2px rgba(0,0,0,0.15)" }}
+              >
+                Myckeo
+              </span>
+            </Link>
 
-        {/* Barra de búsqueda centrada con botón de ubicación al lado */}
-        <div className={styles.searchArea}>
-          <div className={styles.searchSlot}>
-            <SearchBar compact={isDiscoveryPage} />
-          </div>
-          <button
-            onClick={() => setIsLocationModalOpen(true)}
-            className={styles.location}
-            aria-label={`Cambiar ubicación: ${ciudad || "Seleccionar ciudad"}${showGpsIcon ? " (GPS)" : ""}`}
-            title={ciudad || "Seleccionar ciudad"}
-          >
-            <FaMapMarkerAlt
-              className={`mr-2 ${showGpsIcon ? "text-green-600" : "text-gray-500"}`}
-            />
-            <span className={styles.city}>
-              {ciudad || "Seleccionar Ciudad"}
-            </span>
-            {showGpsIcon && (
-              <span className="ml-1 text-xs text-green-600">GPS</span>
-            )}
-          </button>
-        </div>
+            {/* Barra de búsqueda centrada con botón de ubicación al lado */}
+            <div className={styles.searchArea}>
+              <div className={styles.searchSlot}>
+                <SearchBar compact />
+              </div>
+              <button
+                onClick={() => setIsLocationModalOpen(true)}
+                className={styles.location}
+                aria-label={`Cambiar ubicación: ${ciudad || "Seleccionar ciudad"}${showGpsIcon ? " (GPS)" : ""}`}
+                title={ciudad || "Seleccionar ciudad"}
+              >
+                <FaMapMarkerAlt
+                  className={`mr-2 ${showGpsIcon ? "text-green-600" : "text-gray-500"}`}
+                />
+                <span className={styles.city}>
+                  {ciudad || "Seleccionar Ciudad"}
+                </span>
+                {showGpsIcon && (
+                  <span className="ml-1 text-xs text-green-600">GPS</span>
+                )}
+              </button>
+            </div>
 
-        {/* Iconos de navegación alineados a la derecha */}
-        <nav
-          className={styles.desktopActions}
-          aria-label="Navegación principal"
-        >
-          {/* Inicio */}
-          <Link
-            href="/"
-            className="
+            {/* Iconos de navegación alineados a la derecha */}
+            <nav
+              className={styles.desktopActions}
+              aria-label="Navegación principal"
+            >
+              {/* Inicio */}
+              <Link
+                href="/"
+                className="
               group relative flex flex-col items-center justify-center 
               w-12 h-12 md:w-14 md:h-14 
               rounded-xl border border-gray-200 
@@ -293,29 +409,29 @@ export const TopMenu = () => {
               hover:shadow-lg hover:border-blue-200
               transition-all duration-300
             "
-          >
-            <Image
-              src="/imgs/iconos/home.png"
-              alt="Inicio"
-              width={24}
-              height={24}
-              unoptimized
-              className="
+              >
+                <Image
+                  src="/imgs/iconos/home.png"
+                  alt="Inicio"
+                  width={24}
+                  height={24}
+                  unoptimized
+                  className="
                 w-5 h-5 md:w-6 md:h-6 text-gray-600 
                 transform transition-all duration-300-  cvbnm,.--  0-.,  NM.-   
                 group-hover:scale-110 group-hover:-translate-y-0.5 
                 group-hover:rotate-3
               "
-            />
-            <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-blue-600">
-              Inicio
-            </span>
-          </Link>
+                />
+                <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-blue-600">
+                  Inicio
+                </span>
+              </Link>
 
-          {/* Carrito */}
-          <Link
-            href={mounted && totalItemsInCart > 0 ? "/carro" : "/empty"}
-            className="
+              {/* Carrito */}
+              <Link
+                href={mounted && totalItemsInCart > 0 ? "/carro" : "/empty"}
+                className="
               group relative flex flex-col items-center justify-center 
               w-12 h-12 md:w-14 md:h-14 
               rounded-xl border border-gray-200 
@@ -323,34 +439,34 @@ export const TopMenu = () => {
               hover:shadow-lg hover:border-blue-200
               transition-all duration-300
             "
-          >
-            <Image
-              src="/imgs/iconos/cart.png"
-              alt="Carrito"
-              width={24}
-              height={24}
-              unoptimized
-              className="
+              >
+                <Image
+                  src="/imgs/iconos/cart.png"
+                  alt="Carrito"
+                  width={24}
+                  height={24}
+                  unoptimized
+                  className="
                 w-5 h-5 md:w-6 md:h-6 text-gray-600 
                 transform transition-all duration-300 
                 group-hover:scale-110 group-hover:-translate-y-0.5 
                 group-hover:rotate-3
               "
-            />
-            {mounted && totalItemsInCart > 0 && (
-              <span className="absolute -top-1 -right-1 bg-emerald-600 text-white font-bold rounded-full text-[10px] min-w-[18px] h-[18px] flex items-center justify-center shadow-md">
-                {totalItemsInCart}
-              </span>
-            )}
-            <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-emerald-600">
-              Carro
-            </span>
-          </Link>
+                />
+                {mounted && totalItemsInCart > 0 && (
+                  <span className="absolute -top-1 -right-1 bg-emerald-600 text-white font-bold rounded-full text-[10px] min-w-[18px] h-[18px] flex items-center justify-center shadow-md">
+                    {totalItemsInCart}
+                  </span>
+                )}
+                <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-emerald-600">
+                  Carro
+                </span>
+              </Link>
 
-          {/* Favoritos */}
-          <Link
-            href="/favoritos"
-            className="
+              {/* Favoritos */}
+              <Link
+                href="/favoritos"
+                className="
               group relative flex flex-col items-center justify-center 
               w-12 h-12 md:w-14 md:h-14 
               rounded-xl border border-gray-200 
@@ -358,36 +474,36 @@ export const TopMenu = () => {
               hover:shadow-lg hover:border-blue-200
               transition-all duration-300
             "
-          >
-            <Image
-              src="/imgs/iconos/heart.png"
-              alt="Favoritos"
-              width={24}
-              height={24}
-              unoptimized
-              className="
+              >
+                <Image
+                  src="/imgs/iconos/heart.png"
+                  alt="Favoritos"
+                  width={24}
+                  height={24}
+                  unoptimized
+                  className="
                 w-5 h-5 md:w-6 md:h-6 text-gray-600 
                 transform transition-all duration-300 
                 group-hover:scale-110 group-hover:-translate-y-0.5 
                 group-hover:rotate-3
               "
-            />
-            {mounted && totalFavorites > 0 && (
-              <span className="absolute -top-1 -right-1 bg-red-500 text-white font-bold rounded-full text-[10px] min-w-[18px] h-[18px] flex items-center justify-center shadow-md">
-                {totalFavorites}
-              </span>
-            )}
-            <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-red-500">
-              Favoritos
-            </span>
-          </Link>
+                />
+                {mounted && totalFavorites > 0 && (
+                  <span className="absolute -top-1 -right-1 bg-red-500 text-white font-bold rounded-full text-[10px] min-w-[18px] h-[18px] flex items-center justify-center shadow-md">
+                    {totalFavorites}
+                  </span>
+                )}
+                <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-red-500">
+                  Favoritos
+                </span>
+              </Link>
 
-          {isNegocio && (
-            <button
-              aria-haspopup="dialog"
-              aria-label="Crear"
-              onClick={() => setIsCrearModalOpen(true)}
-              className="
+              {isNegocio && (
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="Crear"
+                  onClick={() => setIsCrearModalOpen(true)}
+                  className="
                 group relative flex flex-col items-center justify-center 
                 w-12 h-12 md:w-14 md:h-14 
                 rounded-xl border border-gray-200 
@@ -395,30 +511,30 @@ export const TopMenu = () => {
                 hover:shadow-lg hover:border-blue-200
                 transition-all duration-300
               "
-            >
-              <Image
-                src="/imgs/iconos/plus.png"
-                alt="Crear"
-                width={24}
-                height={24}
-                unoptimized
-                className="
+                >
+                  <Image
+                    src="/imgs/iconos/plus.png"
+                    alt="Crear"
+                    width={24}
+                    height={24}
+                    unoptimized
+                    className="
                   w-5 h-5 md:w-6 md:h-6 text-gray-600 
                   transform transition-all duration-300 
                   group-hover:scale-110 group-hover:-translate-y-0.5 
                   group-hover:rotate-3
                 "
-              />
-              <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-purple-600">
-                Crear
-              </span>
-            </button>
-          )}
+                  />
+                  <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-purple-600">
+                    Crear
+                  </span>
+                </button>
+              )}
 
-          {/* Perfil */}
-          <button
-            onClick={() => setIsDrawerOpen(true)}
-            className="
+              {/* Perfil */}
+              <button
+                onClick={() => setIsDrawerOpen(true)}
+                className="
               group relative flex flex-col items-center justify-center 
               w-12 h-12 md:w-14 md:h-14 
               rounded-xl border border-gray-200 
@@ -426,29 +542,29 @@ export const TopMenu = () => {
               hover:shadow-lg hover:border-blue-200
               transition-all duration-300
             "
-          >
-            <Image
-              src="/imgs/iconos/profile.png"
-              alt="Perfil"
-              width={24}
-              height={24}
-              unoptimized
-              className="
+              >
+                <Image
+                  src="/imgs/iconos/profile.png"
+                  alt="Perfil"
+                  width={24}
+                  height={24}
+                  unoptimized
+                  className="
                 w-5 h-5 md:w-6 md:h-6 text-gray-600 
                 transform transition-all duration-300 
                 group-hover:scale-110 group-hover:-translate-y-0.5 
                 group-hover:rotate-3
               "
-            />
-            <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-indigo-600">
-              Perfil
-            </span>
-          </button>
+                />
+                <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-indigo-600">
+                  Perfil
+                </span>
+              </button>
 
-          {/* Ayuda (WhatsApp) */}
-          <button
-            onClick={handleAyudaClick}
-            className="
+              {/* Ayuda (WhatsApp) */}
+              <button
+                onClick={handleAyudaClick}
+                className="
               group relative flex flex-col items-center justify-center 
               w-12 h-12 md:w-14 md:h-14 
               rounded-xl border border-gray-200 
@@ -456,38 +572,37 @@ export const TopMenu = () => {
               hover:shadow-lg hover:border-blue-200
               transition-all duration-300
             "
-          >
-            <FaWhatsapp
-              className="
+              >
+                <FaWhatsapp
+                  className="
                 w-5 h-5 md:w-6 md:h-6 text-green-600 
                 transform transition-all duration-300 
                 group-hover:scale-110 group-hover:-translate-y-0.5 
                 group-hover:rotate-3
               "
-            />
-            <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-green-600">
-              ayuda
-            </span>
-          </button>
-        </nav>
-      </div>
+                />
+                <span className="text-[10px] md:text-[11px] font-medium mt-1 text-gray-500 group-hover:text-green-600">
+                  ayuda
+                </span>
+              </button>
+            </nav>
+          </div>
 
-      <BusinessEntryLink />
-      </div>
+          <BusinessEntryLink />
+        </div>
 
-      {/* Drawer lateral */}
-      <SideBar open={isDrawerOpen} toggleDrawer={setIsDrawerOpen} />
-      <DiscoveryCategories compact={isDiscoveryPage} />
-      <CrearModal
-        isOpen={isCrearModalOpen}
-        onClose={() => setIsCrearModalOpen(false)}
-      />
-      <UpdateLocationModal
-        isOpen={isLocationModalOpen}
-        onClose={() => setIsLocationModalOpen(false)}
-      />
-    </header>
-    {!isDiscoveryPage && <div className="h-11" aria-hidden="true" />}
+        {/* Drawer lateral */}
+        <SideBar open={isDrawerOpen} toggleDrawer={setIsDrawerOpen} />
+        <DiscoveryCategories compact />
+        <CrearModal
+          isOpen={isCrearModalOpen}
+          onClose={() => setIsCrearModalOpen(false)}
+        />
+        <UpdateLocationModal
+          isOpen={isLocationModalOpen}
+          onClose={() => setIsLocationModalOpen(false)}
+        />
+      </header>
     </>
   );
 };

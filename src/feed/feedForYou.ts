@@ -8,8 +8,8 @@ type DiscoveryContext = "home" | "category";
 
 const DISCOVERY_LEAD_RECIPES: Record<DiscoveryContext, FeedItem["type"][]> = {
   home: [
-    "product",
     "publication",
+    "product",
     "business",
     "product",
     "service",

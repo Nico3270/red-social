@@ -550,3 +550,40 @@
 
 .profile :global([data-testid="catalog-groups-public-view"]) button { min-height: 44px; }
 .profile :global([data-testid="catalog-groups-public-view"]) button[aria-pressed="true"] { background: #8c2855; border-color: #8c2855; color: white; }
+
+/* Compact identity, followed immediately by authentic social and offer previews. */
+.profile { max-width: 1440px; }
+.quietAction { padding-inline: 12px; border: 1px solid #eed9e4; background: #fffafd; color: #6c4056; font-weight: 600; }
+.secondaryActions { gap: 8px; margin-top: 8px; }
+.landing { padding: 4px 0 16px; }
+.homeSummary { display: grid; gap: 20px; align-items: start; }
+.homeSocial, .homeOffer { min-width: 0; }
+.sectionHeading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; min-height: 44px; }
+.sectionHeading h2 { font-size: 16px; font-weight: 700; line-height: 1.4; color: #44314d; }
+.sectionHeading button { min-height: 44px; padding: 8px; flex-shrink: 0; font-size: 13px; font-weight: 600; color: #92244d; text-decoration: underline; text-underline-offset: 3px; }
+.homeEmpty { padding: 24px 16px; border: 1px solid #efdee6; border-radius: 18px; background: #fffafd; color: #625869; font-size: 14px; line-height: 1.7; }
+.homeEmpty p + p { margin-top: 6px; }
+.productSelection { display: grid; gap: 16px; }
+.reviewPreview { margin-top: 24px; }
+.guideDetails { margin-top: 24px; border: 1px solid #efdee6; border-radius: 16px; padding: 0 12px 12px; background: #fff; }
+.guideDetails > summary { min-height: 44px; display: flex; align-items: center; padding: 10px 4px; cursor: pointer; color: #92244d; font-size: 14px; font-weight: 600; }
+.guideDetails > summary::after { content: '+'; margin-left: auto; padding-inline: 12px; }
+.guideDetails[open] > summary::after { content: '−'; }
+.homeOffer .serviceEntry { margin-top: 16px; }
+@media (min-width: 640px) {
+ .productSelection { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .cover { height: 160px; }
+}
+@media (min-width: 1024px) {
+ .profile { margin-top: 12px; padding-inline: 24px; }
+ .cover { height: 164px; }
+ .identityContent { padding-inline: 24px; }
+ .overview { gap: 24px; grid-template-columns: minmax(0,1fr) minmax(300px,400px); }
+ .intro > h1 { font-size: 30px; max-width: 760px; }
+ .description { max-width: 660px; }
+ .body { padding: 12px 0 0; }
+ .homeSummary { grid-template-columns: minmax(0,620px) minmax(280px,1fr); gap: 24px; }
+ .homeSummary > :only-child { grid-column: 1 / -1; max-width: 680px; }
+ .homeOffer .productSelection { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
+}
+@media (min-width: 1280px) { .homeOffer .productSelection { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: none; } }

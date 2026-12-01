@@ -198,54 +198,30 @@
 .businessEntry:hover { background: #faf3f5; }
 .businessEntry:focus-visible { outline: 2px solid #c93545; outline-offset: -2px; }
 
-/* Only the wide home/For you prototype opts in. The rest keeps its current header. */
+/* One stable desktop row across discovery tabs and business details. */
+@media (min-width: 769px) {
+ .prototypeHeader { position: sticky; top: 0; z-index: 40; }
+ .prototypeMain { display: grid; grid-template-columns: auto minmax(0,1fr) auto auto; align-items: center; gap: 12px; min-height: 72px; width: 100%; max-width: 1560px; margin: auto; padding: 8px 24px; }
+ .prototypeMain .desktopRow { display: contents; }
+ .prototypeMain .desktopActions { order: 4; }
+ .prototypeMain .businessEntryBar { order: 3; padding: 0; min-height: 44px; }
+ .prototypeCategories { max-width: 1512px; margin: auto; }
+ .prototypeCategories a > div { flex-direction: row; align-items: center; gap: 6px; width: auto; min-height: 44px; max-height: none; padding: 6px 10px; }
+ .prototypeCategories img { width: 22px; height: 22px; }
+ .prototypeCategories a span { min-height: 0; max-height: none; margin: 0; white-space: nowrap; font-size: 12px; overflow: visible; -webkit-line-clamp: unset; }
+ :global(html):has(.prototypeHeader) { scroll-padding-top: 140px; }
+}
 @media (min-width: 1280px) {
-  :global(body:has([data-desktop-discovery])) .prototypeHeader {
-    position: relative;
-    /* Reserve the row from the first paint: fixing it must not move the feed. */
-    padding-top: 72px;
-  }
-  :global(html):has(.prototypeHeader):has(:global([data-desktop-discovery])) {
-    scroll-padding-top: 88px;
-  }
-  :global(body:has([data-desktop-discovery])) .prototypeMain {
-    position: fixed;
-    inset-inline: 0;
-    top: 0;
-    z-index: 40;
-    height: 72px;
-    background: white;
-    border-bottom: 1px solid #e2e8f0;
-    box-shadow: 0 2px 6px #17203308;
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-    max-width: none;
-    min-height: 72px;
-    margin: 0;
-    padding: 8px max(16px, calc((100% - 1248px) / 2));
-  }
-  :global(body:has([data-desktop-discovery])) .prototypeMain .desktopRow { display: contents; }
-  :global(body:has([data-desktop-discovery])) .prototypeMain .desktopActions { order: 4; }
-  :global(body:has([data-desktop-discovery])) .prototypeMain .businessEntryBar { order: 3; padding: 0; }
-  :global(body:has([data-desktop-discovery])) .prototypeCategories { max-width: 1072px; margin: auto; }
-  :global(body:has([data-desktop-discovery])) .prototypeCategories a > div {
-    flex-direction: row;
-    align-items: center;
-    gap: 6px;
-    width: auto;
-    min-height: 44px;
-    max-height: none;
-    padding: 6px 10px;
-  }
-  :global(body:has([data-desktop-discovery])) .prototypeCategories img { width: 22px; height: 22px; }
-  :global(body:has([data-desktop-discovery])) .prototypeCategories a span {
-    min-height: 0;
-    max-height: none;
-    margin: 0;
-    white-space: nowrap;
-    font-size: 12px;
-  }
+ :global(body:has([data-centered-discovery])) .prototypeHeader { padding-top: 0; }
+ :global(body:has([data-centered-discovery])) .prototypeMain { position: static; inset: auto; max-width: 1560px; padding: 8px 24px; border: 0; box-shadow: none; }
+ :global(html):has(.prototypeHeader):has(:global([data-centered-discovery])) { scroll-padding-top: 88px; }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+ .prototypeMain { gap: 8px; padding-inline: 12px; }
+ .prototypeMain .brand > span { font-size: 20px; }
+ .prototypeMain .brand > img { width: 32px; height: 32px; }
+ .prototypeMain .desktopActions { gap: 0; }
+ .prototypeMain .desktopActions > :is(a,button) { width: 44px; }
+ .prototypeMain .businessEntry { max-width: 100px; padding-inline: 6px; font-size: 12px; text-align: center; }
+ .prototypeMain .location { max-width: 115px; }
 }

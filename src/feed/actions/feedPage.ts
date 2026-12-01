@@ -11,6 +11,8 @@ export interface FeedPageParams extends FeedQueryParams {
   userLong?: number | null;
   /** Internal query: reread the pending buffer under the same public filters. */
   onlyIds?: string[];
+  /** Bounded history recovery; never restart a continuation already in progress. */
+  allowSeenReplay?: boolean;
 }
 
 type CursorState = {
@@ -21,6 +23,7 @@ type CursorState = {
   pending: string[];
   exhausted: boolean;
   seen: string[];
+  replayedTiers?: FeedLocationTier[];
 };
 type Candidate = { id: string };
 type Ranked<T> = { item: T; score: number };
@@ -43,6 +46,7 @@ function scopeFor(type: FeedContentType, params: FeedPageParams) {
         params.preferencias ?? [],
         params.secciones ?? [],
         params.followedBusinessIds ?? [],
+        ...(params.allowSeenReplay ? ["social-replay-v1"] : []),
       ]),
     )
     .digest("hex");
@@ -75,6 +79,9 @@ function initialState(
       ![0, 1, 2].includes(state.tier) ||
       typeof state.exhausted !== "boolean" ||
       (state.after !== undefined && typeof state.after !== "string") ||
+      (state.replayedTiers !== undefined &&
+        (!Array.isArray(state.replayedTiers) ||
+          !state.replayedTiers.every((tier) => [0, 1, 2].includes(tier)))) ||
       !Array.isArray(state.pending) ||
       state.pending.length > params.limit + 10 ||
       !Array.isArray(state.seen) ||
@@ -145,20 +152,61 @@ export async function getGeographicPage<T extends Candidate>(
       continue;
     }
     if (state.exhausted || (state.tier === 1 && !params.departamento)) {
-      if (state.tier === 2) return { rankedItems };
+      if (state.tier === 2) {
+        // Preserve commercial discovery after all three novelty pools are
+        // exhausted. Recovery is per source, only on a fresh traversal; it
+        // cannot erase another stream's history or repeat a returned page.
+        if (
+          params.allowSeenReplay &&
+          type !== "publications" &&
+          !params.cursor &&
+          !rankedItems.length &&
+          state.seen.length &&
+          !state.replayedTiers?.length
+        ) {
+          state.tier = 0;
+          state.after = undefined;
+          state.exhausted = false;
+          state.replayedTiers = [0, 1, 2];
+          continue;
+        }
+        return { rankedItems };
+      }
       state.tier = (state.tier + 1) as FeedLocationTier;
       state.after = undefined;
       state.exhausted = false;
       continue;
     }
     const windowSize = params.limit + 10;
-    const candidates = await fetchers[state.tier]({
+    const excludes = state.replayedTiers?.includes(state.tier)
+      ? []
+      : state.seen;
+    let candidates = await fetchers[state.tier]({
       ...params,
       cursor: state.after,
       onlyIds: undefined,
-      seenIds: state.seen,
+      seenIds: excludes,
       limit: windowSize,
     });
+    // Replay belongs to this geographic tier and this cursor, never another
+    // source or city. An already-started traversal cannot restart this tier.
+    if (
+      params.allowSeenReplay &&
+      type === "publications" &&
+      !state.after &&
+      !candidates.length &&
+      excludes.length &&
+      !state.replayedTiers?.includes(state.tier)
+    ) {
+      state.replayedTiers = [...(state.replayedTiers ?? []), state.tier];
+      candidates = await fetchers[state.tier]({
+        ...params,
+        cursor: undefined,
+        onlyIds: undefined,
+        seenIds: [],
+        limit: windowSize,
+      });
+    }
     state.exhausted = candidates.length < windowSize;
     if (candidates.length) state.after = candidates[candidates.length - 1].id;
     queue = rank(candidates);
