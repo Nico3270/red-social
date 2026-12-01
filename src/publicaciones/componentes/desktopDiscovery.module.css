@@ -33,3 +33,10 @@
 @media (prefers-reduced-motion: reduce) { .scope *, .scope *::before, .scope *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 @media (min-width: 1280px) { .publication { width: 100%; max-width: 720px; justify-self: center; } }
+
+.listingTier + .listingTier { margin-top: 28px; }
+.directoryListing, .productListing { display: grid; grid-template-columns: minmax(0,1fr); gap: 16px; align-items: start; }
+@media (min-width: 769px) {
+ .productListing, .directoryListing { grid-template-columns: repeat(auto-fill,minmax(300px,1fr)); }
+ .directoryListing[data-sparse] { grid-template-columns: minmax(0,800px); }
+}

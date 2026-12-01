@@ -607,12 +607,12 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
     return PUBLICACIONES_SERVICIOS_BREAKPOINTS;
   }, [activeTab, isCategoryFeed, centeredHome]);
 
-  const renderCardContent = (item: FeedItem, desktopPresentation = false) => {
+  const renderCardContent = (item: FeedItem, desktopPresentation = false, compactBusiness = false) => {
     if (!item) return null;
 
     if (isProductItem(item)) return <ProductCard product={item.data} variant="feed" feedActionLayout={productActionLayout} desktopCompact={desktopPresentation} />;
     if (isServiceItem(item)) return <DiscoveryServiceCard servicio={item.data} />;
-    if (isBusinessItem(item)) return <DiscoveryBusinessCard business={item.data} />;
+    if (isBusinessItem(item)) return <DiscoveryBusinessCard business={item.data} compact={compactBusiness} />;
     if (isPublicationItem(item)) return <DiscoveryPublicationCard publicacion={item.data} presentation={desktopPresentation ? "desktop" : "default"} />;
 
     return null;
@@ -936,27 +936,83 @@ const FeedRenderer: React.FC<FeedRendererProps> = ({
               desktopHome ? renderDesktopFeed() : renderCadenceFeed()
             ) : (
               <div ref={masonryWrapperRef} className="w-full">
-                {groupFeedByLocation(filteredItems, { ciudad, departamento }).map((group, tierIndex) => (
-                <Masonry
-                  key={`${tierIndex}-${activeTab}`}
-                  breakpointCols={breakpointCols}
-                  className="masonry-container flex w-auto -ml-0 lg:-ml-2"
-                  columnClassName="masonry-column pl-0 md:px-2 bg-clip-padding"
-                >
-                  {group.map((item, index) => (
-                    <motion.div
-                      key={`${item.type}-${item.id}`}
-                      data-feed-item-key={`${item.type}-${item.id}`}
-                      initial={{ opacity: 0, y: 20 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.3, delay: index * 0.05, ease: "easeOut" }}
-                      className={`motion-transition ${isProductItem(item) ? "mb-4" : "mb-3"} transition-transform duration-200`}
-                    >
-                      {renderCardContent(item)}
-                    </motion.div>
-                  ))}
-                </Masonry>
-                ))}
+                {groupFeedByLocation(filteredItems, {
+                    ciudad,
+                    departamento,
+                  }).map((group) => {
+                    const tier = getFeedItemTier(group[0], {
+                      ciudad,
+                      departamento,
+                    });
+                    const listing =
+                      activeTab === "Negocios" || activeTab === "Servicios";
+                    const products = activeTab === "Productos";
+                    return (
+                      <section
+                        key={`${tier}-${activeTab}`}
+                        data-listing-tier={tier}
+                        className={desktop.listingTier}
+                      >
+                        {tier > 0 && (
+                          <h2 className={desktop.tierTitle}>
+                            {tier === 1
+                              ? `Más ciudades de ${departamento || "tu departamento"}`
+                              : "Otras ciudades del país"}
+                          </h2>
+                        )}
+                        {listing || products ? (
+                          <div
+                            className={
+                              products
+                                ? desktop.productListing
+                                : desktop.directoryListing
+                            }
+                            data-sparse={
+                              (listing && group.length <= 2) || undefined
+                            }
+                          >
+                            {group.map((item) => (
+                              <div
+                                key={`${item.type}-${item.id}`}
+                                data-feed-item-key={`${item.type}-${item.id}`}
+                                className={desktop.item}
+                              >
+                                {renderCardContent(
+                                  item,
+                                  false,
+                                  listing && group.length <= 2,
+                                )}
+                              </div>
+                            ))}
+                          </div>
+                        ) : (
+                          <Masonry
+                            key={`${tier}-${activeTab}`}
+                            breakpointCols={breakpointCols}
+                            className="masonry-container flex w-auto -ml-0 lg:-ml-2"
+                            columnClassName="masonry-column pl-0 md:px-2 bg-clip-padding"
+                          >
+                            {group.map((item, index) => (
+                              <motion.div
+                                key={`${item.type}-${item.id}`}
+                                data-feed-item-key={`${item.type}-${item.id}`}
+                                initial={{ opacity: 0, y: 20 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                transition={{
+                                  duration: 0.3,
+                                  delay: index * 0.05,
+                                  ease: "easeOut",
+                                }}
+                                className={`motion-transition ${isProductItem(item) ? "mb-4" : "mb-3"} transition-transform duration-200`}
+                              >
+                                {renderCardContent(item)}
+                              </motion.div>
+                            ))}
+                          </Masonry>
+                        )}
+                      </section>
+                    );
+                  })}
               </div>
             )}
           </>

@@ -60,7 +60,7 @@ export const AddFavorites: React.FC<AddFavoritesProps> = ({
         aria-label={accessibleLabel || `Guardar ${title} en favoritos`}
         aria-pressed={isFavorite}
         onClick={handleToggleFavorite}
-        className={`min-h-11 min-w-11 p-2 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a52652] transition-colors duration-300 ease-in-out shadow-sm z-20
+        className={`min-h-11 min-w-11 p-2 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a52652] transition-colors duration-300 ease-in-out shadow-sm
     ${
       isFavorite
         ? "bg-red-100 text-red-500 hover:bg-red-200"

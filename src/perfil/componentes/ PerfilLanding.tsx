@@ -59,47 +59,56 @@ export default function LandingPage({
   const offerLabel = restaurant ? "Del menú" : "Del catálogo";
   const productSelection = productos.slice(0, 2);
   const hasServices = (resumenPerfil.servicios ?? 0) > 0;
+  const offerFirst =
+    social.length === 0 && (productSelection.length > 0 || hasServices);
+  const socialPreview = (
+    <section
+      className={`${premium.homeSocial} ${offerFirst ? premium.homeSocialCompact : ""}`}
+      aria-label="Publicaciones del negocio"
+    >
+      {!offerFirst && (
+        <div className={premium.sectionHeading}>
+          <h2>Publicaciones del negocio</h2>
+          {social.length > 0 && (
+            <button type="button" onClick={() => onSelectTab("Publicaciones")}>
+              Ver todas
+            </button>
+          )}
+        </div>
+      )}
+      {social.length > 0 ? (
+        <DiscoveryPublicationCard
+          publicacion={social[0]}
+          presentation="desktop"
+        />
+      ) : (
+        <div className={offerFirst ? premium.socialNotice : premium.homeEmpty}>
+          <p>Este negocio aún no tiene publicaciones para mostrar.</p>
+          {!offerFirst && (
+            <p>Consulta su información y su oferta disponible.</p>
+          )}
+        </div>
+      )}
+      {resenas.length > 0 && (
+        <section className={premium.reviewPreview}>
+          <div className={premium.sectionHeading}>
+            <h2>Opiniones de clientes</h2>
+            <button type="button" onClick={() => onSelectTab("Reseñas")}>
+              Ver reseñas
+            </button>
+          </div>
+          <ResenaProductoCard publicacion={resenas[0]} />
+        </section>
+      )}
+    </section>
+  );
   return (
     <div className={premium.landing} data-profile-home>
-      <div className={premium.homeSummary}>
-        <section
-          className={premium.homeSocial}
-          aria-label="Publicaciones del negocio"
-        >
-          <div className={premium.sectionHeading}>
-            <h2>Publicaciones del negocio</h2>
-            {social.length > 0 && (
-              <button
-                type="button"
-                onClick={() => onSelectTab("Publicaciones")}
-              >
-                Ver todas
-              </button>
-            )}
-          </div>
-          {social.length > 0 ? (
-            <DiscoveryPublicationCard
-              publicacion={social[0]}
-              presentation="desktop"
-            />
-          ) : (
-            <div className={premium.homeEmpty}>
-              <p>Este negocio aún no tiene publicaciones para mostrar.</p>
-              <p>Consulta su información y su oferta disponible.</p>
-            </div>
-          )}
-          {resenas.length > 0 && (
-            <section className={premium.reviewPreview}>
-              <div className={premium.sectionHeading}>
-                <h2>Opiniones de clientes</h2>
-                <button type="button" onClick={() => onSelectTab("Reseñas")}>
-                  Ver reseñas
-                </button>
-              </div>
-              <ResenaProductoCard publicacion={resenas[0]} />
-            </section>
-          )}
-        </section>
+      <div
+        className={premium.homeSummary}
+        data-offer-first={offerFirst || undefined}
+      >
+        {!offerFirst && socialPreview}
         {(productSelection.length > 0 || hasServices) && (
           <aside className={premium.homeOffer} aria-label="Oferta del negocio">
             {productSelection.length > 0 && (
@@ -140,6 +149,7 @@ export default function LandingPage({
             )}
           </aside>
         )}
+        {offerFirst && socialPreview}
       </div>
       {productos.length > 0 && (
         <details

@@ -654,10 +654,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({
       style={isFeedVariant ? { "--feed-image-ratio": feedImageRatio } as React.CSSProperties : undefined}
       className={
         isFeedVariant
-          ? `${styles.feed} ${inter.className} ${desktopCompact ? styles.desktopCompact : ""}`
+          ? `isolate ${styles.feed} ${inter.className} ${desktopCompact ? styles.desktopCompact : ""}`
           : isBusinessProfileVariant
-          ? "relative mx-auto flex w-full self-start flex-col overflow-hidden rounded-[22px] border border-slate-200 bg-white p-1.5 shadow-sm transition-all duration-300 hover:border-slate-300 hover:shadow-md"
-          : "relative mx-auto flex h-[480px] w-full flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white p-2 shadow-lg transition-all duration-300 hover:shadow-2xl"
+          ? "relative isolate mx-auto flex w-full self-start flex-col overflow-hidden rounded-[22px] border border-slate-200 bg-white p-1.5 shadow-sm transition-all duration-300 hover:border-slate-300 hover:shadow-md"
+          : "relative isolate mx-auto flex h-[480px] w-full flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white p-2 shadow-lg transition-all duration-300 hover:shadow-2xl"
       }
     >
       {!isBusinessProfileVariant && (

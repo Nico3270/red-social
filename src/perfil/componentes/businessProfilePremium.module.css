@@ -587,3 +587,12 @@
  .homeOffer .productSelection { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
 }
 @media (min-width: 1280px) { .homeOffer .productSelection { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: none; } }
+
+/* When there is no publication, the actual offer owns the reading column. */
+.homeSummary[data-offer-first] { grid-template-columns: minmax(0,1fr); }
+.homeSummary[data-offer-first] > .homeOffer { width: 100%; max-width: 880px; }
+.homeSummary[data-offer-first] .productSelection { grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); max-width: 880px; margin-inline: 0; }
+.homeSocialCompact { max-width: 880px; }
+.socialNotice { padding-block: 4px; font-size: 13px; line-height: 1.5; color: #625869; }
+
+.homeSummary[data-offer-first] .productSelection > :only-child { max-width: 420px; margin-inline: 0; }

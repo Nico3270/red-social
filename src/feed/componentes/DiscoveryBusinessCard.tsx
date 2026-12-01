@@ -18,6 +18,7 @@ import { getCloudinaryImageUrl } from "@/lib/cloudinary/buildCloudinaryDeliveryU
 
 interface DiscoveryBusinessCardProps {
   business: BusinessCardData;
+  compact?: boolean;
 }
 
 const isValidUrl = (url?: string) => {
@@ -42,6 +43,7 @@ const formatCategory = (category?: string) => {
 
 export const DiscoveryBusinessCard: React.FC<DiscoveryBusinessCardProps> = ({
   business,
+  compact = false,
 }) => {
   const portadaImage = resolveSafeImageSource(
     business.imagenPortada || business.imagenPerfil,
@@ -61,14 +63,17 @@ export const DiscoveryBusinessCard: React.FC<DiscoveryBusinessCardProps> = ({
   );
   const primeraCategoria = formatCategory(business.categorias[0]);
   const description =
-    business.descripcion?.trim() || "Explora este negocio y descubre lo que ofrece en tu zona.";
+    business.descripcion?.trim() ||
+    "Explora este negocio y descubre lo que ofrece en tu zona.";
   const telefono = toWhatsAppNumber(business.telefonoContacto, "CO");
   const whatsappMessage = encodeURIComponent(
     `¡Hola! Estoy explorando negocios en Myckeo y me interesó *${business.nombre}*.\n\nVer perfil: /perfil/${business.slug}`,
   );
 
   return (
-    <article className={`${styles.card} ${styles.business} ${inter.className}`}>
+    <article
+      className={`${styles.card} ${styles.business} ${compact ? styles.compactBusiness : ""} ${inter.className}`}
+    >
       <div className={styles.header}>
         <Link
           href={`/perfil/${business.slug}`}
@@ -112,10 +117,7 @@ export const DiscoveryBusinessCard: React.FC<DiscoveryBusinessCardProps> = ({
         />
       </div>
 
-      <Link
-        href={`/perfil/${business.slug}`}
-        className={styles.cover}
-      >
+      <Link href={`/perfil/${business.slug}`} className={styles.cover}>
         <Image
           src={optimizedBusinessCoverUrl}
           alt={`Portada de ${business.nombre}`}

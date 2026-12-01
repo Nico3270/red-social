@@ -952,3 +952,18 @@
  .headerActions { gap: 2px; }
  .desktopCompact .desktopAvatar { display: none; }
 }
+
+/* Desktop footer responds to the card width, including Para ti side cards.
+   Mobile retains its approved price/contact/cart row. */
+@media (min-width: 769px) {
+ .feed { container: feed-product-card / inline-size; }
+ .footer { margin-top: auto; }
+ .purchaseRow { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; }
+ .priceBlock { max-width: 100%; }
+ .price { overflow-wrap: anywhere; }
+ .purchaseActions { flex-wrap: nowrap; }
+ @container feed-product-card (max-width: 360px) {
+  .purchaseRow { grid-template-columns: minmax(0,1fr); gap: 8px; }
+  .purchaseActions { justify-self: end; }
+ }
+}
