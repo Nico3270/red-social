@@ -3,15 +3,17 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { BsWhatsapp } from "react-icons/bs";
 import { InfoEmpresa } from "@/config/config";
-import { IoMdClose } from "react-icons/io";
+import { Dialog, DialogPanel, DialogTitle } from "@headlessui/react";
 import { HiOutlineCube } from "react-icons/hi";
 import Link from "next/link";
 import { toWhatsAppNumber } from "@/lib/contact/phone";
 import { ProductRedSocial } from "@/interfaces/productRedSocial.interface";
-import Divider from "../divider/Divider";
+import { ProductSeller } from "./ProductSeller";
+import { ShareProduct } from "./ShareProduct";
+import styles from "./productDetail.module.css";
 import { useSession } from "next-auth/react";
 import { FaComment, FaShoppingCart } from "react-icons/fa";
-import { ModalPublicaciones } from "@/publicaciones/componentes/ModalPublicaciones";
+
 import { AddFavorites } from "./AddFavorites";
 import {
   PLACEHOLDER_PRODUCT_IMAGE,
@@ -20,8 +22,8 @@ import {
 } from "@/lib/media/resolveSafeImageSource";
 import { reportOperationalWarning } from "@/lib/observability/operationalLogger";
 import { useCartCatalogoStore } from "@/store/carro/carro-store";
-import { motion, AnimatePresence } from "framer-motion";
-import { textosFont, titleFont, titulosPrincipales } from "@/config/fonts";
+
+import { textosFont, titulosPrincipales } from "@/config/fonts";
 import FormCrearResenaProducto from "@/resenas/componentes/FormCrearResenaProducto";
 import { buildVariantLabel } from "./variantDisplay";
 import { ProductQuickAddModal } from "./ProductQuickAddModal";
@@ -31,6 +33,7 @@ import { trackAnalyticsEvent } from "@/analytics/events";
 interface AddToCartProps {
   product: ProductRedSocial;
   telefonoNegocio?: string;
+  ubicacionNegocio?: string;
 }
 
 type SuccessType = "cart" | "review" | null;
@@ -47,22 +50,28 @@ const formatCurrency = (value: number) =>
 export const DetallesProducto: React.FC<AddToCartProps> = ({
   product,
   telefonoNegocio,
+  ubicacionNegocio,
 }) => {
   const { data: session } = useSession();
-  const userId = session?.user?.id;
 
-  const [isComponentsModalOpen, setIsComponentsModalOpen] = useState(false);
   const [isReviewModalOpen, setIsReviewModalOpen] = useState(false);
   const [isCartModalOpen, setIsCartModalOpen] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
-  const quickAddCloseReasonRef = useRef<"dismissed" | "cancelled" | "completed" | null>(null);
+  const quickAddCloseReasonRef = useRef<
+    "dismissed" | "cancelled" | "completed" | null
+  >(null);
   const quickAddWasOpenRef = useRef(false);
   const [successType, setSuccessType] = useState<SuccessType>(null);
   const detailTrackedRef = useRef<string | null>(null);
 
-  const addProductToCart = useCartCatalogoStore((state) => state.addProductToCart);
+  const addProductToCart = useCartCatalogoStore(
+    (state) => state.addProductToCart,
+  );
 
-  const telefonoLimpio = toWhatsAppNumber(telefonoNegocio ?? product.telefonoContacto, "CO");
+  const telefonoLimpio = toWhatsAppNumber(
+    telefonoNegocio ?? product.telefonoContacto,
+    "CO",
+  );
   const analyticsNegocioSlug = product.slugNegocio ?? "";
   const {
     activeVariants,
@@ -76,11 +85,10 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
     decrementQuantity,
     resetQuantity,
     resetSelectionState,
-    displayPrice,
+    displayPrice: startingPrice,
     modalDisplayPrice,
     showFromPrice,
     currentMaxStock,
-    areAllVariantsOutOfStock,
     isOutOfStock,
     isActionDisabled,
     requiresVariantSelection,
@@ -92,9 +100,25 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
 
   const safePrimaryImage = useMemo(
     () => product.imagenes?.find(isRenderableImageSource) ?? FALLBACK_IMAGE,
-    [product.imagenes]
+    [product.imagenes],
   );
-  const hasProductSpecs = Boolean(product.componentes?.length || product.atributos?.length);
+  const hasProductSpecs = Boolean(
+    product.componentes?.length || product.atributos?.length,
+  );
+
+  const displayPrice = selectedVariant ? effectivePrice : startingPrice;
+  const description = product.descripcion?.trim() || "";
+  const shortDescription = product.descripcionCorta?.trim();
+  const needsExpansion = Boolean(
+    shortDescription
+      ? description && description !== shortDescription
+      : description.length > 180,
+  );
+  const excerpt =
+    shortDescription ||
+    (needsExpansion
+      ? `${description.slice(0, 180).replace(/\s+\S*$/, "")}…`
+      : description);
 
   const whatsappMessage = encodeURIComponent(
     `¡Hola! Estoy interesado en el siguiente producto:\n\n` +
@@ -102,7 +126,7 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
       `${showFromPrice ? "Precio desde" : "Precio"}: ${formatCurrency(displayPrice)}\n` +
       `${selectedVariantLabel ? `Variante: ${selectedVariantLabel}\n` : ""}\n` +
       `Puedes ver más detalles aquí:\n` +
-      `${InfoEmpresa.linkWebProduccion}/producto/${product.slug}`
+      `${InfoEmpresa.linkWebProduccion}/producto/${product.slug}`,
   );
 
   const whatsappUrl = `https://wa.me/${telefonoLimpio}?text=${whatsappMessage}`;
@@ -126,19 +150,14 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
       productPrice: displayPrice,
       hasVariants,
     });
-  }, [analyticsNegocioSlug, displayPrice, hasVariants, product.id, product.nombre, product.slug]);
-
-  useEffect(() => {
-    if (isCartModalOpen || isComponentsModalOpen || isReviewModalOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
-
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [isCartModalOpen, isComponentsModalOpen, isReviewModalOpen]);
+  }, [
+    analyticsNegocioSlug,
+    displayPrice,
+    hasVariants,
+    product.id,
+    product.nombre,
+    product.slug,
+  ]);
 
   useEffect(() => {
     if (isCartModalOpen && !quickAddWasOpenRef.current) {
@@ -218,13 +237,14 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
 
   const handleAddToCart = (
     quantityToAdd = quantity,
-    entryPoint: "direct" | "modal" = "modal"
+    entryPoint: "direct" | "modal" = "modal",
   ) => {
     if (!product.slugNegocio) {
       reportOperationalWarning({
         area: "product-detail",
         event: "product_detail_missing_business_slug",
-        message: "Se intento agregar al carrito desde detalle sin slug de negocio.",
+        message:
+          "Se intento agregar al carrito desde detalle sin slug de negocio.",
         context: {
           productId: product.id,
           productSlug: product.slug,
@@ -256,7 +276,10 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
       return;
     }
 
-    const effectiveImage = resolveSafeImageSource(selectedVariant?.imagenUrl, safePrimaryImage);
+    const effectiveImage = resolveSafeImageSource(
+      selectedVariant?.imagenUrl,
+      safePrimaryImage,
+    );
 
     if (entryPoint === "modal") {
       trackAnalyticsEvent({
@@ -307,7 +330,8 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
     };
 
     addProductToCart(product.slugNegocio, cartProduct);
-    quickAddCloseReasonRef.current = entryPoint === "modal" ? "completed" : null;
+    quickAddCloseReasonRef.current =
+      entryPoint === "modal" ? "completed" : null;
     closeCartModal();
     setSuccessType("cart");
     setShowSuccess(true);
@@ -329,222 +353,170 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
     }, 2500);
   };
 
+  const whatsappAction = (
+    <a
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-testid="product-detail-whatsapp"
+      aria-label={`Consultar por WhatsApp sobre ${product.nombre}`}
+      className={styles.whatsapp}
+      onClick={() =>
+        trackAnalyticsEvent({
+          event: "product_whatsapp_clicked",
+          timestamp: Date.now(),
+          negocioSlug: analyticsNegocioSlug,
+          navigationMode: "traditional",
+          source: "detalle_producto",
+          productId: product.id,
+          productSlug: product.slug,
+          productName: product.nombre,
+          productPrice: displayPrice,
+          variantId: selectedVariant?.id,
+          quantity,
+        })
+      }
+    >
+      <BsWhatsapp aria-hidden="true" />
+      <span>WhatsApp</span>
+    </a>
+  );
+
   return (
     <div
-      className="mb-10 flex flex-col items-center gap-6 rounded-2xl border border-gray-100 bg-white p-4 shadow-md sm:mt-10 md:mb-20"
+      className={`${styles.detail} ${textosFont.className}`}
       data-testid="product-detail-view"
     >
-      <div className="text-center">
-        <h1
-          className={`break-words text-center text-2xl font-semibold leading-snug text-gray-800 sm:text-3xl md:text-4xl ${titleFont.className}`}
-        >
-          {product.nombre}
-        </h1>
+      <h1 className={titulosPrincipales.className}>{product.nombre}</h1>
+      <ProductSeller product={product} location={ubicacionNegocio} />
 
-        <Divider />
-
-        <div className="mt-0">
-          <span
-            className={`text-md font-semibold text-gray-800 ${titulosPrincipales.className}`}
-          >
-            {showFromPrice ? "Precio desde:" : "Precio:"}
-          </span>
-
-          <div className="mt-1 text-4xl font-extrabold tracking-tight text-gray-800">
-            {formatCurrency(displayPrice)}
-          </div>
-
-          {hasVariants && (
-            <p className={`mt-2 text-sm text-gray-500 ${textosFont.className}`}>
-              Este producto tiene opciones o variantes disponibles.
-            </p>
-          )}
-        </div>
-
-        <div className="flex flex-wrap items-center justify-center gap-3 py-2">
-          {hasProductSpecs && (
-            <button
-              onClick={() => setIsComponentsModalOpen(true)}
-              className="mt-0 flex items-center gap-2 rounded-xl bg-gray-900 px-5 py-3 font-semibold text-white shadow-sm transition-all hover:bg-gray-800"
-            >
-              <HiOutlineCube className="text-lg" />
-              Especificaciones
-            </button>
-          )}
-
-          {hasVariants && (
-            <button
-              onClick={openCartModal}
-              disabled={isActionDisabled}
-              className="mt-0 rounded-xl border border-blue-200 bg-blue-50 px-5 py-3 font-semibold text-blue-700 shadow-sm transition-all hover:bg-blue-100 disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-gray-100 disabled:text-gray-400"
-            >
-              {areAllVariantsOutOfStock ? "Opciones sin stock" : "Ver opciones del producto"}
-            </button>
-          )}
-        </div>
-
-        <p className={`mt-2 text-md text-gray-600 ${textosFont.className}`}>
-          {product.descripcion}
+      {hasVariants && (
+        <p className={styles.options}>
+          {selectedVariantLabel ||
+            `${activeVariants.length} ${activeVariants.length === 1 ? "opción" : "opciones"} disponibles`}
+          {!selectedVariant && <span>Elige tus opciones al agregar.</span>}
         </p>
-      </div>
-
-      <AnimatePresence>
-        {isComponentsModalOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4 backdrop-blur-sm"
-            onClick={() => setIsComponentsModalOpen(false)}
-          >
-            <motion.div
-              initial={{ scale: 0.96, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.96, opacity: 0 }}
-              transition={{ duration: 0.22, ease: "easeOut" }}
-              className="w-full max-w-lg rounded-2xl bg-white p-6 shadow-[0_18px_50px_rgba(0,0,0,0.18)]"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="mb-2 flex items-center justify-between">
-                <h2 className="text-xl font-bold text-gray-800">
-                  Especificaciones del producto
-                </h2>
-                <button
-                  onClick={() => setIsComponentsModalOpen(false)}
-                  className="text-gray-500 transition-colors hover:text-gray-700"
-                  aria-label="Cerrar modal de especificaciones"
-                >
-                  <IoMdClose className="text-2xl" />
-                </button>
-              </div>
-
-              <div className="max-h-[60vh] overflow-y-auto pr-1">
-                {product.componentes && product.componentes.length > 0 ? (
-                  <ul className="space-y-3">
-                    {product.componentes.map((componente, index) => (
-                      <li
-                        key={`${componente}-${index}`}
-                        className="flex items-center gap-3 border-b border-gray-100 p-3 last:border-none"
-                      >
-                        <HiOutlineCube className="text-xl text-gray-700" />
-                        <p className="font-medium text-gray-700">{componente}</p>
-                      </li>
-                    ))}
-                  </ul>
-                ) : (
-                  <p className="text-gray-500">
-                    No hay componentes disponibles para este producto.
-                  </p>
-                )}
-
-                {product.atributos && product.atributos.length > 0 && (
-                  <div className="mt-5">
-                    <h3 className="mb-3 text-base font-semibold text-gray-800">
-                      Atributos adicionales
-                    </h3>
-                    <div className="space-y-2">
-                      {product.atributos
-                        .slice()
-                        .sort((a, b) => a.orden - b.orden)
-                        .map((atributo) => (
-                          <div
-                            key={atributo.id}
-                            className="flex items-center justify-between rounded-xl bg-gray-50 px-4 py-3"
-                          >
-                            <span className="font-medium text-gray-700">
-                              {atributo.nombre}
-                            </span>
-                            <span className="text-gray-600">{atributo.valor}</span>
-                          </div>
-                        ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-
-              <button
-                onClick={() => setIsComponentsModalOpen(false)}
-                className="mt-5 w-full rounded-xl bg-gray-900 py-3 font-bold text-white transition-all hover:bg-gray-800"
-              >
-                Cerrar
-              </button>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      <div className="flex flex-wrap items-center justify-center gap-4">
-        {product.telefonoContacto && telefonoLimpio && (
-          <Link
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-testid="product-detail-whatsapp"
-            onClick={() => {
-              trackAnalyticsEvent({
-                event: "product_whatsapp_clicked",
-                timestamp: Date.now(),
-                negocioSlug: analyticsNegocioSlug,
-                navigationMode: "traditional",
-                source: "detalle_producto",
-                productId: product.id,
-                productSlug: product.slug,
-                productName: product.nombre,
-                productPrice: displayPrice,
-                variantId: selectedVariant?.id,
-                quantity,
-              });
-            }}
-            className="flex items-center justify-center gap-2 rounded-xl bg-green-500 px-6 py-3 font-bold text-white shadow-sm transition-all hover:bg-green-600"
-          >
-            <BsWhatsapp className="text-lg" />
-            WhatsApp
-          </Link>
-        )}
-
-        <AddFavorites
-          id={product.id}
-          title={product.nombre}
-          price={product.precio}
-          slug={product.slug}
-          images={[safePrimaryImage]}
-          descripcionCorta={product.descripcionCorta ?? ""}
-          description={product.descripcion}
-          sections={product.sections}
-          slugNegocio={product.slugNegocio || ""}
-        />
-
+      )}
+      <div className={styles.commerce} data-product-commerce>
+        <div className={styles.price}>
+          <span>{showFromPrice ? "Desde" : "Precio"}</span>
+          <strong data-testid="product-detail-price">
+            {formatCurrency(displayPrice)}
+          </strong>
+          <span>
+            {isActionDisabled
+              ? "Sin stock"
+              : hasVariants && !selectedVariant
+                ? "Según opción"
+                : "Disponible"}
+          </span>
+        </div>
+        {telefonoLimpio && whatsappAction}
         <button
           onClick={openCartModal}
           disabled={isActionDisabled}
           data-testid="product-detail-cart-trigger"
-          className="flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 px-5 py-3 font-semibold text-white transition-all duration-300 hover:from-blue-600 hover:to-blue-700 disabled:cursor-not-allowed disabled:from-gray-300 disabled:to-gray-400"
-          aria-label="Agregar producto al carrito"
+          className={styles.primary}
+          aria-label={
+            hasVariants
+              ? `Elegir opciones de ${product.nombre}`
+              : `Agregar ${product.nombre} al carrito`
+          }
         >
-          <FaShoppingCart className="text-xl text-white" />
-          <span>{isActionDisabled ? "Sin stock" : hasVariants ? "Elegir variante" : "Agregar al carrito"}</span>
+          <FaShoppingCart aria-hidden="true" />
+          <span>
+            {isActionDisabled
+              ? "Sin stock"
+              : hasVariants
+                ? "Elegir"
+                : "Agregar"}
+          </span>
         </button>
       </div>
-
-      {session && (
-        <div className="mt-0 flex w-full justify-center gap-4">
-          <button
-            onClick={() => setIsReviewModalOpen(true)}
-            className="flex items-center justify-center gap-2 rounded-xl bg-[#274494] px-6 py-3 font-semibold text-white shadow-sm transition-all hover:bg-[#2c5282]"
-            aria-label="Deja una reseña de este producto"
-          >
-            <FaComment className="text-lg" />
-            Deja una reseña de este producto
-          </button>
+      <div className={styles.tools}>
+        <div className={styles.favorite}>
+          <AddFavorites
+            id={product.id}
+            title={product.nombre}
+            price={product.precio}
+            slug={product.slug}
+            images={[safePrimaryImage]}
+            descripcionCorta={product.descripcionCorta ?? ""}
+            description={product.descripcion}
+            sections={product.sections}
+            slugNegocio={product.slugNegocio || ""}
+            accessibleLabel={`Guardar ${product.nombre} en favoritos`}
+          />
+          <span>Favorito</span>
         </div>
-      )}
+        <ShareProduct title={product.nombre} slug={product.slug} />
+      </div>
 
-      <AnimatePresence>
-        {isReviewModalOpen && (
-          <ModalPublicaciones
-            onClose={() => setIsReviewModalOpen(false)}
-            userId={userId}
+      {excerpt && <p className={styles.description}>{excerpt}</p>}
+      {needsExpansion && (
+        <details className={styles.disclosure}>
+          <summary>Descripción completa</summary>
+          <p className={styles.description}>{description}</p>
+        </details>
+      )}
+      {hasProductSpecs && (
+        <details className={styles.disclosure}>
+          <summary>
+            <HiOutlineCube aria-hidden="true" /> Especificaciones
+          </summary>
+          {Boolean(product.componentes?.length) && (
+            <ul className={styles.specs}>
+              {product.componentes.map((item, index) => (
+                <li key={index}>{item}</li>
+              ))}
+            </ul>
+          )}
+          {Boolean(product.atributos?.length) && (
+            <dl className={styles.attributes}>
+              {product.atributos
+                ?.slice()
+                .sort((a, b) => a.orden - b.orden)
+                .map((item) => (
+                  <div key={item.id}>
+                    <dt>{item.nombre}</dt>
+                    <dd>{item.valor}</dd>
+                  </div>
+                ))}
+            </dl>
+          )}
+        </details>
+      )}
+      <div className={styles.reviewInvite}>
+        {session ? (
+          <button onClick={() => setIsReviewModalOpen(true)}>
+            <FaComment aria-hidden="true" /> Reseñar este producto
+          </button>
+        ) : (
+          <Link
+            href={`/auth/login?callbackUrl=${encodeURIComponent(`/producto/${product.slug}#product-reviews`)}`}
           >
+            Inicia sesión para reseñar este producto
+          </Link>
+        )}
+      </div>
+
+      <Dialog
+        open={isReviewModalOpen}
+        onClose={() => setIsReviewModalOpen(false)}
+        className={styles.dialog}
+      >
+        <div className={styles.backdrop} aria-hidden="true" />
+        <div className={styles.dialogLayout}>
+          <DialogPanel className={styles.dialogPanel}>
+            <div className={styles.dialogHeading}>
+              <DialogTitle>Reseñar {product.nombre}</DialogTitle>
+              <button
+                onClick={() => setIsReviewModalOpen(false)}
+                aria-label="Cerrar reseña"
+              >
+                Cerrar
+              </button>
+            </div>
             <FormCrearResenaProducto
               productoId={product.id}
               productoNombre={product.nombre}
@@ -553,11 +525,11 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
               onCancel={() => setIsReviewModalOpen(false)}
               onSuccess={handleReviewSuccess}
             />
-          </ModalPublicaciones>
-        )}
-      </AnimatePresence>
-
+          </DialogPanel>
+        </div>
+      </Dialog>
       <ProductQuickAddModal
+        secondaryAction={telefonoLimpio ? whatsappAction : undefined}
         isOpen={isCartModalOpen}
         onClose={(reason) => {
           quickAddCloseReasonRef.current = reason;
@@ -571,7 +543,9 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
         onSelectVariant={(variantId) => {
           selectVariant(variantId);
 
-          const nextVariant = activeVariants.find((variant) => variant.id === variantId);
+          const nextVariant = activeVariants.find(
+            (variant) => variant.id === variantId,
+          );
           if (!nextVariant) {
             return;
           }
@@ -605,24 +579,17 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
         onConfirm={() => handleAddToCart(quantity, "modal")}
       />
 
-      <AnimatePresence>
-        {showSuccess && (
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.96 }}
-            transition={{ duration: 0.25, ease: "easeInOut" }}
-            className="fixed inset-0 z-50 flex items-center justify-center"
-          >
-            <div className="rounded-2xl border-2 border-green-600 bg-white/90 px-8 py-4 text-center text-lg font-semibold text-green-600 shadow-[0_0_20px_rgba(34,197,94,0.35)] backdrop-blur-md">
-              ✅{" "}
-              {successType === "review"
-                ? "¡Reseña enviada exitosamente!"
-                : "¡Producto agregado al carrito!"}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <div
+        role="status"
+        className={styles.success}
+        data-visible={showSuccess || undefined}
+      >
+        {showSuccess
+          ? successType === "review"
+            ? "¡Reseña enviada exitosamente!"
+            : "¡Producto agregado al carrito!"
+          : ""}
+      </div>
     </div>
   );
 };

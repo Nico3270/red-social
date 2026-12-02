@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { motion} from "framer-motion";
+import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
@@ -17,40 +17,63 @@ import type { Swiper as SwiperType } from "swiper";
 interface Props {
   resenas: ResenaProducto[];
   productSlug: string;
+  initialError?: boolean;
 }
 
-const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, productSlug }) => {
+const FeedResenasProducto: React.FC<Props> = ({
+  resenas: initialResenas,
+  productSlug,
+  initialError = false,
+}) => {
   const [resenas, setResenas] = useState<ResenaProducto[]>(initialResenas);
   const [filter, setFilter] = useState<"mejores" | "peores">("mejores");
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(initialError);
+  const requestId = useRef(0);
   const swiperRef = useRef<SwiperType | null>(null);
 
+  useEffect(
+    () => () => {
+      requestId.current += 1;
+    },
+    [],
+  );
 
-  // Cargar reseñas según el filtro
-  useEffect(() => {
-    const loadResenas = async () => {
-      setLoading(true);
-      try {
-        const result =
-          filter === "mejores"
-            ? await getMejoresResenasProducto(productSlug)
-            : await getPeoresResenasProducto(productSlug);
+  async function loadResenas(nextFilter = filter) {
+    const id = ++requestId.current;
+    setFilter(nextFilter);
+    setLoading(true);
+    setError(false);
+    try {
+      const result =
+        nextFilter === "mejores"
+          ? await getMejoresResenasProducto(productSlug)
+          : await getPeoresResenasProducto(productSlug);
+      if (id !== requestId.current) return;
+      if (result.ok && result.resenas) setResenas(result.resenas);
+      else setError(true);
+    } catch {
+      if (id === requestId.current) setError(true);
+    } finally {
+      if (id === requestId.current) setLoading(false);
+    }
+  }
 
-        if (result.ok && result.resenas) {
-          setResenas(result.resenas);
-        } else {
-          setResenas([]);
-        }
-      } catch (error) {
-        console.error("Error cargando reseñas:", error);
-        setResenas([]);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    loadResenas();
-  }, [filter, productSlug]);
+  if (error)
+    return (
+      <div className="py-2 text-sm text-slate-600" role="status">
+        <h2 className="text-lg font-semibold text-slate-800">
+          Reseñas de este producto
+        </h2>
+        <p>No pudimos cargar las reseñas. Esto no indica que no existan.</p>
+        <button
+          className="min-h-11 font-semibold text-[#9d2254]"
+          onClick={() => void loadResenas()}
+        >
+          Reintentar reseñas
+        </button>
+      </div>
+    );
 
   if (loading) {
     return (
@@ -67,14 +90,17 @@ const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, product
 
   if (!resenas || resenas.length === 0) {
     return (
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.3 }}
-        className="max-w-screen-xl mx-auto px-4 sm:px-6 py-4 sm:py-6 text-center text-gray-500"
-      >
-        No hay reseñas disponibles para este producto.
-      </motion.div>
+      <div className="py-2 text-sm text-slate-600">
+        <h2
+          className={`text-lg font-semibold text-slate-800 ${titulosPrincipales.className}`}
+        >
+          Reseñas de este producto
+        </h2>
+        <p className="mt-1">
+          Este producto aún no tiene reseñas. ¿Lo conoces? Comparte tu
+          experiencia.
+        </p>
+      </div>
     );
   }
 
@@ -90,11 +116,11 @@ const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, product
         <h2
           className={`text-2xl sm:text-3xl font-bold text-gray-800 ${titulosPrincipales.className}`}
         >
-          Reseñas de Clientes
+          Reseñas de este producto
         </h2>
         <div className="flex gap-2">
           <button
-            onClick={() => setFilter("mejores")}
+            onClick={() => void loadResenas("mejores")}
             className={`px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 shadow-sm ${
               filter === "mejores"
                 ? "bg-blue-600 text-white"
@@ -105,7 +131,7 @@ const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, product
             Mejores Reseñas
           </button>
           <button
-            onClick={() => setFilter("peores")}
+            onClick={() => void loadResenas("peores")}
             className={`px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 shadow-sm ${
               filter === "peores"
                 ? "bg-blue-600 text-white"
@@ -139,7 +165,7 @@ const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, product
         >
           {resenas.map((resena) => (
             <SwiperSlide key={resena.id}>
-              <div className="w-full h-fit sm:h-[900px] flex items-center justify-center">
+              <div className="w-full h-fit flex items-center justify-center">
                 <ResenaProductoCard
                   publicacion={{
                     id: resena.id,
@@ -159,9 +185,7 @@ const FeedResenasProducto: React.FC<Props> = ({ resenas: initialResenas, product
                     isAuthenticated: !!resena.userReaction,
                   }}
                 />
-                
               </div>
-             
             </SwiperSlide>
           ))}
         </Swiper>

@@ -17,10 +17,11 @@ interface GetProductBySlug {
   productosSimilares?: ProductRedSocial[];
   telefonoNegocio?: string;
   nombreNegocio?: string;
+  ubicacionNegocio?: string;
 }
 
 export const getProductBySlug = async (
-  slug: string
+  slug: string,
 ): Promise<GetProductBySlug> => {
   try {
     if (!slug) {
@@ -138,6 +139,8 @@ export const getProductBySlug = async (
         nombre: true,
         telefonoContacto: true,
         slug: true,
+        ciudad: true,
+        departamento: true,
       },
     });
 
@@ -192,7 +195,8 @@ export const getProductBySlug = async (
     logProductImageDiagnostics({
       area: "product-detail-query",
       event: "detail_images_loaded",
-      message: "Imágenes devueltas por getProductBySlug para el detalle público.",
+      message:
+        "Imágenes devueltas por getProductBySlug para el detalle público.",
       product: {
         id: productFormatted.id,
         slug: productFormatted.slug,
@@ -312,8 +316,8 @@ export const getProductBySlug = async (
       orderBy: [{ prioridad: "desc" }, { createdAt: "desc" }],
     });
 
-    const formattedProductosSimilares: ProductRedSocial[] = productosSimilares.map(
-      (p) => ({
+    const formattedProductosSimilares: ProductRedSocial[] =
+      productosSimilares.map((p) => ({
         id: p.id,
         nombre: p.nombre,
         precio: p.precio,
@@ -331,6 +335,9 @@ export const getProductBySlug = async (
         telefonoContacto: negocio.telefonoContacto || "",
         slugNegocio: negocio.slug || "",
         nombreNegocio: negocio.nombre || "",
+        ubicacionNegocio: [negocio.ciudad, negocio.departamento]
+          .filter(Boolean)
+          .join(", "),
         negocioId: p.negocioId,
         negocioFotoPerfil: p.negocio.fotoPerfil || "",
         stock: p.stock,
@@ -359,8 +366,7 @@ export const getProductBySlug = async (
             orden: option.orden,
           })),
         })),
-      })
-    );
+      }));
 
     return {
       ok: true,
@@ -369,6 +375,9 @@ export const getProductBySlug = async (
       productosSimilares: formattedProductosSimilares,
       telefonoNegocio: negocio.telefonoContacto || "",
       nombreNegocio: negocio.nombre || "",
+      ubicacionNegocio: [negocio.ciudad, negocio.departamento]
+        .filter(Boolean)
+        .join(", "),
     };
   } catch (error) {
     console.error("Error al obtener el producto:", error);
