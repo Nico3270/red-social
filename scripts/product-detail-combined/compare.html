@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Myckeo · Product Detail Premium V1 combinado</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #faf8fa;
+      color: #302536;
+      font:
+        15px/1.55 system-ui,
+        sans-serif;
+    }
+    main {
+      max-width: 1640px;
+      margin: auto;
+      padding: 28px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.2;
+    }
+    a {
+      color: #9d2254;
+    }
+    nav,
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .controls {
+      margin: 24px 0;
+      align-items: center;
+    }
+    select {
+      font: inherit;
+      min-height: 44px;
+      padding: 8px 12px;
+      margin-left: 6px;
+      background: white;
+      border: 1px solid #d4bac9;
+      border-radius: 10px;
+    }
+    label {
+      font-weight: 650;
+    }
+    a:focus-visible,
+    select:focus-visible {
+      outline: 2px solid #a52652;
+      outline-offset: 3px;
+    }
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    figure {
+      margin: 0;
+      padding: 14px;
+      border: 1px solid #eee1e8;
+      border-radius: 16px;
+      background: white;
+      min-width: 0;
+    }
+    figcaption {
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    figcaption a {
+      font-size: 13px;
+      font-weight: 500;
+    }
+    figure img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: auto;
+      border: 1px solid #eee;
+    }
+    .note {
+      border-left: 4px solid #b62b57;
+      background: #fff0f5;
+      padding: 12px 16px;
+      max-width: 110ch;
+    }
+    .states {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .states a {
+      display: flex;
+      flex-direction: column;
+      max-width: 260px;
+      font-size: 13px;
+    }
+    .states img {
+      height: 190px;
+      max-width: 100%;
+      object-fit: contain;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: white;
+    }
+    summary {
+      cursor: pointer;
+      min-height: 44px;
+      font-weight: 700;
+    }
+    details {
+      margin-top: 24px;
+    }
+    footer {
+      margin-top: 30px;
+      color: #685e6c;
+      font-size: 13px;
+    }
+    @media (max-width: 750px) {
+      main {
+        padding: 16px;
+      }
+      .pair {
+        gap: 10px;
+      }
+      figure {
+        padding: 7px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+  <main>
+    <h1>Myckeo · Product Detail Premium V1 combinado</h1>
+    <p>
+      Base publicada <code>499c0d1</code> → candidata local
+      <code>__HEAD__</code>. Cabecera y marco Social UI publicados, con la ficha
+      aprobada de producto.
+    </p>
+    <p class="note">
+      Solo revisión local. La original 2e01488, su evidencia y preview se
+      conservan. Sin integrar main, push ni despliegue.
+    </p>
+    <nav>
+      <a href="review.md">Informe</a
+      ><a href="delivery.json">SHA, árbol y archivos</a
+      ><a href="candidate-vs-main.patch">Delta frente a main</a
+      ><a href="integration-corrections.patch">Diferencias frente a V1</a
+      ><a href="restart.md">Preview y reinicio</a
+      ><a href="editorial.md">Editorial</a>
+    </nav>
+    <p>
+      Datos equivalentes en ambos builds: texto y fotos públicas cacheadas;
+      vendedor, contacto, inventario, reseñas y publicaciones sintéticos.
+      Viewports CSS, DPR 1, altura 1000 y escala 1. No son dispositivos físicos.
+    </p>
+    <div class="controls">
+      <label
+        >Vista
+        <select id="surface">
+          <option value="product">Producto</option>
+          <option value="home">Portada</option>
+          <option value="profile">Perfil · Inicio</option>
+          <option value="catalog">Perfil · catálogo</option>
+        </select></label
+      ><label
+        >Ancho
+        <select id="width"></select>
+        px</label
+      ><label
+        >Posición
+        <select id="position">
+          <option value="top">Inicio</option>
+          <option value="scroll">Scroll Y=600</option>
+        </select></label
+      >
+    </div>
+    <p id="metrics" role="status"></p>
+    <div class="pair">
+      <figure>
+        <figcaption>
+          Antes · main publicado 499c0d1
+          <a id="before-link" target="_blank">Imagen original</a>
+        </figcaption>
+        <img id="before" alt="Antes" />
+      </figure>
+      <figure>
+        <figcaption>
+          Después · combinado __HEAD__
+          <a id="after-link" target="_blank">Imagen original</a>
+        </figcaption>
+        <img id="after" alt="Después" />
+      </figure>
+    </div>
+    <details open>
+      <summary>Recomendaciones completas, galería y diálogos</summary>
+      <div class="states">__EXTRAS__</div>
+    </details>
+    <details>
+      <summary>Referencia histórica conservada</summary>
+      <p>
+        V1 histórica sobre 00922e3, con las fixtures anteriores de ubicación y
+        cabecera antigua. Se reutiliza solo como referencia aprobada, sin
+        sumarla a la nueva validación equivalente.
+      </p>
+      <a href="historical-v1/after-390-top.png">V1 histórica 390</a> ·
+      <a href="historical-v1/after-1440-top.png">V1 histórica 1440</a> ·
+      <a href="historical-v1/delivery.json">Manifiesto V1</a>
+    </details>
+    <p>
+      Comprobaciones nuevas: build, tipos, lint, 39 pruebas focales, 19
+      recorridos, nueve comprobaciones de correcciones/alturas cortas,
+      recomendaciones en dos anchos y Public smoke 14/14 con retries=0.
+      <a href="evidence/corrections.json">Reseñas y alturas</a> ·
+      <a href="evidence/interactions.json">Recorridos</a> ·
+      <a href="evidence/measurements.json">Medidas</a> ·
+      <a href="evidence/public-smoke-results.json">Smoke</a>
+    </p>
+    <footer>
+      Extraer y abrir index.html sin red ni servidor. Abrir las imágenes para
+      verlas completas. Incluye informe, deltas, manifiesto y comprobaciones; no
+      contiene env, tokens, dependencias, bases ni builds.
+    </footer>
+  </main>
+  <script>
+    const rows = __DATA__;
+    const surface = document.getElementById("surface"),
+      width = document.getElementById("width"),
+      position = document.getElementById("position");
+    function update() {
+      const kind = surface.value,
+        w = Number(width.value),
+        state = position.value;
+      for (const phase of ["before", "after"]) {
+        const src = `images/${phase}-${kind}-${w}-${state}.png`;
+        document.getElementById(phase).src = src;
+        document.getElementById(phase).alt =
+          `${phase === "before" ? "Main publicado" : "Combinado"} · ${kind} · ${w} × 1000 · ${state}`;
+        document.getElementById(phase + "-link").href = src;
+      }
+      const a = rows.find(
+          (r) => r.phase === "after" && r.kind === kind && r.width === w,
+        ),
+        b = rows.find(
+          (r) => r.phase === "before" && r.kind === kind && r.width === w,
+        );
+      document.getElementById("metrics").textContent =
+        `Cabecera ${b.top.header.height} → ${a.top.header.height}px. Desbordamiento de la candidata: ${a.top.scrollWidth - w}px.` +
+        (kind === "product"
+          ? ` Botón de compra inicial Y=${b.top.cart.y.toFixed(1)} → ${a.top.cart.y.toFixed(1)}px.`
+          : " Geometría pública preservada.");
+    }
+    function chooseSurface() {
+      const previous = width.value,
+        widths =
+          surface.value === "product"
+            ? [320, 390, 768, 769, 1440, 1920]
+            : [390, 1440];
+      width.replaceChildren(
+        ...widths.map((n) => {
+          const option = document.createElement("option");
+          option.value = n;
+          option.textContent = n;
+          return option;
+        }),
+      );
+      width.value = widths.includes(Number(previous)) ? previous : "390";
+      update();
+    }
+    surface.addEventListener("change", chooseSurface);
+    width.addEventListener("change", update);
+    position.addEventListener("change", update);
+    chooseSurface();
+  </script>
+</html>

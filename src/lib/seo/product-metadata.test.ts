@@ -136,7 +136,7 @@ beforeEach(() => {
     message: "",
   };
   jest.clearAllMocks();
-  mockReviewsLoader.mockReset().mockResolvedValue({ok:true,resenas:[]});
+  mockReviewsLoader.mockReset().mockResolvedValue({ ok: true, resenas: [] });
 });
 it("keeps product canonical, sharing metadata and commercial title independent of navigation parameters", async () => {
   const data = await metadata(props);
@@ -199,20 +199,47 @@ it("uses the isolated origin when explicitly configured without changing product
   expect(data.title).toBe("Salchipapas premium - Negocio fixture | Myckeo");
 });
 
-const renderReviews = moduleUnderTest.exports.testProductReviews as (props:{slug:string})=>Promise<ReactElement<{resenas:unknown[];productSlug:string;initialError:boolean}>>;
-it("streams exactly the rated best-review contract once for the initial announced filter", async()=>{
-  const rows=[{id:"old-high",calificacion:5},{id:"recent-low",calificacion:1}];
-  mockReviewsLoader.mockResolvedValue({ok:true,resenas:rows});
-  const element=await renderReviews({slug:"review-order"});
+const renderReviews = moduleUnderTest.exports.testProductReviews as (props: {
+  slug: string;
+}) => Promise<
+  ReactElement<{
+    resenas: unknown[];
+    productSlug: string;
+    initialError: boolean;
+  }>
+>;
+it("streams exactly the rated best-review contract once for the initial announced filter", async () => {
+  const rows = [
+    { id: "old-high", calificacion: 5 },
+    { id: "recent-low", calificacion: 1 },
+  ];
+  mockReviewsLoader.mockResolvedValue({ ok: true, resenas: rows });
+  const element = await renderReviews({ slug: "review-order" });
   expect(mockReviewsLoader).toHaveBeenCalledTimes(1);
-  expect(mockReviewsLoader).toHaveBeenCalledWith("review-order",10);
-  expect(element.props).toEqual(expect.objectContaining({resenas:rows,productSlug:"review-order",initialError:false}));
+  expect(mockReviewsLoader).toHaveBeenCalledWith("review-order", 10);
+  expect(element.props).toEqual(
+    expect.objectContaining({
+      resenas: rows,
+      productSlug: "review-order",
+      initialError: false,
+    }),
+  );
 });
-it("keeps an empty eligible set distinct from a failed initial review read",async()=>{
-  const element=await renderReviews({slug:"unrated-only"});
-  expect(element.props.resenas).toEqual([]);expect(element.props.initialError).toBe(false);
+it("keeps an empty eligible set distinct from a failed initial review read", async () => {
+  const element = await renderReviews({ slug: "unrated-only" });
+  expect(element.props.resenas).toEqual([]);
+  expect(element.props.initialError).toBe(false);
 });
-it.each([false,true])("exposes failed initial review reads as errors (throw=%s)",async throws=>{
-  if(throws)mockReviewsLoader.mockRejectedValue(new Error("Synthetic review failure"));else mockReviewsLoader.mockResolvedValue({ok:false});
-  const element=await renderReviews({slug:"review-order"});expect(element.props.resenas).toEqual([]);expect(element.props.initialError).toBe(true);
-});
+it.each([false, true])(
+  "exposes failed initial review reads as errors (throw=%s)",
+  async (throws) => {
+    if (throws)
+      mockReviewsLoader.mockRejectedValue(
+        new Error("Synthetic review failure"),
+      );
+    else mockReviewsLoader.mockResolvedValue({ ok: false });
+    const element = await renderReviews({ slug: "review-order" });
+    expect(element.props.resenas).toEqual([]);
+    expect(element.props.initialError).toBe(true);
+  },
+);
