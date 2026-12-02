@@ -58,6 +58,9 @@ for (const width of [390, 1440]) {
     await page.goForward();
     await expect(back).toBeVisible();
     await back.click();
+    await expect(page).toHaveURL(
+      (url) => url.pathname === `/perfil/${fixture.slug}`,
+    );
     await info.attach("return-context.json", {
       body: JSON.stringify({
         generatedHref,

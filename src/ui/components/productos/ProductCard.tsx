@@ -147,10 +147,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
 
       if (analyticsContext.groupSlug) {
         params.set("group", analyticsContext.groupSlug);
-      } else if (
-        analyticsContext.navigationMode === "traditional" &&
-        analyticsContext.sectionSlug
-      ) {
+      } else if (analyticsContext.sectionSlug) {
         params.set("section", analyticsContext.sectionSlug);
       }
     }

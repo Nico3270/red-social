@@ -416,16 +416,10 @@ export const ProductGridWithSectionFilter = ({
                   groupSlug: belongsToActiveGroup
                     ? groupContext?.groupSlug
                     : undefined,
-                  sectionId:
-                    analyticsContext.navigationMode === "traditional" &&
-                    selectedSectionId
-                      ? selectedSectionId
-                      : undefined,
-                  sectionSlug:
-                    analyticsContext.navigationMode === "traditional" &&
-                    selectedSectionId
-                      ? (resolveSectionIdToSlug(selectedSectionId) ?? undefined)
-                      : undefined,
+                  sectionId: selectedSectionId ?? undefined,
+                  sectionSlug: selectedSectionId
+                    ? (resolveSectionIdToSlug(selectedSectionId) ?? undefined)
+                    : undefined,
                 };
               }
             : undefined
