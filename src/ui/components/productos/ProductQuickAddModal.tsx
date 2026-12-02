@@ -135,7 +135,7 @@ export function ProductQuickAddModal({
               <div className="mb-4 rounded-2xl border border-gray-100 bg-white p-3">
                 <div className="mb-3 flex items-center justify-between gap-3">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gray-500">
-                    Opciones disponibles
+                    Opciones
                   </p>
                   <span className="text-xs text-gray-400">
                     {activeVariants.length}{" "}

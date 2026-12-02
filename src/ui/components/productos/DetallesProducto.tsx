@@ -393,8 +393,12 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
       {hasVariants && (
         <p className={styles.options}>
           {selectedVariantLabel ||
-            `${activeVariants.length} ${activeVariants.length === 1 ? "opción" : "opciones"} disponibles`}
-          {!selectedVariant && <span>Elige tus opciones al agregar.</span>}
+            `${activeVariants.length} ${activeVariants.length === 1 ? "opción" : "opciones"}`}
+          {isActionDisabled ? (
+            <span>Todas las opciones están sin stock.</span>
+          ) : (
+            !selectedVariant && <span>Elige tus opciones al agregar.</span>
+          )}
         </p>
       )}
       <div className={styles.commerce} data-product-commerce>
@@ -404,34 +408,36 @@ export const DetallesProducto: React.FC<AddToCartProps> = ({
             {formatCurrency(displayPrice)}
           </strong>
           <span>
-            {isActionDisabled
+            {isActionDisabled || isOutOfStock
               ? "Sin stock"
               : hasVariants && !selectedVariant
                 ? "Según opción"
                 : "Disponible"}
           </span>
         </div>
-        {telefonoLimpio && whatsappAction}
-        <button
-          onClick={openCartModal}
-          disabled={isActionDisabled}
-          data-testid="product-detail-cart-trigger"
-          className={styles.primary}
-          aria-label={
-            hasVariants
-              ? `Elegir opciones de ${product.nombre}`
-              : `Agregar ${product.nombre} al carrito`
-          }
-        >
-          <FaShoppingCart aria-hidden="true" />
-          <span>
-            {isActionDisabled
-              ? "Sin stock"
-              : hasVariants
-                ? "Elegir"
-                : "Agregar"}
-          </span>
-        </button>
+        <div className={styles.commerceActions}>
+          {telefonoLimpio && whatsappAction}
+          <button
+            onClick={openCartModal}
+            disabled={isActionDisabled}
+            data-testid="product-detail-cart-trigger"
+            className={styles.primary}
+            aria-label={
+              hasVariants
+                ? `Elegir opciones de ${product.nombre}`
+                : `Agregar ${product.nombre} al carrito`
+            }
+          >
+            <FaShoppingCart aria-hidden="true" />
+            <span>
+              {isActionDisabled || isOutOfStock
+                ? "Sin stock"
+                : hasVariants
+                  ? "Elegir"
+                  : "Agregar"}
+            </span>
+          </button>
+        </div>
       </div>
       <div className={styles.tools}>
         <div className={styles.favorite}>
