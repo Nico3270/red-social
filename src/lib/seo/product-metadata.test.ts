@@ -33,6 +33,10 @@ const mockLoader = jest.fn(async () => result);
 const empty = () => null;
 function imports(name: string): unknown {
   switch (name) {
+    case "react":
+      return { Suspense: empty };
+    case "@/ui/components/productos/productDetail.module.css":
+      return { __esModule: true, default: {} };
     case "react/jsx-runtime":
       return jsxRuntime;
     case "@/actions/productos/getProductBySlug":
@@ -53,6 +57,8 @@ function imports(name: string): unknown {
     case "@/resenas/componentes/FeedResenasProducto":
     case "next/link":
       return { __esModule: true, default: empty };
+    case "@/ui/components/productos/ProductBusinessPreview":
+      return { ProductBusinessPreview: empty };
     case "@/ui/components/productos/DetallesProducto":
       return { DetallesProducto: empty };
     case "@/ui/components/productos/ProductGridProduct":
@@ -113,7 +119,13 @@ const props = {
   searchParams: Promise.resolve({ from: "profile-products", group: "bebidas" }),
 };
 
+const originalSiteUrl = process.env.SITE_URL;
+afterAll(() => {
+  if (originalSiteUrl === undefined) delete process.env.SITE_URL;
+  else process.env.SITE_URL = originalSiteUrl;
+});
 beforeEach(() => {
+  process.env.SITE_URL = "https://myckeo.com";
   result = {
     ok: true,
     product: { ...product },
@@ -171,4 +183,14 @@ it("renders real Product JSON-LD without allowing a description to terminate its
     }),
   );
   expect(html).not.toContain("<script>globalThis.injected");
+});
+
+it("uses the isolated origin when explicitly configured without changing product metadata", async () => {
+  process.env.SITE_URL = "http://127.0.0.1:3232";
+  const data = await metadata(props);
+  expect(data.alternates.canonical).toBe(
+    "http://127.0.0.1:3232/producto/salchipapas-premium-zyuv",
+  );
+  expect(data.openGraph.url).toBe(data.alternates.canonical);
+  expect(data.title).toBe("Salchipapas premium - Negocio fixture | Myckeo");
 });

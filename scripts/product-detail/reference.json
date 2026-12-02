@@ -1,0 +1,23 @@
+{
+  "nombre": "ZenShorts",
+  "precio": 108000,
+  "descripcion": "ZenShorts son la opción perfecta para quienes buscan estilo y sostenibilidad en una sola prenda. Fabricados con materiales reciclados de alta calidad, estos shorts ofrecen una solución eco-amigable sin comprometer el diseño moderno. La cintura elástica y los bolsillos discretos aseguran una comodidad excepcional, mientras que los tejidos flexibles permiten una movilidad sin restricciones, ideal para actividades casuales en climas cálidos. Los tonos neutros y vibrantes están diseñados para adaptarse a cualquier estilo, ofreciendo acabados contemporáneos. Además, ZenShorts permite la personalización de patrones a través de una aplicación móvil, inspirada en colaboraciones con influencers, lo que garantiza un look único y exclusivo. La construcción reforzada asegura una durabilidad prolongada, reduciendo el impacto ambiental y promoviendo un consumo responsable. ZenShorts es más que una prenda de vestir; es una declaración de moda consciente para el público millennial que valora la innovación digital y las prácticas sostenibles.",
+  "descripcionCorta": "Shorts sostenibles y personalizables, con cintura elástica, materiales reciclados y patrones exclusivos vía app.",
+  "componentes": [
+    "Material: Materiales reciclados ecológicos para una sostenibilidad ética y premium.",
+    "Diseño: Cintura elástica minimalista con bolsillos discretos para comodidad versátil.",
+    "Colores: Tonos neutros y vibrantes adaptados a climas cálidos, con acabados modernos.",
+    "Movilidad: Tejidos flexibles que priorizan el movimiento libre en actividades casuales.",
+    "Personalización: Patrones innovadores vía app responsive, inspirados en colaboraciones con influencers.",
+    "Durabilidad: Construcción reforzada que asegura longevidad y reduce residuos ambientales.",
+    "Beneficios éticos: Fusiona innovación digital con prácticas eco-conscientes para un público millennial.",
+    "Versatilidad: Ideal para transiciones diarias, promoviendo un estilo de vida responsable y chic."
+  ],
+  "imagenes": "$7:props:children:2:props:children:0:props:children:props:children:props:images",
+  "provenance": {
+    "source": "https://myckeo.com/producto/zenshorts-sv7r",
+    "observedAt": "2026-12-01",
+    "kind": "anonymous public GET; content snapshot only; synthetic seller/contact/stock/variants in review",
+    "sourceImages": "$7:props:children:2:props:children:0:props:children:props:children:props:images"
+  }
+}
