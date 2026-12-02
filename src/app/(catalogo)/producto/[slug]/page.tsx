@@ -14,7 +14,8 @@ import { ResponsiveSlideShow } from "@/ui/components/slideShow/ResponsiveSlideSh
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { serializeJsonLd } from "@/lib/seo/structured-data";
-import { getResenasProductoTestimonio } from "@/resenas/actions/getResenasProductoTestimonio";
+import { getMejoresResenasProducto } from "@/resenas/actions/getMejoresResenasProducto";
+import { PRODUCT_REVIEW_LIMIT } from "@/resenas/productReviewFilter";
 import FeedResenasProducto from "@/resenas/componentes/FeedResenasProducto";
 import Link from "next/link";
 import { buildProfileUrl } from "@/perfil/helpers/catalog-group-url";
@@ -265,7 +266,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
 async function ProductReviews({ slug }: { slug: string }) {
   try {
-    const result = await getResenasProductoTestimonio(slug);
+    const result = await getMejoresResenasProducto(slug, PRODUCT_REVIEW_LIMIT);
     return (
       <FeedResenasProducto
         key={slug}
