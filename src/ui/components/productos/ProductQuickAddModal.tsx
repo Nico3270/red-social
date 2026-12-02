@@ -1,13 +1,10 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { useId, useRef } from "react";
+import { useId, useRef, type ReactNode } from "react";
 import { useDialogFocus } from "@/hooks/useDialogFocus";
 import type { ProductVariantRedSocial } from "@/interfaces/productRedSocial.interface";
-import {
-  getVariantOptionSummary,
-  getVariantTitle,
-} from "./variantDisplay";
+import { getVariantOptionSummary, getVariantTitle } from "./variantDisplay";
 
 interface ProductQuickAddModalProps {
   isOpen: boolean;
@@ -32,6 +29,7 @@ interface ProductQuickAddModalProps {
   onConfirm: () => void;
   confirmLabel?: string;
   cancelLabel?: string;
+  secondaryAction?: ReactNode;
 }
 
 const formatCurrency = (value: number) =>
@@ -64,6 +62,7 @@ export function ProductQuickAddModal({
   onConfirm,
   confirmLabel = "Agregar al carrito",
   cancelLabel = "Cancelar",
+  secondaryAction,
 }: ProductQuickAddModalProps) {
   const root = useRef<HTMLDivElement>(null);
   const titleId = useId();
@@ -87,10 +86,13 @@ export function ProductQuickAddModal({
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.96, opacity: 0 }}
             transition={{ type: "spring", stiffness: 320, damping: 26 }}
-            className="relative w-full max-w-md rounded-3xl border border-gray-100 bg-white p-6 shadow-[0_18px_50px_rgba(0,0,0,0.18)]"
+            className="relative max-h-[90dvh] overflow-y-auto w-full max-w-md rounded-3xl border border-gray-100 bg-white p-6 shadow-[0_18px_50px_rgba(0,0,0,0.18)]"
             onClick={(event) => event.stopPropagation()}
           >
-            <h5 id={titleId} className="mb-3 text-left text-base font-semibold text-gray-900">
+            <h5
+              id={titleId}
+              className="mb-3 text-left text-base font-semibold text-gray-900"
+            >
               {hasVariants ? "Configura tu pedido" : "Agregar al carrito"}
             </h5>
 
@@ -98,7 +100,9 @@ export function ProductQuickAddModal({
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
                 Resumen rapido
               </p>
-              <p className="mt-2 text-lg font-bold leading-tight text-gray-900">{productName}</p>
+              <p className="mt-2 text-lg font-bold leading-tight text-gray-900">
+                {productName}
+              </p>
               <div className="mt-2 flex items-end justify-between gap-3">
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400">
@@ -134,7 +138,8 @@ export function ProductQuickAddModal({
                     Opciones disponibles
                   </p>
                   <span className="text-xs text-gray-400">
-                    {activeVariants.length} {activeVariants.length === 1 ? "opcion" : "opciones"}
+                    {activeVariants.length}{" "}
+                    {activeVariants.length === 1 ? "opcion" : "opciones"}
                   </span>
                 </div>
                 <div className="space-y-2">
@@ -159,6 +164,7 @@ export function ProductQuickAddModal({
                       <button
                         key={variant.id}
                         type="button"
+                        aria-pressed={selectedVariantId === variant.id}
                         onClick={() => onSelectVariant(variant.id)}
                         className={`w-full rounded-xl border px-3 py-3 text-left transition-all ${
                           selectedVariantId === variant.id
@@ -193,7 +199,9 @@ export function ProductQuickAddModal({
                               </div>
 
                               <p className="shrink-0 text-sm font-semibold text-gray-900">
-                                {formatCurrency(variant.precio ?? fallbackPrice)}
+                                {formatCurrency(
+                                  variant.precio ?? fallbackPrice,
+                                )}
                               </p>
                             </div>
                           </div>
@@ -222,7 +230,9 @@ export function ProductQuickAddModal({
                 <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-blue-600">
                   Seleccion actual
                 </p>
-                <p className="mt-1 font-semibold text-blue-900">{selectedVariantLabel}</p>
+                <p className="mt-1 font-semibold text-blue-900">
+                  {selectedVariantLabel}
+                </p>
               </div>
             )}
 
@@ -244,7 +254,9 @@ export function ProductQuickAddModal({
 
                 <div className="flex items-center justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="text-sm font-semibold text-gray-800">Cantidad</p>
+                    <p className="text-sm font-semibold text-gray-800">
+                      Cantidad
+                    </p>
                     {typeof currentMaxStock === "number" && (
                       <p className="text-xs text-gray-500">
                         Stock disponible: {currentMaxStock}
@@ -267,12 +279,16 @@ export function ProductQuickAddModal({
                       value={quantity}
                       onChange={(event) =>
                         onQuantityChange(
-                          Math.max(1, parseInt(event.target.value, 10) || 1)
+                          Math.max(1, parseInt(event.target.value, 10) || 1),
                         )
                       }
                       className="w-12 border-x border-gray-200 py-1.5 text-center text-base font-semibold text-gray-900 focus:outline-none"
                       min="1"
-                      max={typeof currentMaxStock === "number" ? currentMaxStock : undefined}
+                      max={
+                        typeof currentMaxStock === "number"
+                          ? currentMaxStock
+                          : undefined
+                      }
                       aria-label="Cantidad del producto"
                     />
 
@@ -289,6 +305,9 @@ export function ProductQuickAddModal({
               </div>
             )}
 
+            {secondaryAction && (
+              <div className="mb-3 flex justify-end">{secondaryAction}</div>
+            )}
             <div className="flex gap-2">
               <button
                 type="button"

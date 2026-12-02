@@ -48,3 +48,9 @@ magisurprise-68052492ca1b.json
 
 # Synthetic smoke manifest is generated per disposable database run.
 /e2e/smoke/.generated/
+
+# Runtime-only cached public media for isolated product review.
+/public/product-detail-review/
+
+# Portable local review package; source/report are committed separately.
+/artifacts/product-detail-premium-v1-20261201/

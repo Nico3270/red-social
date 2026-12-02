@@ -5,7 +5,9 @@ import {
   PLACEHOLDER_PRODUCT_IMAGE,
   isRenderableImageSource,
 } from "@/lib/media/resolveSafeImageSource";
-import Divider from "@/ui/components/divider/Divider";
+import { Suspense } from "react";
+import styles from "@/ui/components/productos/productDetail.module.css";
+import { ProductBusinessPreview } from "@/ui/components/productos/ProductBusinessPreview";
 import { DetallesProducto } from "@/ui/components/productos/DetallesProducto";
 import { ProductGridProduct } from "@/ui/components/productos/ProductGridProduct";
 import { ResponsiveSlideShow } from "@/ui/components/slideShow/ResponsiveSlideShow";
@@ -39,7 +41,8 @@ function getSingleSearchParam(value?: string | string[]): string | null {
 
 async function getProductPageData(slug: string) {
   const result = await getProductBySlug(slug);
-  if (result.ok && result.product) return { ...result, product: result.product };
+  if (result.ok && result.product)
+    return { ...result, product: result.product };
   if (result.message === "Producto no encontrado.") notFound();
   throw new Error("No se pudo cargar el producto público");
 }
@@ -47,19 +50,21 @@ async function getProductPageData(slug: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const result = await getProductPageData(slug);
-  const siteUrl = (process.env.SITE_URL || "https://myckeo.com").replace(/\/$/, "");
+  const siteUrl = (process.env.SITE_URL || "https://myckeo.com").replace(
+    /\/$/,
+    "",
+  );
 
   const { product, nombreNegocio } = result;
-  const renderableImages = product.imagenes?.filter(isRenderableImageSource) ?? [];
+  const renderableImages =
+    product.imagenes?.filter(isRenderableImageSource) ?? [];
   const title = `${product.nombre} - ${nombreNegocio || "Negocio"} | Myckeo`;
   const description =
     product.descripcionCorta ||
     product.descripcion?.slice(0, 150) ||
     "Descubre este producto moderno y de alta calidad en nuestra plataforma social-comercial.";
 
-  const image =
-    renderableImages[0] ||
-    `${siteUrl}${PLACEHOLDER_PRODUCT_IMAGE}`;
+  const image = renderableImages[0] || `${siteUrl}${PLACEHOLDER_PRODUCT_IMAGE}`;
 
   const url = `${siteUrl}/producto/${slug}`;
   const keywords =
@@ -103,7 +108,13 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const { slug } = await params;
   const resolvedSearchParams = await searchParams;
   const result = await getProductPageData(slug);
-  const { product, productosSimilares, telefonoNegocio, nombreNegocio } = result;
+  const {
+    product,
+    productosSimilares,
+    telefonoNegocio,
+    nombreNegocio,
+    ubicacionNegocio,
+  } = result;
 
   const origin = getSingleSearchParam(resolvedSearchParams.from);
   const originGroupSlug = getSingleSearchParam(resolvedSearchParams.group);
@@ -114,45 +125,40 @@ export default async function ProductPage({ params, searchParams }: Props) {
           product.slugNegocio,
           "productos",
           originGroupSlug ?? undefined,
-          originGroupSlug ? undefined : originSectionSlug ?? undefined
+          originGroupSlug ? undefined : (originSectionSlug ?? undefined),
         )
       : null;
 
-  const renderableProductImages = product.imagenes?.filter(isRenderableImageSource) ?? [];
+  const renderableProductImages =
+    product.imagenes?.filter(isRenderableImageSource) ?? [];
 
-
-  const productosConvertidos: ProductRedSocial[] = (productosSimilares ?? []).map(
-    (producto) => ({
-      id: producto.id,
-      nombre: producto.nombre,
-      precio: producto.precio,
-      imagenes: producto.imagenes,
-      descripcion: producto.descripcion,
-      descripcionCorta: producto.descripcionCorta,
-      slug: producto.slug,
-      tags: producto.tags,
-      componentes: producto.componentes,
-      prioridad: producto.prioridad,
-      status: producto.status,
-      categoriaId: producto.categoriaId,
-      sections: producto.sections,
-      stock: producto.stock,
-      stockIlimitado: producto.stockIlimitado,
-      usaVariantes: producto.usaVariantes,
-      atributos: producto.atributos,
-      variantes: producto.variantes,
-      telefonoContacto: producto.telefonoContacto || "",
-      slugNegocio: producto.slugNegocio || "",
-      nombreNegocio: producto.nombreNegocio || "",
-      negocioId: producto.negocioId,
-      negocioFotoPerfil: producto.negocioFotoPerfil || "",
-    })
-  );
-
-  // Obtener reseñas
-  const resenasResult = await getResenasProductoTestimonio(slug);
-  const resenas =
-    resenasResult.ok && resenasResult.resenas ? resenasResult.resenas : [];
+  const productosConvertidos: ProductRedSocial[] = (
+    productosSimilares ?? []
+  ).map((producto) => ({
+    id: producto.id,
+    nombre: producto.nombre,
+    precio: producto.precio,
+    imagenes: producto.imagenes,
+    descripcion: producto.descripcion,
+    descripcionCorta: producto.descripcionCorta,
+    slug: producto.slug,
+    tags: producto.tags,
+    componentes: producto.componentes,
+    prioridad: producto.prioridad,
+    status: producto.status,
+    categoriaId: producto.categoriaId,
+    sections: producto.sections,
+    stock: producto.stock,
+    stockIlimitado: producto.stockIlimitado,
+    usaVariantes: producto.usaVariantes,
+    atributos: producto.atributos,
+    variantes: producto.variantes,
+    telefonoContacto: producto.telefonoContacto || "",
+    slugNegocio: producto.slugNegocio || "",
+    nombreNegocio: producto.nombreNegocio || "",
+    negocioId: producto.negocioId,
+    negocioFotoPerfil: producto.negocioFotoPerfil || "",
+  }));
 
   // ✅ Structured Data (SEO Schema.org)
   const structuredData = {
@@ -177,74 +183,105 @@ export default async function ProductPage({ params, searchParams }: Props) {
   };
 
   return (
-    <div className="p-2">
-      {/* 🧾 Datos estructurados para Google */}
+    <div className={styles.page} data-product-page>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
-
-      {catalogReturnHref && (
-        <div className="mb-4 mt-8 rounded-2xl border border-slate-200 bg-yellow-100 px-4 py-3 shadow-sm">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-sm font-semibold text-slate-900">Volver al catálogo</p>
-              <p className="text-sm text-slate-600">
-                Retoma la exploración en los productos de {nombreNegocio || product.nombreNegocio || "este negocio"}
-                {originGroupSlug
-                  ? " manteniendo la misma colección cuando aplique."
-                  : originSectionSlug
-                    ? " manteniendo la misma sección cuando aplique."
-                    : "."}
-              </p>
-            </div>
-
-            <Link
-              href={catalogReturnHref}
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-slate-300 hover:bg-slate-100"
-            >
-              <FaArrowLeft className="text-xs" />
-              Volver al catálogo
-            </Link>
-          </div>
-        </div>
+      {product.slugNegocio && (
+        <Link
+          href={catalogReturnHref || `/perfil/${product.slugNegocio}`}
+          className={styles.return}
+        >
+          <FaArrowLeft aria-hidden="true" />{" "}
+          {catalogReturnHref
+            ? "Volver al catálogo"
+            : `Ver negocio · ${nombreNegocio || product.nombreNegocio}`}
+        </Link>
       )}
+      <div className={styles.columns}>
+        <ResponsiveSlideShow
+          images={product.imagenes}
+          title={product.nombre || ""}
+          productSlug={product.slug}
+          productId={product.id}
+          variant="product-detail"
+        />
+        <DetallesProducto
+          product={product}
+          telefonoNegocio={telefonoNegocio}
+          ubicacionNegocio={ubicacionNegocio}
+        />
+      </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
-        <div className="flex justify-center">
-          <div className="w-full h-[400px] md:h-[500px]">
-            <ResponsiveSlideShow
-              images={product.imagenes}
-              title={product.nombre || ""}
-              productSlug={product.slug}
-              productId={product.id}
-            />
+      <section
+        id="product-reviews"
+        className={styles.section}
+        aria-label="Reseñas de este producto"
+      >
+        <Suspense
+          fallback={<p role="status">Cargando reseñas del producto…</p>}
+        >
+          <ProductReviews slug={slug} />
+        </Suspense>
+      </section>
+      {product.slugNegocio && (
+        <section className={`${styles.section} ${styles.businessContext}`}>
+          <div>
+            <h2 className={titulosPrincipales.className}>
+              Conoce a {nombreNegocio || product.nombreNegocio}
+            </h2>
+            <p>
+              Explora el perfil del negocio para conocer su información,
+              publicaciones y reseñas generales.
+            </p>
+            <Suspense
+              fallback={
+                <p role="status">Cargando vista previa de publicaciones…</p>
+              }
+            >
+              <ProductBusinessPreview slug={product.slugNegocio} />
+            </Suspense>
           </div>
-        </div>
-        <div className="flex flex-col space-y-6 md:space-y-4 md:flex-grow">
-          <DetallesProducto
-            product={product}
-            telefonoNegocio={telefonoNegocio}
-          />
-        </div>
-      </div>
-
-      <Divider />
-
-      <FeedResenasProducto resenas={resenas} productSlug={slug} />
-
-      <Divider />
-
-      <div className="mt-2 px-1">
-        {productosConvertidos.length > 0 && (
-          <h2
-            className={`text-2xl font-bold mb-2 ${titulosPrincipales.className} text-gray-800`}
-          >
-            Productos Similares
+          <Link href={buildProfileUrl(product.slugNegocio, "publicaciones")}>
+            Ver perfil y publicaciones →
+          </Link>
+        </section>
+      )}
+      {productosConvertidos.length > 0 && (
+        <section
+          className={`${styles.section} ${styles.recommendations}`}
+          aria-label="Más productos del negocio"
+        >
+          <h2 className={titulosPrincipales.className}>
+            Más de {nombreNegocio || product.nombreNegocio || "este negocio"}
           </h2>
-        )}
-        <ProductGridProduct products={productosConvertidos} />
-      </div>
+          <ProductGridProduct products={productosConvertidos} />
+        </section>
+      )}
     </div>
   );
+}
+
+async function ProductReviews({ slug }: { slug: string }) {
+  try {
+    const result = await getResenasProductoTestimonio(slug);
+    return (
+      <FeedResenasProducto
+        key={slug}
+        resenas={result.resenas || []}
+        productSlug={slug}
+        initialError={!result.ok}
+      />
+    );
+  } catch {
+    return (
+      <FeedResenasProducto
+        key={slug}
+        resenas={[]}
+        productSlug={slug}
+        initialError
+      />
+    );
+  }
 }
