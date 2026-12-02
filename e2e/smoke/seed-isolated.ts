@@ -65,6 +65,23 @@ export async function seedIsolatedSmoke(prisma: PrismaClient) {
             categoryId: category.id,
           },
         });
+        // A distinct restaurant section makes losing the filter observable.
+        const otherSectionData = initialData.secciones.find(
+          (row) => row.id === "s12",
+        )!;
+        const otherSection = restaurant
+          ? await tx.section.create({
+              data: {
+                id: otherSectionData.id,
+                nombre: otherSectionData.nombre,
+                slug: otherSectionData.slug,
+                iconName: otherSectionData.iconName,
+                order: otherSectionData.order,
+                isActive: otherSectionData.isActive,
+                categoryId: category.id,
+              },
+            })
+          : null;
         const user = await tx.usuario.create({
           data: {
             id: `smoke-user-${mode}`,
@@ -100,7 +117,11 @@ export async function seedIsolatedSmoke(prisma: PrismaClient) {
             fotoPerfil: image,
             fotoPortada: image,
             categorias: { create: { categoryId: category.id } },
-            secciones: { create: { sectionId: section.id } },
+            secciones: {
+              create: [section, ...(otherSection ? [otherSection] : [])].map(
+                (row) => ({ sectionId: row.id }),
+              ),
+            },
           },
         });
         let rootId: string | undefined;
@@ -161,7 +182,8 @@ export async function seedIsolatedSmoke(prisma: PrismaClient) {
               secciones: {
                 create: {
                   id: `smoke-product-section-${mode}-${index}`,
-                  sectionId: section.id,
+                  sectionId:
+                    restaurant && index === 1 ? otherSection!.id : section.id,
                 },
               },
               ...(variants

@@ -16,6 +16,12 @@ test.describe("Detalle de producto público", () => {
     await dismissConsent(page);
     await expect(page.getByTestId("product-detail-view")).toBeVisible();
     await expect(
+      page.getByRole("link", { name: /Ver negocio ·/ }),
+    ).toHaveAttribute("href", `/perfil/${profile.slug}`);
+    await expect(
+      page.getByRole("link", { name: /Volver al catálogo/i }),
+    ).toHaveCount(0);
+    await expect(
       page.getByRole("heading", { name: fixture.name, exact: true }),
     ).toBeVisible();
     const whatsappLink = page.getByTestId("product-detail-whatsapp");

@@ -47,7 +47,7 @@ jobs:
       SMOKE_HOST: 127.0.0.1
       SMOKE_PORT: "3100"
       SMOKE_BOOTSTRAP_FIXTURES: "1"
-      SMOKE_EXPECTED_TESTS: "14"
+      SMOKE_EXPECTED_TESTS: "16"
     steps:
       - name: Checkout
         uses: actions/checkout@v4

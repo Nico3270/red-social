@@ -26,7 +26,7 @@ try {
     const report = JSON.parse(
       readFileSync("test-results/playwright/results.json", "utf8"),
     );
-    assertSmokeReport(report, process.env.SMOKE_EXPECTED_TESTS ?? "14");
+    assertSmokeReport(report, process.env.SMOKE_EXPECTED_TESTS ?? "16");
     const { stats } = report;
     console.log(
       `[smoke] passed=${stats.expected}, failed=${stats.unexpected}, skipped=${stats.skipped}, flaky=${stats.flaky}`,

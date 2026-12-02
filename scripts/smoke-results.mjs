@@ -1,4 +1,4 @@
-export function assertSmokeResults(stats, expectedCount = "14") {
+export function assertSmokeResults(stats, expectedCount = "16") {
   const expected = Number(expectedCount);
   if (
     !Number.isInteger(expected) ||
@@ -15,7 +15,7 @@ export function assertSmokeResults(stats, expectedCount = "14") {
   }
 }
 
-export function assertSmokeReport(report, expectedCount = "14") {
+export function assertSmokeReport(report, expectedCount = "16") {
   assertSmokeResults(report?.stats, expectedCount);
   const tests = [];
   const visit = (suites) => {
