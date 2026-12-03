@@ -1,0 +1,206 @@
+{
+  "stats": {
+    "startTime": "2026-12-03T22:58:25.252Z",
+    "duration": 64373.759,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "business-guide.spec.ts > Guía pública del perfil > renderiza la guía, muestra resultados y puede llevar a Productos",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3991,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "catalog-groups.spec.ts > Deep links de CatalogGroups > resuelve deep link válido en un perfil CatalogGroups no-restaurante",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1793,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "catalog-groups.spec.ts > Deep links de CatalogGroups > mantiene visibles productos activos sin grupo dentro del catálogo base",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1995,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "catalog-groups.spec.ts > Deep links de CatalogGroups > permite pasar de un grupo al catálogo completo y volver sin errores de auth ni reinicios",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5413,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "catalog-groups.spec.ts > Deep links de CatalogGroups > hace fallback a un grupo válido cuando el slug es inválido",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1966,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "isolation-contract.spec.ts > recursos locales, sesión pública y contacto sintético sin envío",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1808,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "isolation-contract.spec.ts > carrito local persistido sin variantes",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2998,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "isolation-contract.spec.ts > carrito local persistido con variante",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3996,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "product-detail.spec.ts > Detalle de producto público > muestra CTAs y permite abrir el flujo básico de carrito",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3132,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "product-return-context.spec.ts > restaura la sección del menú desde la tarjeta y limpia su contexto a 390px",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5561,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "product-return-context.spec.ts > restaura la sección del menú desde la tarjeta y limpia su contexto a 1440px",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5782,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "restaurant-premium.spec.ts > Perfil restaurante premium > mantiene navegación premium pero usa la experiencia base del catálogo",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4147,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "restaurant-premium.spec.ts > Perfil restaurante premium > respeta el deep link válido del grupo inicial",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2048,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "restaurant-premium.spec.ts > Perfil restaurante premium > puede volver del grupo al catálogo completo y regresar sin errores de auth",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5379,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "traditional-profile.spec.ts > Perfil tradicional público > carga el perfil y abre la pestaña de productos",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3638,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "traditional-profile.spec.ts > Perfil tradicional público > conserva la sección activa al volver desde el detalle",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3858,
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "rawReport": "/tmp/myckeo-assisted-v1-EYnGQ7/artifacts/public-smoke-results.json",
+  "note": "Attachment-free review summary; original report retained in the isolated artifacts."
+}

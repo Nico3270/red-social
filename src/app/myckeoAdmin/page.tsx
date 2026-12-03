@@ -17,6 +17,19 @@ type HubCard = {
 
 const hubCards: HubCard[] = [
   {
+    title: "Incorporación asistida",
+    description:
+      "Prepara un negocio suspendido, su catálogo y una demo privada; activa la cuenta y publica con aprobación.",
+    href: "/myckeoAdmin/incorporacion",
+    cta: "Incorporar negocio",
+    status: "Disponible",
+    priority: "Alta",
+    tone: "emerald",
+    routeLabel: "/myckeoAdmin/incorporacion",
+    helperText: "Sin contraseñas compartidas ni publicación anticipada.",
+  },
+
+  {
     title: "Negocios",
     description:
       "Administra negocios, estados, archivados, perfiles, productos y catálogo desde un solo lugar.",
@@ -230,9 +243,9 @@ export default function MyckeoAdminHubPage() {
             Accesos directos
           </p>
           <p className="mt-2 text-2xl font-semibold tracking-tight text-slate-950">
-            2
+            3
           </p>
-          <p className="mt-1 text-xs text-slate-500">negocios y creación asistida</p>
+          <p className="mt-1 text-xs text-slate-500">negocios, incorporación y productos</p>
         </div>
 
         <div className="rounded-3xl border border-slate-200/80 bg-white/90 px-4 py-4 text-sm text-slate-700 shadow-[0_16px_34px_-24px_rgba(15,23,42,0.24)]">
@@ -250,7 +263,7 @@ export default function MyckeoAdminHubPage() {
             Herramientas visibles
           </p>
           <p className="mt-2 text-2xl font-semibold tracking-tight text-slate-950">
-            6
+            {hubCards.length}
           </p>
           <p className="mt-1 text-xs text-slate-500">accesos priorizados en esta fase</p>
         </div>

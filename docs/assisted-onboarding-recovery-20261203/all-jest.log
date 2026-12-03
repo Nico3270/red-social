@@ -1,0 +1,382 @@
+FAIL src/actions/perfil/getInfoPerfilSlugNegocio.test.ts
+  ● getInfoPerfilBySlugNegocio canonical visibility › preserves the slug input and both runtime callers
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["getInfoPerfilBySlugNegocio(slug)"]
+
+      346 |     expect(
+      347 |       pageSource.match(/getInfoPerfilBySlugNegocio\(slug\)/g),
+    > 348 |     ).toHaveLength(2);
+          |       ^
+      349 |   });
+      350 | });
+      351 |
+
+      at Object.<anonymous> (src/actions/perfil/getInfoPerfilSlugNegocio.test.ts:348:7)
+
+PASS src/app/activar/ActivationForm.test.ts
+PASS src/app/api/asistente/route.test.ts
+PASS src/reservas/actions/updateOwnerReservation.test.ts
+PASS src/lib/seo/product-metadata.test.ts
+PASS src/app/(catalogo)/perfil/[slug]/page.test.ts
+PASS src/reservas/actions/createPublicReservation.test.ts
+PASS src/ui/components/productos/ProductBusinessPreview.test.ts
+PASS src/reservas/actions/createOwnerReservation.test.ts
+PASS src/reservas/actions/cancelManagedReservation.test.ts
+PASS src/feed/actions/publicGeography.audit.test.ts
+PASS src/app/api/cloudinary/delete/route.test.ts
+  ● Console
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'identity',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at Object.<anonymous> (src/app/api/cloudinary/delete/route.test.ts:113:13)
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'identity',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at Object.<anonymous> (src/app/api/cloudinary/delete/route.test.ts:116:13)
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'references',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at Object.<anonymous> (src/app/api/cloudinary/delete/route.test.ts:217:13)
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_lookup',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at Object.<anonymous> (src/app/api/cloudinary/delete/route.test.ts:306:22)
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_delete',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at src/app/api/cloudinary/delete/route.test.ts:322:24
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_delete',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at src/app/api/cloudinary/delete/route.test.ts:322:24
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_delete',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at src/app/api/cloudinary/delete/route.test.ts:322:24
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_delete',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at src/app/api/cloudinary/delete/route.test.ts:322:24
+
+    console.warn
+      [Cloudinary cleanup] stopped {
+        stage: 'provider_delete',
+        reason: 'VERIFICATION_FAILED',
+        providerStatus: undefined
+      }
+
+      162 |           ? "REFERENCE_SCAN_LIMIT"
+      163 |           : "VERIFICATION_FAILED";
+    > 164 |     console.warn("[Cloudinary cleanup] stopped", {
+          |             ^
+      165 |       stage,
+      166 |       reason,
+      167 |       providerStatus: status,
+
+      at POST (src/app/api/cloudinary/delete/route.ts:164:13)
+      at Object.<anonymous> (src/app/api/cloudinary/delete/route.test.ts:331:22)
+
+PASS src/app/api/account-activation/bootstrap/route.test.ts
+PASS src/reservas/componentes/ReservasUserDashboard.test.ts
+PASS ./generate-sitemap.test.ts
+PASS src/lib/business/__tests__/profileEditorAuthorization.audit.test.ts
+PASS src/app/api/internal/onboarding/claim/route.test.ts
+PASS src/actions/productos/productAccess.test.ts
+  ● Console
+
+    console.error
+      Error al obtener el producto: Error: No autorizado.
+          at productActor (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/lib/business/productAccess.ts:9:33)
+          at getProductById (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/getProductById.ts:31:19)
+          at /home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/productAccess.test.ts:46:13
+
+      163 |     return { ok: true, product: formattedProduct, userId: product.negocioId };
+      164 |   } catch (error) {
+    > 165 |     console.error("Error al obtener el producto:", error);
+          |             ^
+      166 |     return {
+      167 |       ok: false,
+      168 |       message: "Error al obtener el producto.",
+
+      at getProductById (src/actions/productos/getProductById.ts:165:13)
+      at src/actions/productos/productAccess.test.ts:46:13
+
+    console.error
+      Error al obtener productos del usuario: Error: No autorizado.
+          at productActor (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/lib/business/productAccess.ts:9:33)
+          at getProductsByUser (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/getProductsFromUser.ts:24:19)
+          at /home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/productAccess.test.ts:48:15
+
+      110 |     return { ok: true, products: formattedProducts };
+      111 |   } catch (error) {
+    > 112 |     console.error("Error al obtener productos del usuario:", error);
+          |             ^
+      113 |     return { ok: false, message: "Error al obtener productos del usuario." };
+      114 |   }
+      115 | }
+
+      at getProductsByUser (src/actions/productos/getProductsFromUser.ts:112:13)
+      at src/actions/productos/productAccess.test.ts:48:15
+
+PASS src/lib/security/account-activation-rate-limit.test.ts
+PASS src/lib/cloudinary/administrativeCleanupAuthorization.test.ts
+  ● Console
+
+    console.warn
+      [generateAdminProductImageAction][generate-admin-product-image-1796338186242-ccukgd] Acceso denegado { userId: 'owner', role: 'negocio' }
+
+      348 |
+      349 |     if (session.user.role !== "super_admin") {
+    > 350 |       console.warn(`${tracePrefix} Acceso denegado`, {
+          |               ^
+      351 |         userId: session.user.id,
+      352 |         role: session.user.role,
+      353 |       });
+
+      at generateAdminProductImageAction (src/actions/myckeoAdmin/generateAdminProductImageAction.ts:350:15)
+      at src/lib/cloudinary/administrativeCleanupAuthorization.test.ts:56:24
+
+    console.warn
+      [generateAdminProductImageAction][generate-admin-product-image-1796338186248-cq1z5n] Acceso denegado { userId: 'admin', role: 'admin' }
+
+      348 |
+      349 |     if (session.user.role !== "super_admin") {
+    > 350 |       console.warn(`${tracePrefix} Acceso denegado`, {
+          |               ^
+      351 |         userId: session.user.id,
+      352 |         role: session.user.role,
+      353 |       });
+
+      at generateAdminProductImageAction (src/actions/myckeoAdmin/generateAdminProductImageAction.ts:350:15)
+      at src/lib/cloudinary/administrativeCleanupAuthorization.test.ts:56:24
+
+PASS src/actions/auth/activateAccount.test.ts
+PASS src/app/api/search/route.test.ts
+PASS src/app/api/reservasConfigUser/route.test.ts
+PASS src/lib/cloudinary/isCloudinaryAssetReferenced.test.ts
+PASS src/lib/auth/account-claim.test.ts
+PASS src/lib/business/create-negocio-core.test.ts
+PASS src/actions/myckeoAdmin/assistedOnboarding.test.ts
+  ● Console
+
+    console.error
+      {"timestamp":"2026-12-03T22:49:47.769Z","level":"error","area":"assisted-onboarding","event":"creation_failed","message":"No se pudo completar la preparación del negocio.","runtime":"server","environment":"test","context":{"stage":"authorize","code":"AUTHORIZATION_FAILED"}}
+
+      155 |   }
+      156 |
+    > 157 |   logger(JSON.stringify(payload));
+          |   ^
+      158 | }
+      159 |
+      160 | export function logOperationalEvent(input: OperationalLogInput): void {
+
+      at emitToConsole (src/lib/observability/operationalLogger.ts:157:3)
+      at logOperationalEvent (src/lib/observability/operationalLogger.ts:177:3)
+      at reportOperationalError (src/lib/observability/operationalLogger.ts:218:3)
+      at createAssistedBusinessAction (src/actions/myckeoAdmin/assistedOnboarding.ts:270:29)
+      at src/actions/myckeoAdmin/assistedOnboarding.test.ts:109:13
+
+PASS src/app/api/internal/onboarding/provision/route.test.ts
+PASS src/reservas/lib/reservation-capability.test.ts
+PASS src/reservas/actions/reservasActions.test.ts
+PASS src/app/activar/page.test.ts
+PASS src/lib/validators/account-activation.test.ts
+PASS src/address/actions/createNewPedido.test.ts
+PASS src/lib/business/profileEditor.test.ts
+PASS src/lib/business/businessEntry.test.ts
+PASS src/app/(catalogo)/reservas/gestionar/page.test.ts
+PASS src/lib/auth/account-activation-session.test.ts
+PASS src/app/api/negocio/route.test.ts
+PASS src/reservas/actions/unblockSlot.test.ts
+PASS src/app/(catalogo)/reservas/gestionar/[token]/route.test.ts
+PASS src/lib/business/profileLocation.test.ts
+PASS src/app/api/business-demo/bootstrap/route.test.ts
+PASS src/lib/seo/structured-data.test.ts
+PASS src/actions/perfil/actualizarPerfil.test.ts
+PASS src/actions/myckeoAdmin/assistedCreation.test.ts
+PASS src/reservas/lib/reservation-operation.test.ts
+PASS src/lib/cloudinary/temporaryUploadAuthorization.test.ts
+PASS src/reservas/lib/reservation-management-session.test.ts
+PASS src/reservas/helpers/notifyReserva.test.ts
+PASS src/feed/actions/getFeedDataByCategory.test.ts
+PASS src/actions/auth/createHegocio.test.ts
+PASS src/app/api/cloudinary/upload-authorization/route.test.ts
+PASS src/lib/business/publicBusinessVisibility.test.ts
+PASS src/lib/products/copPrice.test.ts
+PASS src/feed/actions/getFeedData.test.ts
+PASS src/lib/business/create-negocio-provisional.test.ts
+PASS src/reservas/actions/createEditarReserva.test.ts
+PASS src/lib/business/business-visibility-policy.test.ts
+PASS src/lib/seo/robots.test.ts
+PASS src/reservas/componentes/AddReservationModal.test.ts
+PASS src/reservas/actions/getInfoNegocioWhatsapp.test.ts
+PASS src/feed/desktopDiscovery.test.ts
+PASS src/lib/contact/phone.test.ts
+PASS src/app/(catalogo)/reservas/[slug]/page.test.ts
+PASS src/lib/business/productAccess.test.ts
+PASS src/app/api/placeholder/route.test.ts
+PASS src/reservas/componentes/EditReservationSlotSelector.test.ts
+PASS src/perfil/helpers/profile-entry.test.ts
+PASS src/lib/openai/generateProductImage.test.ts
+PASS src/app/myckeoAdmin/crearProductos/_componentes/adminImageGeneration.test.ts
+PASS src/feed/seenHistory.test.ts
+PASS src/lib/cloudinary/cloudinaryRequestAuthorization.test.ts
+PASS src/feed/geography.test.ts
+PASS src/lib/cloudinary/uploadAuthorizedMedia.test.ts
+PASS src/reservas/actions/deleteReservaById.test.ts
+PASS src/reservas/componentes/ResumeReservations.test.ts
+PASS src/auth.config.test.ts
+PASS src/reservas/componentes/ManagedReservationCancelForm.test.ts
+PASS src/perfil/helpers/profile-presentation.test.ts
+PASS src/lib/onboarding/contracts.test.ts
+PASS src/app/(catalogo)/reservas/eliminar/[id]/page.test.ts
+PASS src/reservas/componentes/ReservasDashboard.test.ts
+PASS src/lib/onboarding/demo-access.test.ts
+PASS src/lib/onboarding/demo-security.test.ts
+PASS src/feed/initialComposition.test.ts
+PASS src/lib/products/imageGallery.test.ts
+PASS src/feed/actions/seenReplay.test.ts
+PASS src/app/activar/[token]/route.test.ts
+
+Summary of all failing tests
+FAIL src/actions/perfil/getInfoPerfilSlugNegocio.test.ts
+  ● getInfoPerfilBySlugNegocio canonical visibility › preserves the slug input and both runtime callers
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["getInfoPerfilBySlugNegocio(slug)"]
+
+      346 |     expect(
+      347 |       pageSource.match(/getInfoPerfilBySlugNegocio\(slug\)/g),
+    > 348 |     ).toHaveLength(2);
+          |       ^
+      349 |   });
+      350 | });
+      351 |
+
+      at Object.<anonymous> (src/actions/perfil/getInfoPerfilSlugNegocio.test.ts:348:7)
+
+
+Test Suites: 1 failed, 87 passed, 88 total
+Tests:       1 failed, 2243 passed, 2244 total
+Snapshots:   0 total
+Time:        21.426 s
+Ran all test suites.

@@ -1,0 +1,104 @@
+PASS src/lib/cloudinary/administrativeCleanupAuthorization.test.ts
+  ● Console
+
+    console.warn
+      [generateAdminProductImageAction][generate-admin-product-image-1796338020164-mwm1w2] Acceso denegado { userId: 'owner', role: 'negocio' }
+
+      348 |
+      349 |     if (session.user.role !== "super_admin") {
+    > 350 |       console.warn(`${tracePrefix} Acceso denegado`, {
+          |               ^
+      351 |         userId: session.user.id,
+      352 |         role: session.user.role,
+      353 |       });
+
+      at generateAdminProductImageAction (src/actions/myckeoAdmin/generateAdminProductImageAction.ts:350:15)
+      at src/lib/cloudinary/administrativeCleanupAuthorization.test.ts:56:24
+
+    console.warn
+      [generateAdminProductImageAction][generate-admin-product-image-1796338020187-htinlo] Acceso denegado { userId: 'admin', role: 'admin' }
+
+      348 |
+      349 |     if (session.user.role !== "super_admin") {
+    > 350 |       console.warn(`${tracePrefix} Acceso denegado`, {
+          |               ^
+      351 |         userId: session.user.id,
+      352 |         role: session.user.role,
+      353 |       });
+
+      at generateAdminProductImageAction (src/actions/myckeoAdmin/generateAdminProductImageAction.ts:350:15)
+      at src/lib/cloudinary/administrativeCleanupAuthorization.test.ts:56:24
+
+PASS src/lib/products/copPrice.test.ts
+PASS src/actions/productos/productAccess.test.ts
+  ● Console
+
+    console.error
+      Error al obtener el producto: Error: No autorizado.
+          at productActor (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/lib/business/productAccess.ts:9:33)
+          at getProductById (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/getProductById.ts:31:19)
+          at /home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/productAccess.test.ts:46:13
+
+      163 |     return { ok: true, product: formattedProduct, userId: product.negocioId };
+      164 |   } catch (error) {
+    > 165 |     console.error("Error al obtener el producto:", error);
+          |             ^
+      166 |     return {
+      167 |       ok: false,
+      168 |       message: "Error al obtener el producto.",
+
+      at getProductById (src/actions/productos/getProductById.ts:165:13)
+      at src/actions/productos/productAccess.test.ts:46:13
+
+    console.error
+      Error al obtener productos del usuario: Error: No autorizado.
+          at productActor (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/lib/business/productAccess.ts:9:33)
+          at getProductsByUser (/home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/getProductsFromUser.ts:24:19)
+          at /home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/src/actions/productos/productAccess.test.ts:48:15
+
+      110 |     return { ok: true, products: formattedProducts };
+      111 |   } catch (error) {
+    > 112 |     console.error("Error al obtener productos del usuario:", error);
+          |             ^
+      113 |     return { ok: false, message: "Error al obtener productos del usuario." };
+      114 |   }
+      115 | }
+
+      at getProductsByUser (src/actions/productos/getProductsFromUser.ts:112:13)
+      at src/actions/productos/productAccess.test.ts:48:15
+
+PASS src/actions/myckeoAdmin/assistedOnboarding.test.ts
+  ● Console
+
+    console.error
+      {"timestamp":"2026-12-03T22:47:00.820Z","level":"error","area":"assisted-onboarding","event":"creation_failed","message":"No se pudo completar la preparación del negocio.","runtime":"server","environment":"test","context":{"stage":"authorize","code":"AUTHORIZATION_FAILED"}}
+
+      155 |   }
+      156 |
+    > 157 |   logger(JSON.stringify(payload));
+          |   ^
+      158 | }
+      159 |
+      160 | export function logOperationalEvent(input: OperationalLogInput): void {
+
+      at emitToConsole (src/lib/observability/operationalLogger.ts:157:3)
+      at logOperationalEvent (src/lib/observability/operationalLogger.ts:177:3)
+      at reportOperationalError (src/lib/observability/operationalLogger.ts:218:3)
+      at createAssistedBusinessAction (src/actions/myckeoAdmin/assistedOnboarding.ts:270:29)
+      at src/actions/myckeoAdmin/assistedOnboarding.test.ts:109:13
+
+PASS src/app/api/business-demo/bootstrap/route.test.ts
+PASS src/actions/myckeoAdmin/assistedCreation.test.ts
+PASS src/lib/cloudinary/cloudinaryRequestAuthorization.test.ts
+PASS src/lib/business/create-negocio-provisional.test.ts
+PASS src/lib/onboarding/demo-security.test.ts
+PASS src/lib/business/productAccess.test.ts
+PASS src/lib/onboarding/contracts.test.ts
+PASS src/lib/onboarding/demo-access.test.ts
+PASS src/lib/products/imageGallery.test.ts
+
+Test Suites: 13 passed, 13 total
+Tests:       143 passed, 143 total
+Snapshots:   0 total
+Time:        2.261 s
+Ran all test suites matching src/lib/onboarding|src/lib/business/productAccess.test.ts|src/lib/business/create-negocio-provisional.test.ts|src/actions/myckeoAdmin/assistedOnboarding.test.ts|src/actions/myckeoAdmin/assistedCreation.test.ts|src/app/api/business-demo|src/lib/cloudinary/administrativeCleanupAuthorization.test.ts|src/lib/cloudinary/cloudinaryRequestAuthorization.test.ts|src/lib/products|src/actions/productos/productAccess.test.ts.

@@ -28,6 +28,9 @@ const nextConfig = withBundleAnalyzer({
   reactStrictMode: true,
   productionBrowserSourceMaps: false,
   compress: true,
+  async rewrites() {
+    return { beforeFiles: [{ source: "/sitemap.xml", destination: "/api/public-sitemap" }] };
+  },
   async headers() {
     const globalNoIndex = process.env.MYCKEO_NO_INDEX === "true";
     const globalRobotsTag = "noindex, nofollow, noarchive, nosnippet";
@@ -50,6 +53,8 @@ const nextConfig = withBundleAnalyzer({
             headers: [{ key: "X-Robots-Tag", value: globalRobotsTag }],
           }]
         : []),
+      { source: "/demo", headers: activationHeaders },
+      { source: "/api/business-demo/:path*", headers: activationHeaders },
       { source: "/activar", headers: activationHeaders },
       { source: "/activar/:path*", headers: activationHeaders },
     ];

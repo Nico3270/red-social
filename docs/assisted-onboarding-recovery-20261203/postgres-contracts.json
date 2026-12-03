@@ -1,0 +1,84 @@
+{
+  "tests": [
+    {
+      "title": "concurrent HTTP provisioning and business creation keep one suspended identity",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2110,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "a partial setup failure recovers with the same provisional user",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 393,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "conventional registration remains active and cannot use provisional mode",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 180,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "public APIs and administrative product API cannot publish a suspended business",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1948,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "a suspension that commits while publication waits wins the publication guard",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 288,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "concurrent image replacements use snapshots and preserve unchanged image identities",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 492,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "title": "the limited demo migration executes and rolls back in an isolated schema",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 112,
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "count": 7,
+  "database": "Disposable PostgreSQL 16; actual transactions, locks and concurrent HTTP calls",
+  "note": "Extracted from the earlier suite; subsequent changes only affect client confirmation cleanup and test/launcher packaging."
+}

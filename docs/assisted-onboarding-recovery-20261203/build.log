@@ -1,0 +1,189 @@
+
+> myckeo@0.1.0 build /tmp/myckeo-assisted-v1-EYnGQ7/runtime
+> npm run prisma:generate && npm run sitemap:generate && next build
+
+
+> myckeo@0.1.0 prisma:generate
+> prisma generate
+
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.18.0) to ./../../../home/nico/worktrees/myckeo-assisted-onboarding-recovery-20261203/node_modules/.pnpm/@prisma+client@6.18.0_prisma@6.18.0_typescript@5.9.3__typescript@5.9.3/node_modules/@prisma/client in 436ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Interested in query caching in just a few lines of code? Try Accelerate today! https://pris.ly/tip-3-accelerate
+
+
+> myckeo@0.1.0 sitemap:generate
+> node generate-sitemap.js
+
+🔍 Fetching dynamic routes for sitemap...
+✅ Sitemap generated successfully at /tmp/myckeo-assisted-v1-EYnGQ7/runtime/public/sitemap.xml with updated routes!
+   ▲ Next.js 15.5.9
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 83s
+   Linting and checking validity of types ...
+
+./src/app/activar/ActivationBootstrap.test.tsx
+347:21  Warning: '_body' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/ui/components/onboarding/BusinessDemoProfile.tsx
+16:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+26:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+55:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+72:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/66) ...
+   Generating static pages (16/66) 
+   Generating static pages (32/66) 
+   Generating static pages (49/66) 
+ ✓ Generating static pages (66/66)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                           Size  First Load JS
+┌ ○ /                                                188 B         247 kB
+├ ○ /_not-found                                      405 B         104 kB
+├ ƒ /[categoria]                                     185 B         247 kB
+├ ƒ /[categoria]/[seccion]/[slug]                   4.8 kB         363 kB
+├ ƒ /activar                                       11.5 kB         120 kB
+├ ƒ /address                                       10.6 kB         274 kB
+├ ƒ /address/[slug]                                11.2 kB         275 kB
+├ ○ /admin/eventos                                 3.97 kB         187 kB
+├ ƒ /api/account-activation/bootstrap                296 B         104 kB
+├ ƒ /api/asistente                                   296 B         104 kB
+├ ƒ /api/auth/[...nextauth]                          296 B         104 kB
+├ ƒ /api/auth/forgot-password                        296 B         104 kB
+├ ƒ /api/auth/refresh-session                        296 B         104 kB
+├ ƒ /api/auth/register                               296 B         104 kB
+├ ƒ /api/auth/updateScores/[id]                      296 B         104 kB
+├ ƒ /api/brevo/sync                                  296 B         104 kB
+├ ƒ /api/business-demo/bootstrap                     296 B         104 kB
+├ ƒ /api/business/description/[phone]                296 B         104 kB
+├ ƒ /api/business/direccion/[phone]                  296 B         104 kB
+├ ƒ /api/business/facebook/[phone]                   296 B         104 kB
+├ ƒ /api/business/fotoperfil/[phone]                 296 B         104 kB
+├ ƒ /api/business/fotoportada/[phone]                296 B         104 kB
+├ ƒ /api/business/instagram/[phone]                  296 B         104 kB
+├ ƒ /api/business/nombre/[phone]                     296 B         104 kB
+├ ƒ /api/business/sitioweb/[phone]                   296 B         104 kB
+├ ƒ /api/business/tiktok/[phone]                     296 B         104 kB
+├ ƒ /api/business/twitter/[phone]                    296 B         104 kB
+├ ƒ /api/business/ubicacion/[phone]                  296 B         104 kB
+├ ƒ /api/business/youtube/[phone]                    296 B         104 kB
+├ ƒ /api/cloudinary/delete                           296 B         104 kB
+├ ƒ /api/cloudinary/upload-authorization             296 B         104 kB
+├ ƒ /api/comentarios/[publicacionId]                 296 B         104 kB
+├ ƒ /api/deleteOrder/[id]                            296 B         104 kB
+├ ƒ /api/editarOrder/[id]                            296 B         104 kB
+├ ƒ /api/eliminarServicio                            296 B         104 kB
+├ ƒ /api/eliminarTransaccion/[id]                    296 B         104 kB
+├ ƒ /api/getServiciosBySlug                          296 B         104 kB
+├ ƒ /api/getServiciosNegocio                         296 B         104 kB
+├ ƒ /api/internal/onboarding/claim                   296 B         104 kB
+├ ƒ /api/internal/onboarding/provision               296 B         104 kB
+├ ƒ /api/negocio                                     296 B         104 kB
+├ ƒ /api/negocios/[slug]                             296 B         104 kB
+├ ƒ /api/order/[id]                                  296 B         104 kB
+├ ƒ /api/orders                                      296 B         104 kB
+├ ƒ /api/placeholder                                 296 B         104 kB
+├ ƒ /api/productos/[slug]                            296 B         104 kB
+├ ƒ /api/productosNegocio                            296 B         104 kB
+├ ƒ /api/productosTransacciones                      296 B         104 kB
+├ ƒ /api/products/create                             296 B         104 kB
+├ ƒ /api/products/list/[phone]                       296 B         104 kB
+├ ƒ /api/products/update/[id]                        296 B         104 kB
+├ ƒ /api/public-sitemap                              296 B         104 kB
+├ ƒ /api/publicaciones/[slug]                        296 B         104 kB
+├ ƒ /api/resenas/[id]                                296 B         104 kB
+├ ƒ /api/resenasPrueba/[id]                          296 B         104 kB
+├ ƒ /api/reservasConfig                              296 B         104 kB
+├ ƒ /api/reservasConfigUser                          296 B         104 kB
+├ ƒ /api/resumenTransaccion/[id]                     296 B         104 kB
+├ ƒ /api/search                                      296 B         104 kB
+├ ƒ /api/summary/[publicacionId]                     296 B         104 kB
+├ ƒ /api/transacciones                               296 B         104 kB
+├ ƒ /api/transaccionesExcel                          296 B         104 kB
+├ ƒ /api/usuario/email/[phone]                       296 B         104 kB
+├ ƒ /api/usuario/fecha-nacimiento/[phone]            296 B         104 kB
+├ ƒ /api/usuario/fotoperfil/[phone]                  296 B         104 kB
+├ ƒ /api/usuario/genero/[phone]                      296 B         104 kB
+├ ƒ /api/usuario/nombre/[phone]                      296 B         104 kB
+├ ƒ /auth/forgot-password                          2.17 kB         170 kB
+├ ƒ /auth/login                                    3.71 kB         135 kB
+├ ƒ /auth/new-account                              52.8 kB         293 kB
+├ ƒ /auth/reset-password/[token]                   3.78 kB         173 kB
+├ ƒ /carro                                           432 B         173 kB
+├ ○ /carrusel                                      10.7 kB         253 kB
+├ ƒ /category/[slug]                                 188 B         247 kB
+├ ƒ /checkout                                      7.37 kB         233 kB
+├ ƒ /checkout/[slug]                               7.01 kB         233 kB
+├ ƒ /config/completePerfil                           296 B         104 kB
+├ ○ /contacto                                        296 B         104 kB
+├ ƒ /crear_negocio/[id]                            11.1 kB         210 kB
+├ ƒ /dashboard                                     13.6 kB         219 kB
+├ ƒ /dashboard/carrusel                            4.94 kB         277 kB
+├ ƒ /dashboard/crear-publicacion                   16.2 kB         309 kB
+├ ƒ /dashboard/editar-perfil                       58.6 kB         366 kB
+├ ƒ /dashboard/editar-usuario                        14 kB         146 kB
+├ ƒ /dashboard/encuestas                           2.25 kB         163 kB
+├ ƒ /dashboard/encuestas/crear                     2.25 kB         163 kB
+├ ƒ /dashboard/orders                              24.9 kB         295 kB
+├ ƒ /dashboard/orders/address                      12.7 kB         208 kB
+├ ƒ /dashboard/orders/checkout                     8.95 kB         210 kB
+├ ƒ /dashboard/orders/crear                        5.77 kB         203 kB
+├ ƒ /dashboard/organizacion-catalogo               12.5 kB         136 kB
+├ ƒ /dashboard/perfil                                296 B         104 kB
+├ ƒ /dashboard/productos                           8.33 kB         219 kB
+├ ƒ /dashboard/productos/modificar_producto/[id]   8.24 kB         289 kB
+├ ƒ /dashboard/productos/nuevo_producto            12.8 kB         298 kB
+├ ƒ /dashboard/qr                                  53.9 kB         199 kB
+├ ƒ /dashboard/reservas                            17.2 kB         242 kB
+├ ƒ /dashboard/reservas/crear                      2.79 kB         135 kB
+├ ƒ /dashboard/servicios                           5.34 kB         345 kB
+├ ƒ /dashboard/servicios/crear                       241 B         340 kB
+├ ƒ /dashboard/transacciones                       4.41 kB         156 kB
+├ ƒ /dashboard/transaccioneslista                   165 kB         485 kB
+├ ƒ /demo                                            780 B         105 kB
+├ ○ /empty                                           181 B         112 kB
+├ ƒ /encuestas/[slug]                              8.84 kB         189 kB
+├ ƒ /favoritos                                     4.57 kB         172 kB
+├ ○ /inicio                                          296 B         104 kB
+├ ƒ /myckeoAdmin                                     179 B         107 kB
+├ ƒ /myckeoAdmin/crearProductos                    22.6 kB         208 kB
+├ ƒ /myckeoAdmin/editar/[slug]                     14.2 kB         195 kB
+├ ƒ /myckeoAdmin/incorporacion                     9.67 kB         117 kB
+├ ƒ /myckeoAdmin/negocios                          6.28 kB         113 kB
+├ ƒ /myckeoAdmin/organizar/[slug]                  13.9 kB         126 kB
+├ ƒ /myckeoAdmin/productos/[slug]                  4.63 kB         131 kB
+├ ƒ /not_authorized                                  181 B         112 kB
+├ ƒ /perfil                                          201 B         341 kB
+├ ● /perfil/[slug]                                   201 B         341 kB
+├   ├ /perfil/smoke-catalog-groups-no-restaurante
+├   ├ /perfil/smoke-restaurant
+├   └ /perfil/smoke-traditional
+├ ○ /pitch                                          154 kB         334 kB
+├ ○ /politica-cookies                                179 B         107 kB
+├ ○ /politica-privacidad                             179 B         107 kB
+├ ○ /politica-publicidad                             179 B         107 kB
+├ ƒ /producto/[slug]                               14.4 kB         374 kB
+├ ƒ /reservas/[slug]                               6.57 kB         209 kB
+├ ƒ /reservas/eliminar/[id]                          296 B         104 kB
+├ ƒ /reservas/gestionar                            2.52 kB         121 kB
+├ ƒ /reservas/gestionar/[token]                      296 B         104 kB
+├ ƒ /seccion/[slug]                                  296 B         104 kB
+└ ○ /terminos-servicio                               179 B         107 kB
++ First Load JS shared by all                       104 kB
+  ├ chunks/1a96360c-4c734eae5a513d43.js            54.2 kB
+  ├ chunks/9677-afd1c92eb9c5ae26.js                46.2 kB
+  └ other shared chunks (total)                     3.3 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

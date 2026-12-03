@@ -1,0 +1,56 @@
+{
+  "status": "MYCKEO_ASSISTED_ONBOARDING_RECOVERY_READY_FOR_REVIEW",
+  "deltaJest": {
+    "passed": 143,
+    "failed": 0,
+    "suites": 13
+  },
+  "allJest": {
+    "passed": 2243,
+    "failed": 1,
+    "baselineFailure": "src/actions/perfil/getInfoPerfilSlugNegocio.test.ts:348; independently reproduced on unchanged main"
+  },
+  "typecheck": "passed",
+  "deltaLint": "passed; 4 no-img-element performance warnings",
+  "build": "passed; full pnpm build with Prisma generation and sitemap generation",
+  "postgresContracts": {
+    "passed": 7,
+    "failed": 0,
+    "simulated": false
+  },
+  "authenticatedFlow": {
+    "startTime": "2026-12-03T23:00:16.620Z",
+    "duration": 215067.834,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "creationRecovery": {
+    "startTime": "2026-12-03T23:04:29.312Z",
+    "duration": 36542.612,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "publicSmoke": {
+    "startTime": "2026-12-03T22:58:25.252Z",
+    "duration": 64373.759,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "viewports": [
+    390,
+    1440
+  ],
+  "outbound": "Node fetch/HTTP blocked; browser external origins blocked; no communication workers",
+  "production": "Same deployment dpl_Bwdg9yNNMBdGE3Bc9aRk5YJuuaJo remains READY",
+  "pendingForPublication": [
+    "ACCOUNT_ACTIVATION_SESSION_SECRET locally and in remote project metadata",
+    "Confirm effective deployment datasource, migration state and generated Prisma Client before release",
+    "Provisioning HMAC only listed in production; preview requires its own deliberate configuration"
+  ]
+}

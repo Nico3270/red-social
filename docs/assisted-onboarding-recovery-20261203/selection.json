@@ -1,0 +1,398 @@
+[
+  {
+    "path": "e2e/assisted-onboarding/concurrency.spec.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "7faa80b562180c02aff965c7cb46add59cf94090468fa75a8b442e1f77faae8c"
+  },
+  {
+    "path": "e2e/assisted-onboarding/flow.spec.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "f1041018b80a9faff807ad2047e64d8af02a50f63f5873c19ed7fa1c2c5d6ecd"
+  },
+  {
+    "path": "e2e/assisted-onboarding/isolated-fixtures.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "c6331148df75ce1908c73069b91f602632c73c0fb2bac46fc6fa963b8a29b1e3"
+  },
+  {
+    "path": "e2e/assisted-onboarding/placeholder-creation.spec.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "ebf20a1e6ce985e8aafa3f64a2638197e95573c34b708942a223727ac41088fe"
+  },
+  {
+    "path": "e2e/assisted-onboarding/playwright.config.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "3023e351967776d0bbda8fb526d276ecf591e4d0bacc8f573b86b4136be61e1e"
+  },
+  {
+    "path": "e2e/assisted-onboarding/redis-rest.cjs",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "6b0a358fd28abcf5f8479882f5ed9117fcb7995a5e6ca061a538ab5812075b3c"
+  },
+  {
+    "path": "e2e/assisted-onboarding/run-isolated.cjs",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "675ac97a71e461a0434c4a276cb161b20141d50e876aec7d44702164fdf986fb"
+  },
+  {
+    "path": "e2e/assisted-onboarding/synthetic-product.png",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "39ca8085a78b1be1d5551c1cd9c7fba447121b03ff0dbc43e5376622fe0797bd"
+  },
+  {
+    "path": "next.config.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "60593a867964481f734fb2335e70ac9d34905d4fa203183197e6fdbdcb9958ff"
+  },
+  {
+    "path": "prisma/migrations/20261118090000_business_demo_links/migration.sql",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "6443f7bf4c29a478ff3b3daa1b2c9de2014ac7ca4a68a1957b139bbc9257c5d7"
+  },
+  {
+    "path": "prisma/schema.prisma",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "328e4d779c21f7d83d60409fe40a98218afa0ff78a704bdf7cf861b7c51cb477"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/assistedCreation.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "389a2108d91079419c91f547a3d2ce189d063a0f3470d45dfbcafdb4a5121dcd"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/assistedOnboarding.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "9c41d9c94b94d89ea1442a1d0d115a2b035b78e89c378ac01f36c83b7b18fa73"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/assistedOnboarding.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "ae3186662a5397d179e2f2304898c12d652e1ac707a7f2420bd9fd3aa2653344"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/attachAdminProductImagesAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "13971e50183439a6894d889e29a7c5135cab4c2c8be341a0b1dc0943d0043a7e"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/createAdminProductForBusinessAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "c548a0f42f259d4861fb3c66bf767f5f84178c2f5aaf2edb3c08fc7ae60a50b2"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/generateAdminProductBatchDraftAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "9a888551909b64b58d244c6470087d15a872f291fe7b2dc40712fb4550efb832"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/generateAdminProductDraftAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "1592b2928cab39f98034623b8622b8d97eba09052d7f782eed59583df066de50"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/generateAdminProductImageAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "84a80380af078970fbb423ac5118fdb84760a69030878bc811f1d3140c4ab323"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/getBusinessesForProductCreationAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "9712e91f62e91dde050f54c33a1d39ff0982884122d0ba91807e29a725be6a06"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/publishAdminProductAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "4fb51457b9819a1fd51a1e34c2524fcb4ba61b6db8c76c33f78050aa31d20b73"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/unarchiveBusinessAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "400420c09e3128cd43675068b4b628f500b5fb5d019d04890dd9d99ad9206480"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/updateAdminBusinessProfileAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "dc4a8cc443864bf8d2d132f7b34fd690a8d2ee9c3b436c9e95f36915c9b55774"
+  },
+  {
+    "path": "src/actions/myckeoAdmin/updateAdminProductStatusAction.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "230aeae8530d36ef75509b4d59279ab4f619f0ebd6dfec7ae70181bb90e09cd0"
+  },
+  {
+    "path": "src/actions/productos/changeStatusProduct.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "9555d60ac4de94a189a24aa9560acaa636fb582f0b6e68f53b7f6682fd657113"
+  },
+  {
+    "path": "src/actions/productos/getProductById.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "62ef3f6598270e4de517ecd03315858c8d5b69b31115199a22c308d4940803d0"
+  },
+  {
+    "path": "src/actions/productos/getProductsFromUser.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "06bcbcde8a26feeefbe0604371a9dc9cd7e81663c433932bc8898aea57652ea3"
+  },
+  {
+    "path": "src/actions/productos/productAccess.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "ec2f5642b5eee748ff966edbbdce8f71316360914f663396058db3b7da5e22a5"
+  },
+  {
+    "path": "src/analytics/AnalyticsBootstrap.tsx",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "7fd60ca818e810ff5e8a1dbfe8ccbfccc6f5f784f4e41ab8d975b6d98725f4ec"
+  },
+  {
+    "path": "src/app/api/business-demo/bootstrap/route.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "651e3d4e9386cf31cbf116480ad0cc2cca8e08dabe116a99a0a959a1e1d4dae7"
+  },
+  {
+    "path": "src/app/api/business-demo/bootstrap/route.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "05d986636b04b00dd9b5a73f90f71dec8f5635ec947c573728ea5a5890070fbe"
+  },
+  {
+    "path": "src/app/api/negocio/route.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "62fb9dfbcf58d820d6bad8509f37efed6ed8cae83ff5fc2e77164530e6757602"
+  },
+  {
+    "path": "src/app/api/productos/[slug]/route.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "978b7c71889307763c282fd1041c60d749b58bf7d8a83f450688610abafb0d6c"
+  },
+  {
+    "path": "src/app/api/products/create/route.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "1695c5536cdb357bd7eaefc84dc33457d6a2bb504f53897e946059e19b44e0b2"
+  },
+  {
+    "path": "src/app/api/products/update/[id]/route.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "0e36e44103bf976aa298973cdb08a884b497bd15994f3343edbd18e9001e94a1"
+  },
+  {
+    "path": "src/app/api/public-sitemap/route.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "1f166115531ec6a0c8f14ff00006192fe21bab0d0a0974f5b0ff2b6c6df1724e"
+  },
+  {
+    "path": "src/app/api/publicaciones/[slug]/route.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "3dc7747336b4ab40059e8b6f210cb2f46ea0e5398ec481486d009406e203d00b"
+  },
+  {
+    "path": "src/app/demo/DemoBootstrap.tsx",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "dc281def7944ed2863b54e3f42f4945856d283b8c8763f66d5fdf4f02eeea92d"
+  },
+  {
+    "path": "src/app/demo/page.tsx",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "72b3da93fb7985939e30923d9d3769d17392e2ff5603d957f712caf154793073"
+  },
+  {
+    "path": "src/app/myckeoAdmin/crearProductos/_componentes/AssistedProductCreationClient.tsx",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "43557b3751290d100f9bccb8dff409832079f951c2b22de2506c32709264b96d"
+  },
+  {
+    "path": "src/app/myckeoAdmin/crearProductos/page.tsx",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "6b68ae710d1e74814986151002d87e2435397a838f4d706a02cdc95d0692ab5c"
+  },
+  {
+    "path": "src/app/myckeoAdmin/incorporacion/AssistedOnboardingClient.tsx",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "a2ac1babc5c6c62324169dc8c3012f3a8e36b1fb7ff3b9c96eabb50844be2d53"
+  },
+  {
+    "path": "src/app/myckeoAdmin/incorporacion/page.tsx",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "f578a9b93b7fdc5eca48b6b9ed68812756458be937d277cb2a36696000d2ea38"
+  },
+  {
+    "path": "src/app/myckeoAdmin/page.tsx",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "84206a9d1b589096896a27f74548538652111a66616051d625c221659416582f"
+  },
+  {
+    "path": "src/lib/business/create-negocio-core.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "d4f117b927e10fba1082d2abf4b9f2f836896bb4a0c512c80670e88fa0f0966c"
+  },
+  {
+    "path": "src/lib/business/create-negocio-provisional.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "1d6a0a09989d7bff174756c7754a60be3f601448548e1bbecd56fe2b5b7186d3"
+  },
+  {
+    "path": "src/lib/business/productAccess.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "70da762b4dde201f63199a7b5cba79c24a412f5d872ea1d467b4704c3baa464d"
+  },
+  {
+    "path": "src/lib/business/productAccess.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "8c1a41fcfa55400b3abfe50730fdadae1b6595ba8a40d38acf318c83cd981048"
+  },
+  {
+    "path": "src/lib/business/publicSitemap.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "9650617f39b058937d40ddb5a7e64f2de539d1c5a29bb083a277bd568293ae51"
+  },
+  {
+    "path": "src/lib/cloudinary/administrativeCleanupAuthorization.test.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "3f20d26ab3bfae21e6ce4b04dbb8629be3e11d0dcb255b0899bc8b8c2b2c8b6a"
+  },
+  {
+    "path": "src/lib/cloudinary/cloudinaryRequestAuthorization.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "6aac5c2f90fc4cbdffda508d2b172ff4fd8e4359922be8e0b7d35ebac9c98261"
+  },
+  {
+    "path": "src/lib/cloudinary/cloudinaryRequestAuthorization.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "7e12c56367f573415e5edea3d7c293cf18d234c75f1bf5f7586d8d56988aa17f"
+  },
+  {
+    "path": "src/lib/onboarding/contracts.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "5a043ccbacc2ce151a85b60592de245f154038e4b0069027f4b2ec90f822d929"
+  },
+  {
+    "path": "src/lib/onboarding/contracts.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "eb05f10f6460afdf3353eafbfb9f0313cd9a7611c7d5028d3541f6db40c206fd"
+  },
+  {
+    "path": "src/lib/onboarding/demo-access.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "3623bf84faad94cb3bc6130972dccdb6061b6af320cd88827e2ba7750024fa9d"
+  },
+  {
+    "path": "src/lib/onboarding/demo-access.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "72e258ede048c7b6a9e960011be74afa3eefd43f2ca1bef828187924e48b555f"
+  },
+  {
+    "path": "src/lib/onboarding/demo-security.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "e6f3c4e8479c27ba563514b9394a39d62b6d62a15fbc00e40b45931df8bfc39a"
+  },
+  {
+    "path": "src/lib/onboarding/demo-security.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "f9c96234199ac70b0d1b2ad062df75f8521e4fc1fc73bb60b7f920a8d9fe29a5"
+  },
+  {
+    "path": "src/lib/products/copPrice.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "78b7ad95282b8b61c63465449571c079ceca21b087801b6c6c3557fdf43a4ded"
+  },
+  {
+    "path": "src/lib/products/copPrice.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "9c218c430479c7491e95fd152626e5ec5b0814c4fd856dc1d399644f2c9fcb76"
+  },
+  {
+    "path": "src/lib/products/imageGallery.test.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "4cd115bc24ffee4c73c112f010a995470228e1d3d2e23436f3168da215f7db88"
+  },
+  {
+    "path": "src/lib/products/imageGallery.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "6701e46ee815e72ac7b50ca1fde7a5410631ed7c07bed1f919ea357021dbc39e"
+  },
+  {
+    "path": "src/lib/products/productAuthorization.ts",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "5cd9d6765d37d1f06df408028d16dae80fa7621b1bce23542878c35785ec07c2"
+  },
+  {
+    "path": "src/ui/actions/productos/createNewProduct.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 selected/adapted over main",
+    "sha256": "a28c2bf2e9726468ec6fe498f39e20a23a319936647cf4eb9f6040f162f04e25"
+  },
+  {
+    "path": "src/ui/actions/productos/updateProduct.ts",
+    "inMain": true,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "a650a12ed239bc0e40c820db2641439bda87cf07b2e416a6777903c45a645457"
+  },
+  {
+    "path": "src/ui/components/onboarding/BusinessDemoProfile.tsx",
+    "inMain": false,
+    "provenance": "d6b5bd9 exact",
+    "sha256": "a987e858836d5aaef45f9b777e5b78f336d0f90984d73ed8aec2dafcf5843386"
+  }
+]

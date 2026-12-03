@@ -1,0 +1,84 @@
+{
+  "deployment": {
+    "id": "dpl_Bwdg9yNNMBdGE3Bc9aRk5YJuuaJo",
+    "gitSha": "ef82aae1e10d2128f17dd70a6e6ef251c381e50a",
+    "target": "production",
+    "state": "READY"
+  },
+  "environmentMetadata": [
+    {
+      "key": "ACCOUNT_PROVISIONING_HMAC_SECRET",
+      "listed": true,
+      "targets": [
+        "production"
+      ]
+    },
+    {
+      "key": "ACCOUNT_CLAIM_KEYRING",
+      "listed": true,
+      "targets": [
+        "production"
+      ]
+    },
+    {
+      "key": "MYCKEO_ADMIN_KEY",
+      "listed": true,
+      "targets": [
+        "development",
+        "preview",
+        "production"
+      ]
+    },
+    {
+      "key": "SITE_URL",
+      "listed": true,
+      "targets": [
+        "preview",
+        "production"
+      ]
+    },
+    {
+      "key": "AUTH_SECRET",
+      "listed": true,
+      "targets": [
+        "production",
+        "preview",
+        "development"
+      ]
+    },
+    {
+      "key": "BUSINESS_DEMO_SESSION_SECRET",
+      "listed": false,
+      "targets": []
+    },
+    {
+      "key": "ACCOUNT_ACTIVATION_SESSION_SECRET",
+      "listed": false,
+      "targets": []
+    },
+    {
+      "key": "UPSTASH_REDIS_REST_URL",
+      "listed": true,
+      "targets": [
+        "production",
+        "preview",
+        "development"
+      ]
+    },
+    {
+      "key": "UPSTASH_REDIS_REST_TOKEN",
+      "listed": true,
+      "targets": [
+        "production",
+        "preview",
+        "development"
+      ]
+    }
+  ],
+  "notes": [
+    "decrypt=false; no values retained",
+    "Remote datasource schema observed through a read-only transaction; not proven identical to deployment datasource",
+    "BusinessDemoLink: 10 columns; migration 20261118090000_business_demo_links finished and not rolled back",
+    "Local provisioning HMAC and SITE_URL structurally valid; activation session secret absent locally"
+  ]
+}

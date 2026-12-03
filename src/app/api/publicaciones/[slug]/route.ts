@@ -25,6 +25,9 @@ interface PublicacionesResult {
   publicaciones: EnhancedPublicacion[];
 }
 
+// Publication and suspension must be reflected on the next request.
+export const dynamic = "force-dynamic";
+
 export async function GET(
   req: NextRequest,
   context: { params: Promise<{ slug: string }> }
@@ -226,7 +229,7 @@ export async function GET(
         message: "Publicaciones obtenidas exitosamente",
         publicaciones: formattedPublicaciones,
       },
-      { status: 200, headers: { "Cache-Control": "s-maxage=600, stale-while-revalidate" } }
+      { status: 200, headers: { "Cache-Control": "no-store, max-age=0" } }
     );
   } catch (error) {
     console.error("API: Error fetching publicaciones:", error);

@@ -1,0 +1,43 @@
+FAIL src/actions/perfil/getInfoPerfilSlugNegocio.test.ts
+  getInfoPerfilBySlugNegocio canonical visibility
+    ✓ keeps the slug lookup on the DIRECT predicate (5 ms)
+    ✓ returns PUBLISHED for a completed claimed business (1 ms)
+    ✓ returns UNLISTED for a placeholder while keeping the profile loadable (1 ms)
+    ✓ returns UNLISTED for a CLAIMED incomplete business (1 ms)
+    ✓ keeps a HIDDEN suspended business outside the loader result (2 ms)
+    ✓ keeps a HIDDEN eliminated business outside the loader result (1 ms)
+    ✓ keeps a HIDDEN test business outside the loader result (1 ms)
+    ✓ keeps a HIDDEN archived business outside the loader result (2 ms)
+    ✓ keeps a HIDDEN suspended owner outside the loader result (1 ms)
+    ✓ keeps a HIDDEN eliminated owner outside the loader result (1 ms)
+    ✓ classifies a defensive hidden result as HIDDEN (1 ms)
+    ✓ selects only the six internal visibility fields in the existing slug query (1 ms)
+    ✓ uses the canonical classifier without duplicating flag interpretation (1 ms)
+    ✓ adds no query beyond the four existing loader reads (1 ms)
+    ✓ preserves the previous DTO and adds only visibility (1 ms)
+    ✓ does not expose new raw visibility flags in the DTO (2 ms)
+    ✕ preserves the slug input and both runtime callers (3 ms)
+
+  ● getInfoPerfilBySlugNegocio canonical visibility › preserves the slug input and both runtime callers
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["getInfoPerfilBySlugNegocio(slug)"]
+
+      346 |     expect(
+      347 |       pageSource.match(/getInfoPerfilBySlugNegocio\(slug\)/g),
+    > 348 |     ).toHaveLength(2);
+          |       ^
+      349 |   });
+      350 | });
+      351 |
+
+      at Object.<anonymous> (src/actions/perfil/getInfoPerfilSlugNegocio.test.ts:348:7)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 16 passed, 17 total
+Snapshots:   0 total
+Time:        1.097 s
+Ran all test suites matching src/actions/perfil/getInfoPerfilSlugNegocio.test.ts.

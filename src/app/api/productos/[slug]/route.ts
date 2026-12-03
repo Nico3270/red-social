@@ -6,6 +6,9 @@ import { ProductStatus } from "@prisma/client";
 
 
 
+// Publication and suspension must be reflected on the next request.
+export const dynamic = "force-dynamic";
+
 export async function GET(
   req: NextRequest,
   context: { params: Promise<{ slug: string }> } // Ajuste en el tipo de params
@@ -166,7 +169,7 @@ export async function GET(
 
     return NextResponse.json(
       { ok: true, products: formattedProducts, message: "productos obtenidos exitosamente" },
-      { status: 200, headers: { "Cache-Control": "s-maxage=3600, stale-while-revalidate" } }
+      { status: 200, headers: { "Cache-Control": "no-store, max-age=0" } }
     );
   } catch (error) {
     console.error("Error en getNegocioProductsBySlug:", error);

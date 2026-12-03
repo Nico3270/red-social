@@ -1,0 +1,8 @@
+Isolated artifacts: /tmp/myckeo-assisted-v1-SYfUFw/artifacts
+
+Running 1 test using 1 worker
+
+  ✓  1 e2e/assisted-onboarding/flow.spec.ts:105:5 › superadministrator completes the entire assisted flow with synthetic data (3.5m)
+
+  1 passed (3.6m)
+Synthetic validation passed. Artifacts: /tmp/myckeo-assisted-v1-SYfUFw/artifacts

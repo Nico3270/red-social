@@ -1,3 +1,4 @@
+jest.mock("server-only", () => ({}), { virtual: true });
 const mockAuth = jest.fn();
 const mockDestroy = jest.fn();
 const mockTransaction = jest.fn();

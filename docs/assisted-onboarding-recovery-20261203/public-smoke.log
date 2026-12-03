@@ -1,0 +1,22 @@
+[smoke-startup] 8 real public routes ready; test timeouts unchanged.
+
+Running 16 tests using 1 worker
+
+  ✓   1 [chromium] › e2e/smoke/business-guide.spec.ts:10:7 › Guía pública del perfil › renderiza la guía, muestra resultados y puede llevar a Productos (4.0s)
+  ✓   2 [chromium] › e2e/smoke/catalog-groups.spec.ts:11:7 › Deep links de CatalogGroups › resuelve deep link válido en un perfil CatalogGroups no-restaurante (1.8s)
+  ✓   3 [chromium] › e2e/smoke/catalog-groups.spec.ts:42:7 › Deep links de CatalogGroups › mantiene visibles productos activos sin grupo dentro del catálogo base (2.0s)
+  ✓   4 [chromium] › e2e/smoke/catalog-groups.spec.ts:58:7 › Deep links de CatalogGroups › permite pasar de un grupo al catálogo completo y volver sin errores de auth ni reinicios (5.4s)
+  ✓   5 [chromium] › e2e/smoke/catalog-groups.spec.ts:68:7 › Deep links de CatalogGroups › hace fallback a un grupo válido cuando el slug es inválido (2.0s)
+  ✓   6 [chromium] › e2e/smoke/isolation-contract.spec.ts:6:5 › recursos locales, sesión pública y contacto sintético sin envío (1.8s)
+  ✓   7 [chromium] › e2e/smoke/isolation-contract.spec.ts:38:7 › carrito local persistido sin variantes (3.0s)
+  ✓   8 [chromium] › e2e/smoke/isolation-contract.spec.ts:38:7 › carrito local persistido con variante (4.0s)
+  ✓   9 [chromium] › e2e/smoke/product-detail.spec.ts:7:7 › Detalle de producto público › muestra CTAs y permite abrir el flujo básico de carrito (3.1s)
+  ✓  10 [chromium] › e2e/smoke/product-return-context.spec.ts:10:7 › restaura la sección del menú desde la tarjeta y limpia su contexto a 390px (5.6s)
+  ✓  11 [chromium] › e2e/smoke/product-return-context.spec.ts:10:7 › restaura la sección del menú desde la tarjeta y limpia su contexto a 1440px (5.8s)
+  ✓  12 [chromium] › e2e/smoke/restaurant-premium.spec.ts:11:7 › Perfil restaurante premium › mantiene navegación premium pero usa la experiencia base del catálogo (4.1s)
+  ✓  13 [chromium] › e2e/smoke/restaurant-premium.spec.ts:85:7 › Perfil restaurante premium › respeta el deep link válido del grupo inicial (2.0s)
+  ✓  14 [chromium] › e2e/smoke/restaurant-premium.spec.ts:113:7 › Perfil restaurante premium › puede volver del grupo al catálogo completo y regresar sin errores de auth (5.4s)
+  ✓  15 [chromium] › e2e/smoke/traditional-profile.spec.ts:10:7 › Perfil tradicional público › carga el perfil y abre la pestaña de productos (3.6s)
+  ✓  16 [chromium] › e2e/smoke/traditional-profile.spec.ts:36:7 › Perfil tradicional público › conserva la sección activa al volver desde el detalle (3.9s)
+
+  16 passed (1.1m)

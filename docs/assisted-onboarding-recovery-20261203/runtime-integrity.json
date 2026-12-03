@@ -1,0 +1,19 @@
+{
+  "comparedFilesPerRuntime": 753,
+  "contexts": {
+    "productionBuild": {
+      "runtime": "/tmp/myckeo-assisted-v1-EYnGQ7/runtime",
+      "sourceMatches": true,
+      "differences": []
+    },
+    "authenticatedFlow": {
+      "runtime": "/tmp/myckeo-assisted-v1-SYfUFw/runtime",
+      "sourceMatches": true,
+      "differences": []
+    }
+  },
+  "notes": [
+    "Public directory copied; generated sitemap stays inside runtime.",
+    "Only the installed Chromium location is adapted in temporary smoke configuration."
+  ]
+}

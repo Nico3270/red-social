@@ -1,0 +1,96 @@
+{
+  "scope": "Original repository configured datasource; production equivalence unverified",
+  "access": "READ ONLY metadata transaction",
+  "columns": [
+    {
+      "column_name": "id",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "udt_name": "text"
+    },
+    {
+      "column_name": "negocioId",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "udt_name": "text"
+    },
+    {
+      "column_name": "tokenHash",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "udt_name": "text"
+    },
+    {
+      "column_name": "productIds",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "udt_name": "_text"
+    },
+    {
+      "column_name": "snapshot",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "udt_name": "jsonb"
+    },
+    {
+      "column_name": "createdById",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "udt_name": "text"
+    },
+    {
+      "column_name": "authorizedAt",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "NO",
+      "udt_name": "timestamp"
+    },
+    {
+      "column_name": "expiresAt",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "NO",
+      "udt_name": "timestamp"
+    },
+    {
+      "column_name": "revokedAt",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "YES",
+      "udt_name": "timestamp"
+    },
+    {
+      "column_name": "createdAt",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "NO",
+      "udt_name": "timestamp"
+    }
+  ],
+  "constraints": [
+    {
+      "conname": "BusinessDemoLink_negocioId_fkey",
+      "definition": "FOREIGN KEY (\"negocioId\") REFERENCES \"Negocio\"(id) ON UPDATE CASCADE ON DELETE CASCADE"
+    },
+    {
+      "conname": "BusinessDemoLink_pkey",
+      "definition": "PRIMARY KEY (id)"
+    }
+  ],
+  "indexes": [
+    {
+      "indexname": "BusinessDemoLink_negocioId_expiresAt_idx",
+      "indexdef": "CREATE INDEX \"BusinessDemoLink_negocioId_expiresAt_idx\" ON public.\"BusinessDemoLink\" USING btree (\"negocioId\", \"expiresAt\")"
+    },
+    {
+      "indexname": "BusinessDemoLink_pkey",
+      "indexdef": "CREATE UNIQUE INDEX \"BusinessDemoLink_pkey\" ON public.\"BusinessDemoLink\" USING btree (id)"
+    },
+    {
+      "indexname": "BusinessDemoLink_tokenHash_key",
+      "indexdef": "CREATE UNIQUE INDEX \"BusinessDemoLink_tokenHash_key\" ON public.\"BusinessDemoLink\" USING btree (\"tokenHash\")"
+    }
+  ],
+  "migration": {
+    "present": true,
+    "finished": true,
+    "rolledBack": false,
+    "checksumMatchesSource": true
+  }
+}

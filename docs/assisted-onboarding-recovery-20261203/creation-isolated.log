@@ -1,0 +1,11 @@
+Isolated artifacts: /tmp/myckeo-assisted-v1-V92fBU/artifacts
+
+Running 3 tests using 1 worker
+
+Missing-secret failure reproduced before persistence; isolated Next.js reloaded local configuration.
+  ✓  1 e2e/assisted-onboarding/placeholder-creation.spec.ts:79:5 › missing provisioning configuration is diagnosed, reloads safely and creates one complete suspended placeholder on concurrent retry (27.4s)
+  ✓  2 e2e/assisted-onboarding/placeholder-creation.spec.ts:206:5 › a taxonomy rejection is specific and the same provisional user recovers without duplicates (2.5s)
+  ✓  3 e2e/assisted-onboarding/placeholder-creation.spec.ts:263:5 › different operation references serialize duplicate review before an explicit override (4.4s)
+
+  3 passed (36.5s)
+Synthetic validation passed. Artifacts: /tmp/myckeo-assisted-v1-V92fBU/artifacts
