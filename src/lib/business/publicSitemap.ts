@@ -26,7 +26,7 @@ export async function publicSitemapEntries() {
       select: { updatedAt: true, negocio: { select: { slug: true } } },
     }),
   ]);
-  return [
+  const entries = [
     ...["/", "/inicio", "/carrusel"].map((path) => ({
       path,
       updatedAt: new Date(),
@@ -48,4 +48,12 @@ export async function publicSitemapEntries() {
       updatedAt: s.updatedAt,
     })),
   ];
+  // A business may have several surveys sharing the same canonical URL.
+  // Preserve the deduplication and newest lastmod used by main's generator.
+  const unique = new Map<string, (typeof entries)[number]>();
+  for (const entry of entries) {
+    const previous = unique.get(entry.path);
+    if (!previous || entry.updatedAt > previous.updatedAt) unique.set(entry.path, entry);
+  }
+  return [...unique.values()];
 }

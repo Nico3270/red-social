@@ -21,6 +21,10 @@ import {
   resolveSafeImageSource,
 } from "@/lib/media/resolveSafeImageSource";
 
+// A hidden profile can be approved after an initial 404. Every request must
+// remain dynamic because the visible branch reads the current session.
+export const dynamic = "force-dynamic";
+
 interface Props {
   params: Promise<{
     slug: string;

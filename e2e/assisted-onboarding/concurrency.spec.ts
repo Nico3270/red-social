@@ -435,6 +435,14 @@ test("concurrent image replacements use snapshots and preserve unchanged image i
   expect(
     await prisma.image.findMany({ where: { productId: product.id } }),
   ).toHaveLength(2);
+  // Preserve the existing authenticated API contract used by service clients.
+  const legacy = await request.patch(`/api/products/update/${product.id}`, {
+    headers, data: { imagenes: [url] },
+  });
+  expect(legacy.ok()).toBe(true);
+  expect(await prisma.image.findMany({where:{productId:product.id},select:{id:true,url:true}})).toEqual([
+    { id: product.imagenes[0].id, url },
+  ]);
 });
 
 test("the limited demo migration executes and rolls back in an isolated schema", async () => {

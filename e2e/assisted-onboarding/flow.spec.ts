@@ -8,12 +8,13 @@ import {
   fixtureEmail,
 } from "./isolated-fixtures";
 
+const testOrigin = process.env.ASSISTED_TEST_ORIGIN || "http://127.0.0.1:5487";
 const prisma = isolatedPrisma();
 const png = readFileSync("e2e/assisted-onboarding/synthetic-product.png");
 async function media(context: BrowserContext) {
   await context.route("**/*", route => {
     const url = new URL(route.request().url());
-    return ["127.0.0.1", "localhost"].includes(url.hostname)
+    return [new URL(testOrigin).hostname, "127.0.0.1", "localhost"].includes(url.hostname)
       ? route.continue() : route.abort("blockedbyclient");
   });
   await context.route("https://api.cloudinary.com/**", async (route) => {
@@ -45,15 +46,15 @@ async function media(context: BrowserContext) {
     route.fulfill({ contentType: "image/png", body: png }),
   );
 }
-async function login(page: Page, email = fixtureEmail) {
+async function login(page: Page, email = fixtureEmail, password = fixturePassword) {
   // Real NextAuth credentials endpoint; no fabricated session cookie.
   const csrf = await (await page.request.get("/api/auth/csrf")).json();
   const response = await page.request.post("/api/auth/callback/credentials", {
     form: {
       csrfToken: csrf.csrfToken,
       email,
-      password: fixturePassword,
-      callbackUrl: "http://127.0.0.1:5487/myckeoAdmin/incorporacion",
+      password,
+      callbackUrl: `${testOrigin}/myckeoAdmin/incorporacion`,
     },
     maxRedirects: 0,
   });
@@ -79,6 +80,11 @@ async function absentFromPublic(
   const xml = await sitemap.text();
   expect(xml).not.toContain(`/perfil/${slug}`);
   for (const p of productSlugs) expect(xml).not.toContain(`/producto/${p}`);
+  const directSitemap = await page.request.get("/api/public-sitemap");
+  expect(directSitemap.headers()["cache-control"]).toContain("no-store");
+  const directXml = await directSitemap.text();
+  expect(directXml).not.toContain(`/perfil/${slug}`);
+  for (const p of productSlugs) expect(directXml).not.toContain(`/producto/${p}`);
   const profile = await page.request.get(`/perfil/${slug}`);
   expect(profile.status()).toBe(404);
   expect(
@@ -140,7 +146,7 @@ test("superadministrator completes the entire assisted flow with synthetic data"
   page.on("request", request => {
     if (request.method() === "POST" && request.postData()?.includes('"operationId"')) {
       const headers = request.headers();
-      creationRequest = { headers: { "next-action": headers["next-action"], "content-type": headers["content-type"], origin: "http://127.0.0.1:5487" }, body: request.postData()! };
+      creationRequest = { headers: { "next-action": headers["next-action"], "content-type": headers["content-type"], origin: testOrigin }, body: request.postData()! };
     }
   });
   await page.getByRole("button", { name: "Crear negocio suspendido" }).click();
@@ -154,7 +160,7 @@ test("superadministrator completes the entire assisted flow with synthetic data"
   const ownerId = created.usuarioId;
   expect(creationRequest).toBeDefined();
   for (const email of [null, "admin@onboarding.invalid"]) {
-    const denied = await browser.newContext({ baseURL: "http://127.0.0.1:5487" });
+    const denied = await browser.newContext({ ignoreHTTPSErrors: process.env.ASSISTED_TEST_PRODUCTION === "1", baseURL: testOrigin });
     await media(denied);
     const deniedPage = await denied.newPage();
     if (email) await login(deniedPage, email);
@@ -312,8 +318,8 @@ test("superadministrator completes the entire assisted flow with synthetic data"
     await prisma.image.findMany({ where: { id: { in: imageIds } } }),
   ).toHaveLength(5);
 
-  const anon = await browser.newContext({
-    baseURL: "http://127.0.0.1:5487",
+  const anon = await browser.newContext({ ignoreHTTPSErrors: process.env.ASSISTED_TEST_PRODUCTION === "1",
+    baseURL: testOrigin,
     viewport: { width: 390, height: 844 },
   });
   await media(anon);
@@ -344,6 +350,10 @@ test("superadministrator completes the entire assisted flow with synthetic data"
   expect(demoResponse?.headers()["x-robots-tag"]).toContain("noindex");
   await expect(guest.getByRole("heading", { name, exact: true })).toBeVisible();
   expect(guest.url()).not.toContain("#");
+  if (process.env.ASSISTED_TEST_PRODUCTION === "1") {
+    const cookie = (await anon.cookies()).find(c => c.name === "myckeo-business-demo");
+    expect({ present: !!cookie, secure: cookie?.secure, httpOnly: cookie?.httpOnly, path: cookie?.path }).toEqual({ present: true, secure: true, httpOnly: true, path: "/demo" });
+  }
   await expect(
     guest.getByRole("heading", { name: /Accesorio ficticio/ }),
   ).toHaveCount(5);
@@ -380,6 +390,10 @@ test("superadministrator completes the entire assisted flow with synthetic data"
   expect(activationUrl !== demoUrl).toBe(true);
   await guest.goto(activationUrl);
   await expect(guest.locator("#activation-nombre")).toBeVisible();
+  if (process.env.ASSISTED_TEST_PRODUCTION === "1") {
+    const cookie = (await anon.cookies()).find(c => c.name === "__Secure-myckeo-account-activation");
+    expect({ present: !!cookie, secure: cookie?.secure, httpOnly: cookie?.httpOnly, path: cookie?.path }).toEqual({ present: true, secure: true, httpOnly: true, path: "/activar" });
+  }
   await guest.waitForLoadState("networkidle");
   await guest.locator("#activation-nombre").fill("Persona");
   await guest.locator("#activation-apellido").fill("Ficticia");
@@ -409,9 +423,10 @@ test("superadministrator completes the entire assisted flow with synthetic data"
     (await prisma.usuario.findUniqueOrThrow({ where: { id: ownerId } }))
       .isPlaceholder,
   ).toBe(true);
+  const activatedOwnerEmail = `owner-${Date.now()}@onboarding.invalid`;
   await guest
     .locator("#activation-email")
-    .fill(`owner-${Date.now()}@onboarding.invalid`);
+    .fill(activatedOwnerEmail);
   await guest.locator("#activation-password").fill("FictitiousOnly2026!");
   await guest
     .locator("#activation-confirmPassword")
@@ -457,6 +472,30 @@ test("superadministrator completes the entire assisted flow with synthetic data"
       where: { negocioId: created.id, status: "disponible" },
     }),
   ).toBe(4);
+  // The recovered gallery guard also affects the existing owner's editor.
+  const ownerContext = await browser.newContext({ baseURL: testOrigin, ignoreHTTPSErrors: process.env.ASSISTED_TEST_PRODUCTION === "1" });
+  await media(ownerContext);
+  const ownerPage = await ownerContext.newPage();
+  await login(ownerPage, activatedOwnerEmail, "FictitiousOnly2026!");
+  await ownerPage.goto(`/dashboard/productos/modificar_producto/${products[0].id}`);
+  await expect(ownerPage.getByRole("button", {name:"Cerrar menú lateral", exact:true})).toBeVisible();
+  expect(await ownerPage.evaluate(async () => (await (await fetch("/api/auth/session")).json()).user?.id)).toBe(ownerId);
+  await expect(ownerPage.getByLabel("Precio", { exact: true }).first()).toHaveValue("29000.5");
+  await ownerPage.getByLabel("Precio", { exact: true }).first().fill("30000");
+  let ownerMutation: { headers: Record<string, string>; body: string } | undefined;
+  ownerPage.on("request", request => {
+    if (request.method() === "POST" && request.postData()?.includes("expectedImageUrls")) {
+      const headers = request.headers();
+      ownerMutation = { headers: { "next-action": headers["next-action"], "content-type": headers["content-type"], origin: testOrigin }, body: request.postData()! };
+    }
+  });
+  await ownerPage.getByRole("button", { name:"Actualizar producto", exact:true }).click();
+  const ownerOutcome = ownerPage.getByText(/Producto actualizado exitosamente\.|Error inesperado al actualizar el producto:/);
+  await expect(ownerOutcome).toBeVisible();
+  expect(await ownerOutcome.textContent()).toBe("Producto actualizado exitosamente.");
+  expect((await prisma.product.findUniqueOrThrow({where:{id:products[0].id}})).precio).toBe(30000);
+  expect(await prisma.image.findMany({where:{id:{in:imageIds}}})).toHaveLength(5);
+  expect(ownerMutation).toBeDefined();
   const publicResponse = await guest.goto(`/perfil/${created.slug}`);
   expect(publicResponse?.status()).toBe(200);
   await expect(guest.getByText(name, { exact: true }).first()).toBeVisible();
@@ -469,6 +508,14 @@ test("superadministrator completes the entire assisted flow with synthetic data"
   expect(xml).toContain(`/perfil/${created.slug}`);
   expect(xml).toContain(`/producto/${products[0].slug}`);
   expect(xml).not.toContain(`/producto/${products[4].slug}`);
+  const liveSitemap = await guest.request.get("/api/public-sitemap");
+  expect(liveSitemap.headers()["cache-control"]).toContain("no-store");
+  expect(await liveSitemap.text()).toContain(`/producto/${products[0].slug}`);
+  const warmedProduct = await guest.request.get(`/producto/${products[0].slug}`);
+  expect(warmedProduct.status()).toBe(200);
+  const warmedPublications = await guest.request.get(`/api/publicaciones/${created.slug}`);
+  expect(warmedPublications.status()).toBe(200);
+  expect(warmedPublications.headers()["cache-control"]).toContain("no-store");
   await management
     .getByRole("button", { name: "Suspender negocio", exact: true })
     .click();
@@ -484,6 +531,14 @@ test("superadministrator completes the entire assisted flow with synthetic data"
     created.slug,
     products.map((p) => p.slug),
   );
+  const deniedOwnerWrite = await ownerPage.request.post(`/dashboard/productos/modificar_producto/${products[0].id}`, { headers: ownerMutation!.headers, data: ownerMutation!.body });
+  expect(await deniedOwnerWrite.text()).not.toContain('"ok":true');
+  expect((await prisma.product.findUniqueOrThrow({where:{id:products[0].id}})).precio).toBe(30000);
+  expect(await prisma.product.count({where:{negocioId:created.id,status:"disponible"}})).toBe(0);
+  await ownerContext.close();
+  const suspendedPublications = await guest.request.get(`/api/publicaciones/${created.slug}`);
+  expect(suspendedPublications.status()).toBe(404);
+  console.log("Production visibility: warmed profile, product, catalog, publications and both sitemap routes deny suspended content on subsequent requests.");
   await management.getByRole("button", { name: "Revocar demos" }).click();
   await expect
     .poll(() =>
@@ -518,7 +573,7 @@ test("superadministrator completes the entire assisted flow with synthetic data"
       createHash("sha256").update(`business-demo:v1:${rawDemo}`).digest("hex"),
   ).toBe(true);
   expect(JSON.stringify(storedDemo).includes(rawDemo)).toBe(false);
-  const origin = "http://127.0.0.1:5487";
+  const origin = testOrigin;
   const claimCannotOpenDemo = await guest.request.post(
     "/api/business-demo/bootstrap",
     {
@@ -542,7 +597,8 @@ test("superadministrator completes the entire assisted flow with synthetic data"
     data: { token: rawDemo },
   });
   expect(expired.status()).toBe(410);
-  const expiredContext = await browser.newContext({ baseURL: origin });
+  const expiredContext = await browser.newContext({ ignoreHTTPSErrors: process.env.ASSISTED_TEST_PRODUCTION === "1", baseURL: origin });
+  await media(expiredContext);
   const expiredPage = await expiredContext.newPage();
   await expiredPage.goto(renewedUrl);
   await expect(expiredPage.locator('p[role="alert"]')).toContainText(

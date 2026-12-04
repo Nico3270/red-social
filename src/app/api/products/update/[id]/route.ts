@@ -261,8 +261,11 @@ export async function PATCH(
         const expected = (
           body as UpdateProductBody & { expectedImageUrls?: string[] }
         ).expectedImageUrls;
-        if (!Array.isArray(expected))
-          throw new Error("Se requiere snapshot de galería.");
+        // Existing service clients (including Ana) send a full gallery without
+        // a snapshot. Keep that atomic replacement contract; opt-in snapshots
+        // still reject stale updates under the same product/business locks.
+        if (expected !== undefined && (!Array.isArray(expected) || !expected.every(url => typeof url === "string")))
+          throw new Error("Snapshot de galería inválido.");
         await replaceGallery(tx, productId, finalImages, expected);
       }
 

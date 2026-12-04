@@ -521,6 +521,11 @@ export default function CreateOrUpdateProduct({ product }: Props) {
         });
 
       const formData = new FormData();
+      if (product)
+        formData.append(
+          "expectedImageUrls",
+          JSON.stringify(product.imagenes ?? []),
+        );
       formData.append("nombre", data.nombre.trim());
       formData.append("precio", String(Number(data.precio) || 0));
       formData.append("descripcion", data.descripcion);

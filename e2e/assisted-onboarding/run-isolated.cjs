@@ -9,7 +9,9 @@ const temporary = fs.mkdtempSync(path.join(os.tmpdir(), "myckeo-assisted-v1-"));
 const artifacts = path.join(temporary, "artifacts");
 fs.mkdirSync(artifacts);
 const database = "postgresql://postgres@127.0.0.1:15446/myckeo_onboarding_v1";
-const origin = "http://127.0.0.1:5487";
+const productionFlow = process.argv.includes("--production-flow");
+if (productionFlow && Number(process.versions.node.split(".")[0]) !== 22) throw new Error("Production flow requires Node 22");
+const origin = productionFlow ? "https://assisted-onboarding.test:5487" : "http://127.0.0.1:5487";
 const creationOnly = process.argv.includes("--creation-only");
 const smokeOnly = process.argv.includes("--smoke-only");
 const flowOnly = process.argv.includes("--flow-only");
@@ -17,8 +19,10 @@ console.log(`Isolated artifacts: ${artifacts}`);
 const environment = {
   PATH: process.env.PATH,
   HOME: process.env.HOME,
-  NODE_ENV: "development",
-  NODE_OPTIONS: `--require ${path.join(repo, "scripts/business-entry-audit/block-outbound.cjs")}`,
+  NODE_ENV: productionFlow ? "production" : "development",
+  ASSISTED_TEST_ORIGIN: origin,
+  ASSISTED_TEST_PRODUCTION: productionFlow ? "1" : "0",
+  NODE_OPTIONS: `--require ${path.join(repo, productionFlow ? "e2e/assisted-onboarding/production-network.cjs" : "scripts/business-entry-audit/block-outbound.cjs")}`,
   NEXT_TELEMETRY_DISABLED: "1",
   DATABASE_URL: database,
   ASSISTED_TEST_DATABASE_URL: database,
@@ -190,15 +194,26 @@ async function main() {
       ).result === "PONG",
     "Redis REST",
   );
+  if (productionFlow) {
+    environment.ASSISTED_TEST_TLS_KEY = path.join(temporary, "test-tls.key");
+    environment.ASSISTED_TEST_TLS_CERT = path.join(temporary, "test-tls.crt");
+    environment.NODE_EXTRA_CA_CERTS = environment.ASSISTED_TEST_TLS_CERT;
+    command("openssl", ["req", "-x509", "-newkey", "rsa:2048", "-nodes", "-keyout", environment.ASSISTED_TEST_TLS_KEY, "-out", environment.ASSISTED_TEST_TLS_CERT, "-days", "1", "-subj", "/CN=assisted-onboarding.test", "-addext", "subjectAltName=DNS:assisted-onboarding.test"]);
+    fs.writeFileSync(path.join(artifacts, "runtime.json"), JSON.stringify({ node: process.version, mode: "next start", origin, database: "disposable loopback PostgreSQL 16", redis: "disposable loopback Redis 7", externalHTTP: "blocked" }, null, 2));
+    const build = launch("pnpm", ["build"], runtime, "production-build.log");
+    const buildCode = await new Promise(resolve => build.on("exit", resolve));
+    if (buildCode !== 0) throw new Error("Production administrative build failed");
+    launch("node", [path.join(__dirname, "production-proxy.cjs")], repo, "tls-proxy.log");
+  }
   const server = launch(
     "pnpm",
-    ["exec", "next", "dev", "--hostname", "127.0.0.1", "--port", "5487"],
+    ["exec", "next", productionFlow ? "start" : "dev", "--hostname", "127.0.0.1", "--port", productionFlow ? "5489" : "5487"],
     runtime,
-    "next-dev.log",
+    productionFlow ? "next-start.log" : "next-dev.log",
   );
   await ready(async () => {
     if (server.exitCode !== null) throw new Error("Next exited");
-    return (await fetch(`${origin}/api/auth/csrf`)).ok;
+    return (await fetch(`${productionFlow ? "http://127.0.0.1:5489" : origin}/api/auth/csrf`)).ok;
   }, "Next.js");
   if (process.argv.includes("--review")) {
     command("pnpm", ["exec", "tsx", "-e", 'import {isolatedPrisma,seedFixtures} from "./e2e/assisted-onboarding/isolated-fixtures"; const p=isolatedPrisma(); seedFixtures(p).finally(()=>p.$disconnect());'], runtime);
@@ -215,7 +230,8 @@ async function main() {
       "--config=e2e/assisted-onboarding/playwright.config.ts",
       ...(creationOnly
         ? ["e2e/assisted-onboarding/placeholder-creation.spec.ts"]
-        : flowOnly ? ["e2e/assisted-onboarding/flow.spec.ts"] : []),
+        : flowOnly || productionFlow ? ["e2e/assisted-onboarding/flow.spec.ts",
+          ...(process.argv.includes("--gallery-regression") ? ["e2e/assisted-onboarding/concurrency.spec.ts", "--grep", "superadministrator|concurrent image replacements"] : [])] : []),
     ],
     { cwd: repo, env: environment, stdio: "inherit" },
   );
@@ -223,7 +239,7 @@ async function main() {
   if (code !== 0) throw new Error("Assisted onboarding validation failed");
   }
   // Build this exact source copy against the same disposable PostgreSQL.
-  if (!creationOnly && !flowOnly) {
+  if ((!creationOnly && !flowOnly && !productionFlow) || (productionFlow && process.argv.includes("--public-smoke"))) {
     process.kill(-server.pid, "SIGTERM");
     // Public smoke gets a separate, marked database; its 16 contracts stay intact.
     const runId = String(Date.now());
@@ -240,9 +256,13 @@ async function main() {
     });
     command("pnpm", ["exec", "tsx", "scripts/prepare-smoke-database.mjs"], runtime);
     command("pnpm", ["exec", "tsx", "e2e/smoke/generate-fixtures.ts"], runtime);
-    const build = launch("pnpm", ["build"], runtime, "build.log");
-    const buildCode = await new Promise(resolve => build.on("exit", resolve));
-    if (buildCode !== 0) throw new Error("Isolated production build failed");
+    if (!productionFlow) {
+      const build = launch("pnpm", ["build"], runtime, "build.log");
+      const buildCode = await new Promise(resolve => build.on("exit", resolve));
+      if (buildCode !== 0) throw new Error("Isolated production build failed");
+    }
+    // The production flow already built this source. Reuse its immutable build
+    // with a new marked smoke database; never rebuild a different candidate.
     // Keep the original smoke configuration/contracts and only select installed Chromium.
     const configPath = path.join(runtime, "playwright.config.ts");
     fs.writeFileSync(configPath, fs.readFileSync(configPath, "utf8").replace('...devices["Desktop Chrome"],', `...devices["Desktop Chrome"], launchOptions: { executablePath: ${JSON.stringify(path.join(os.homedir(), ".cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell"))} },`));
